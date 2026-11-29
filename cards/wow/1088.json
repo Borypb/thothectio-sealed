@@ -181,14 +181,7 @@
       "altImages": [
         "https://www.wowcards.info/scans/molten-core-raid/en/9.jpg"
       ],
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 10,
-          "low": 10,
-          "mid": 10
-        }
-      ]
+      "prices": []
     },
     {
       "id": 17269,
@@ -202,14 +195,7 @@
       "altImages": [
         "https://www.wowcards.info/scans/molten-core-raid/en/10.jpg"
       ],
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 10,
-          "low": 10,
-          "mid": 10
-        }
-      ]
+      "prices": []
     },
     {
       "id": 17270,
@@ -1307,5 +1293,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-11-28"
+  "pricesAt": "2026-11-29"
 }

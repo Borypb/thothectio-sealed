@@ -2673,9 +2673,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 1,
+          "usd": 2,
           "low": 0.99,
-          "mid": 1
+          "mid": 2
         }
       ],
       "tr": {
@@ -2964,7 +2964,7 @@
           "sub": "Normal",
           "usd": 1.75,
           "low": 1.75,
-          "mid": 1.75
+          "mid": 3.38
         }
       ],
       "tr": {
@@ -3014,7 +3014,7 @@
           "sub": "Normal",
           "usd": 1.68,
           "low": 1.68,
-          "mid": 1.68
+          "mid": 2.93
         }
       ],
       "tr": {
@@ -3709,9 +3709,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 3.73,
-          "low": 2.5,
-          "mid": 3.73
+          "usd": 3.43,
+          "low": 1.9,
+          "mid": 3.43
         }
       ],
       "tr": {
@@ -3784,14 +3784,7 @@
       "altImages": [
         "https://www.wowcards.info/scans/legion/en/271.jpg"
       ],
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 1.75,
-          "low": 1.75,
-          "mid": 1.75
-        }
-      ],
+      "prices": [],
       "tr": {
         "fr": {
           "name": "Bande de gel",
@@ -4661,8 +4654,8 @@
         {
           "sub": "Normal",
           "usd": 1,
-          "low": 1,
-          "mid": 5.47
+          "low": 9.94,
+          "mid": 9.94
         }
       ],
       "tr": {
@@ -6332,7 +6325,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.5,
+          "usd": 0.99,
           "low": 0.15,
           "mid": 0.5
         }
@@ -7793,7 +7786,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.89,
+          "usd": 0.99,
           "low": 0.5,
           "mid": 0.89
         }
@@ -9142,5 +9135,5 @@
       }
     }
   ],
-  "pricesAt": "2026-11-28"
+  "pricesAt": "2026-11-29"
 }

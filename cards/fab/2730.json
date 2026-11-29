@@ -311,7 +311,7 @@
         {
           "sub": "1st Edition Normal",
           "usd": 0.25,
-          "low": 0.25,
+          "low": 0.23,
           "mid": 0.4
         }
       ]
@@ -418,9 +418,9 @@
       "prices": [
         {
           "sub": "1st Edition Normal",
-          "usd": 2.01,
+          "usd": 2.11,
           "low": 1.2,
-          "mid": 2.01
+          "mid": 2.11
         }
       ]
     },
@@ -532,5 +532,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-11-28"
+  "pricesAt": "2026-11-29"
 }

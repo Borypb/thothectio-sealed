@@ -1234,7 +1234,7 @@
           "sub": "Normal",
           "usd": 0.69,
           "low": 0.6,
-          "mid": 0.69
+          "mid": 2.41
         }
       ],
       "tr": {
@@ -3484,7 +3484,7 @@
           "sub": "Normal",
           "usd": 1,
           "low": 0.9,
-          "mid": 1
+          "mid": 3.06
         }
       ],
       "tr": {
@@ -3885,14 +3885,7 @@
       "altImages": [
         "https://www.wowcards.info/scans/betrayer/en/167.jpg"
       ],
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 1,
-          "low": 1,
-          "mid": 1
-        }
-      ],
+      "prices": [],
       "tr": {
         "fr": {
           "name": "Leoroxx",
@@ -3939,9 +3932,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.25,
+          "usd": 0.09,
           "low": 0.09,
-          "mid": 0.25
+          "mid": 0.3
         }
       ],
       "tr": {
@@ -4107,14 +4100,7 @@
       "url": "https://www.tcgplayer.com/product/21318/wow-servants-of-the-betrayer-saurfang-the-younger",
       "cost": "6",
       "artist": "Chris Ha",
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 6,
-          "low": 6,
-          "mid": 6
-        }
-      ],
+      "prices": [],
       "tr": {
         "fr": {
           "name": "Saurcroc le Jeune",
@@ -4314,7 +4300,7 @@
           "sub": "Normal",
           "usd": 0.18,
           "low": 0.1,
-          "mid": 0.2
+          "mid": 0.23
         }
       ],
       "tr": {
@@ -4545,7 +4531,7 @@
         {
           "sub": "Normal",
           "usd": 0.98,
-          "low": 0.75,
+          "low": 0.55,
           "mid": 0.98
         }
       ],
@@ -4887,7 +4873,7 @@
           "sub": "Normal",
           "usd": 2,
           "low": 1.89,
-          "mid": 2
+          "mid": 2.7
         }
       ],
       "tr": {
@@ -6227,9 +6213,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 5645.58,
+          "usd": 6210.13,
           "low": 2.75,
-          "mid": 5645.58
+          "mid": 6210.13
         }
       ],
       "tr": {
@@ -6480,7 +6466,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.2,
+          "usd": 0.24,
           "low": 0.2,
           "mid": 0.24
         }
@@ -7098,9 +7084,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 1.34,
+          "usd": 1.27,
           "low": 1.18,
-          "mid": 1.34
+          "mid": 1.27
         }
       ],
       "tr": {
@@ -7479,5 +7465,5 @@
       }
     }
   ],
-  "pricesAt": "2026-11-28"
+  "pricesAt": "2026-11-29"
 }

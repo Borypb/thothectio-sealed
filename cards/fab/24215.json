@@ -60,14 +60,7 @@
       "type": "Equipment",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/617975_200w.jpg",
       "url": "https://www.tcgplayer.com/product/617975/flesh-and-blood-tcg-blitz-deck-the-hunted-cindra-blade-beckoner-plating",
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 2.83,
-          "low": 2.14,
-          "mid": 2.14
-        }
-      ]
+      "prices": []
     },
     {
       "id": 617977,
@@ -115,8 +108,8 @@
         {
           "sub": "Normal",
           "usd": 1.94,
-          "low": 1.65,
-          "mid": 1.88
+          "low": 1.63,
+          "mid": 1.86
         }
       ]
     },
@@ -386,7 +379,7 @@
           "sub": "Normal",
           "usd": 1.24,
           "low": 0.59,
-          "mid": 0.87
+          "mid": 0.99
         }
       ]
     },
@@ -474,9 +467,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.42,
+          "usd": 0.4,
           "low": 0.35,
-          "mid": 0.42
+          "mid": 0.4
         }
       ]
     },
@@ -491,8 +484,8 @@
         {
           "sub": "Normal",
           "usd": 5,
-          "low": 15.83,
-          "mid": 16.07
+          "low": 18.79,
+          "mid": 19.07
         }
       ]
     },
@@ -513,5 +506,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-11-28"
+  "pricesAt": "2026-11-29"
 }

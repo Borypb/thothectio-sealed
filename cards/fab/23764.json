@@ -379,7 +379,14 @@
       "type": "Attack Reaction",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/586790_200w.jpg",
       "url": "https://www.tcgplayer.com/product/586790/flesh-and-blood-tcg-historic-pack-1-blitz-deck-rhinar-pummel-blue",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 0.2,
+          "low": 0.2,
+          "mid": 0.2
+        }
+      ]
     },
     {
       "id": 586791,
@@ -436,5 +443,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-11-28"
+  "pricesAt": "2026-11-29"
 }

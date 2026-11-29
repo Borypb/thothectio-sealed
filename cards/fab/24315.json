@@ -29,7 +29,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.85,
+          "usd": 0.86,
           "low": 0.75,
           "mid": 0.97
         }
@@ -46,7 +46,7 @@
       "prices": [
         {
           "sub": "Rainbow Foil",
-          "usd": 0.45,
+          "usd": 0.44,
           "low": 0.25,
           "mid": 0.63
         }
@@ -65,7 +65,7 @@
           "sub": "Rainbow Foil",
           "usd": 1.07,
           "low": 0.93,
-          "mid": 1.09
+          "mid": 1.07
         }
       ]
     },
@@ -80,9 +80,9 @@
       "prices": [
         {
           "sub": "Rainbow Foil",
-          "usd": 1.46,
+          "usd": 1.49,
           "low": 1.38,
-          "mid": 1.92
+          "mid": 2.13
         }
       ]
     },
@@ -98,7 +98,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 1.92,
+          "usd": 1.9,
           "low": 1.36,
           "mid": 2.14
         }
@@ -116,9 +116,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 4.73,
+          "usd": 4.86,
           "low": 3.93,
-          "mid": 5.32
+          "mid": 5.91
         }
       ]
     },
@@ -133,9 +133,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.66,
-          "low": 0.45,
-          "mid": 0.91
+          "usd": 0.65,
+          "low": 0.7,
+          "mid": 1
         }
       ]
     },
@@ -150,9 +150,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 13.06,
+          "usd": 12.93,
           "low": 12.5,
-          "mid": 14.9
+          "mid": 14.86
         }
       ]
     },
@@ -184,7 +184,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.44,
+          "usd": 0.45,
           "low": 0.56,
           "mid": 0.64
         }
@@ -435,7 +435,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 1.88,
+          "usd": 1.9,
           "low": 2,
           "mid": 2
         }
@@ -476,5 +476,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-11-28"
+  "pricesAt": "2026-11-29"
 }

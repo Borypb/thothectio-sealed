@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "sets": [
+    {
+      "id": "584012",
+      "name": "ブースターパック REACH THE GOD [FB12]",
+      "code": "FB12",
+      "count": 150,
+      "file": "cards/dragonball-ja/584012.json",
+      "version": "fca2eb1344c9",
+      "order": 30
+    },
     {
       "id": "584011",
       "name": "ブースターパック BRIGHTNESS OF HOPE [FB11]",
@@ -8,7 +17,7 @@
       "count": 162,
       "file": "cards/dragonball-ja/584011.json",
       "version": "fb1f17913bef",
-      "order": 27
+      "order": 29
     },
     {
       "id": "584301",
@@ -17,7 +26,7 @@
       "count": 172,
       "file": "cards/dragonball-ja/584301.json",
       "version": "cfb3c507a012",
-      "order": 26
+      "order": 28
     },
     {
       "id": "584010",
@@ -26,7 +35,7 @@
       "count": 162,
       "file": "cards/dragonball-ja/584010.json",
       "version": "915e87e4fa04",
-      "order": 25
+      "order": 27
     },
     {
       "id": "584009",
@@ -35,7 +44,7 @@
       "count": 164,
       "file": "cards/dragonball-ja/584009.json",
       "version": "e74f23eeb772",
-      "order": 24
+      "order": 26
     },
     {
       "id": "584008",
@@ -44,7 +53,7 @@
       "count": 158,
       "file": "cards/dragonball-ja/584008.json",
       "version": "74eb84b0efd9",
-      "order": 23
+      "order": 25
     },
     {
       "id": "584202",
@@ -53,7 +62,7 @@
       "count": 177,
       "file": "cards/dragonball-ja/584202.json",
       "version": "e029f73ef061",
-      "order": 22
+      "order": 24
     },
     {
       "id": "584007",
@@ -62,7 +71,7 @@
       "count": 158,
       "file": "cards/dragonball-ja/584007.json",
       "version": "f4895b90f1e2",
-      "order": 21
+      "order": 23
     },
     {
       "id": "584201",
@@ -71,7 +80,7 @@
       "count": 177,
       "file": "cards/dragonball-ja/584201.json",
       "version": "83b7ffa5e724",
-      "order": 20
+      "order": 22
     },
     {
       "id": "584006",
@@ -80,7 +89,7 @@
       "count": 143,
       "file": "cards/dragonball-ja/584006.json",
       "version": "7ff5c319f898",
-      "order": 19
+      "order": 21
     },
     {
       "id": "584005",
@@ -89,7 +98,7 @@
       "count": 154,
       "file": "cards/dragonball-ja/584005.json",
       "version": "559277f2fde5",
-      "order": 18
+      "order": 20
     },
     {
       "id": "584004",
@@ -98,7 +107,7 @@
       "count": 158,
       "file": "cards/dragonball-ja/584004.json",
       "version": "b729f84601d8",
-      "order": 17
+      "order": 19
     },
     {
       "id": "584003",
@@ -107,7 +116,7 @@
       "count": 163,
       "file": "cards/dragonball-ja/584003.json",
       "version": "f1704248898e",
-      "order": 16
+      "order": 18
     },
     {
       "id": "584002",
@@ -116,7 +125,7 @@
       "count": 163,
       "file": "cards/dragonball-ja/584002.json",
       "version": "2975ba5cba8f",
-      "order": 15
+      "order": 17
     },
     {
       "id": "584001",
@@ -125,6 +134,24 @@
       "count": 163,
       "file": "cards/dragonball-ja/584001.json",
       "version": "2060e6396957",
+      "order": 16
+    },
+    {
+      "id": "584114",
+      "name": "スタートデッキ サイヤ人の王子[FS14]",
+      "code": "FS14",
+      "count": 41,
+      "file": "cards/dragonball-ja/584114.json",
+      "version": "51b90a0a5112",
+      "order": 15
+    },
+    {
+      "id": "584113",
+      "name": "スタートデッキ 地球育ちのサイヤ人[FS13]",
+      "code": "FS13",
+      "count": 41,
+      "file": "cards/dragonball-ja/584113.json",
+      "version": "7dd02b5d5d75",
       "order": 14
     },
     {
@@ -238,9 +265,9 @@
     {
       "id": "584901",
       "name": "プロモーションカード",
-      "count": 621,
+      "count": 633,
       "file": "cards/dragonball-ja/584901.json",
-      "version": "1b90e40a1cef",
+      "version": "3cc48c36923a",
       "order": 1
     }
   ]

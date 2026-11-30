@@ -1,0 +1,829 @@
+{
+  "id": "584012",
+  "name": "ブースターパック REACH THE GOD [FB12]",
+  "code": "FB12",
+  "cards": [
+    {
+      "number": "FB12-001",
+      "name": "ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-001_f.webp"
+    },
+    {
+      "number": "FB12-001",
+      "name": "ベジータ",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-001_f_p1.webp"
+    },
+    {
+      "number": "FB12-002",
+      "name": "亀仙人",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-002.webp"
+    },
+    {
+      "number": "FB12-003",
+      "name": "クリリン",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-003.webp"
+    },
+    {
+      "number": "FB12-005",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-005.webp"
+    },
+    {
+      "number": "FB12-006",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-006.webp"
+    },
+    {
+      "number": "FB12-007",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-007.webp"
+    },
+    {
+      "number": "FB12-008",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-008.webp"
+    },
+    {
+      "number": "FB12-009",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-009.webp"
+    },
+    {
+      "number": "FB12-009",
+      "name": "孫悟空",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-009_p1.webp"
+    },
+    {
+      "number": "FB12-010",
+      "name": "孫悟天",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-010.webp"
+    },
+    {
+      "number": "FB12-011",
+      "name": "孫悟飯：青年期",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-011.webp"
+    },
+    {
+      "number": "FB12-012",
+      "name": "孫悟飯：青年期",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-012.webp"
+    },
+    {
+      "number": "FB12-013",
+      "name": "天津飯",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-013.webp"
+    },
+    {
+      "number": "FB12-014",
+      "name": "トランクス：幼年期",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-014.webp"
+    },
+    {
+      "number": "FB12-015",
+      "name": "ピッコロ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-015.webp"
+    },
+    {
+      "number": "FB12-016",
+      "name": "ブルマ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-016.webp"
+    },
+    {
+      "number": "FB12-017",
+      "name": "ブルマ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-017.webp"
+    },
+    {
+      "number": "FB12-017",
+      "name": "ブルマ",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-017_p1.webp"
+    },
+    {
+      "number": "FB12-018",
+      "name": "ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-018.webp"
+    },
+    {
+      "number": "FB12-019",
+      "name": "ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-019.webp"
+    },
+    {
+      "number": "FB12-020",
+      "name": "ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-020.webp"
+    },
+    {
+      "number": "FB12-020",
+      "name": "ベジータ",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-020_p1.webp"
+    },
+    {
+      "number": "FB12-021",
+      "name": "ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-021.webp"
+    },
+    {
+      "number": "FB12-021",
+      "name": "ベジータ",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-021_p1.webp"
+    },
+    {
+      "number": "FB12-022",
+      "name": "ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-022.webp"
+    },
+    {
+      "number": "FB12-023",
+      "name": "ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-023.webp"
+    },
+    {
+      "number": "FB12-023",
+      "name": "ベジータ",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-023_p1.webp"
+    },
+    {
+      "number": "FB12-024",
+      "name": "もう1人の蒼き戦士",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-024.webp"
+    },
+    {
+      "number": "FB12-025",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-025_f.webp"
+    },
+    {
+      "number": "FB12-025",
+      "name": "孫悟空",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-025_f_p1.webp"
+    },
+    {
+      "number": "FB12-026",
+      "name": "ゴテンクス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-026.webp"
+    },
+    {
+      "number": "FB12-027",
+      "name": "ゴテンクス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-027.webp"
+    },
+    {
+      "number": "FB12-028",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-028.webp"
+    },
+    {
+      "number": "FB12-029",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-029.webp"
+    },
+    {
+      "number": "FB12-030",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-030.webp"
+    },
+    {
+      "number": "FB12-031",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-031.webp"
+    },
+    {
+      "number": "FB12-031",
+      "name": "孫悟空",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-031_p1.webp"
+    },
+    {
+      "number": "FB12-032",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-032.webp"
+    },
+    {
+      "number": "FB12-033",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-033.webp"
+    },
+    {
+      "number": "FB12-033",
+      "name": "孫悟空",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-033_p1.webp"
+    },
+    {
+      "number": "FB12-034",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-034.webp"
+    },
+    {
+      "number": "FB12-035",
+      "name": "孫悟天/トランクス：幼年期",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-035.webp"
+    },
+    {
+      "number": "FB12-036",
+      "name": "孫悟天/トランクス：幼年期",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-036.webp"
+    },
+    {
+      "number": "FB12-036",
+      "name": "孫悟天/トランクス：幼年期",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-036_p1.webp"
+    },
+    {
+      "number": "FB12-037",
+      "name": "孫悟飯：青年期",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-037.webp"
+    },
+    {
+      "number": "FB12-038",
+      "name": "孫悟飯：青年期",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-038.webp"
+    },
+    {
+      "number": "FB12-038",
+      "name": "孫悟飯：青年期",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-038_p1.webp"
+    },
+    {
+      "number": "FB12-039",
+      "name": "チチ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-039.webp"
+    },
+    {
+      "number": "FB12-040",
+      "name": "ビーデル",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-040.webp"
+    },
+    {
+      "number": "FB12-041",
+      "name": "ビーデル",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-041.webp"
+    },
+    {
+      "number": "FB12-041",
+      "name": "ビーデル",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-041_p1.webp"
+    },
+    {
+      "number": "FB12-042",
+      "name": "ブルマ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-042.webp"
+    },
+    {
+      "number": "FB12-043",
+      "name": "ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-043.webp"
+    },
+    {
+      "number": "FB12-044",
+      "name": "ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-044.webp"
+    },
+    {
+      "number": "FB12-045",
+      "name": "ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-045.webp"
+    },
+    {
+      "number": "FB12-045",
+      "name": "ベジータ",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-045_p1.webp"
+    },
+    {
+      "number": "FB12-046",
+      "name": "ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-046.webp"
+    },
+    {
+      "number": "FB12-047",
+      "name": "ベジット",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-047.webp"
+    },
+    {
+      "number": "FB12-048",
+      "name": "超サイヤ人ゴッドの伝説",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-048.webp"
+    },
+    {
+      "number": "FB12-049",
+      "name": "ビルス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-049_f.webp"
+    },
+    {
+      "number": "FB12-049",
+      "name": "ビルス",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-049_f_p1.webp"
+    },
+    {
+      "number": "FB12-050",
+      "name": "アラク",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-050.webp"
+    },
+    {
+      "number": "FB12-051",
+      "name": "イワン",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-051.webp"
+    },
+    {
+      "number": "FB12-052",
+      "name": "ウイス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-052.webp"
+    },
+    {
+      "number": "FB12-053",
+      "name": "ウイス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-053.webp"
+    },
+    {
+      "number": "FB12-053",
+      "name": "ウイス",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-053_p1.webp"
+    },
+    {
+      "number": "FB12-054",
+      "name": "キテラ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-054.webp"
+    },
+    {
+      "number": "FB12-055",
+      "name": "ジーン",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-055.webp"
+    },
+    {
+      "number": "FB12-056",
+      "name": "神龍",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-056.webp"
+    },
+    {
+      "number": "FB12-056",
+      "name": "神龍",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-056_p1.webp"
+    },
+    {
+      "number": "FB12-057",
+      "name": "シドラ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-057.webp"
+    },
+    {
+      "number": "FB12-058",
+      "name": "シャンパ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-058.webp"
+    },
+    {
+      "number": "FB12-059",
+      "name": "ビルス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-059.webp"
+    },
+    {
+      "number": "FB12-060",
+      "name": "ビルス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-060.webp"
+    },
+    {
+      "number": "FB12-061",
+      "name": "ビルス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-061.webp"
+    },
+    {
+      "number": "FB12-061",
+      "name": "ビルス",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-061_p1.webp"
+    },
+    {
+      "number": "FB12-062",
+      "name": "ビルス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-062.webp"
+    },
+    {
+      "number": "FB12-062",
+      "name": "ビルス",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-062_p1.webp"
+    },
+    {
+      "number": "FB12-063",
+      "name": "ビルス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-063.webp"
+    },
+    {
+      "number": "FB12-063",
+      "name": "ビルス",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-063_p1.webp"
+    },
+    {
+      "number": "FB12-064",
+      "name": "ベルモッド",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-064.webp"
+    },
+    {
+      "number": "FB12-065",
+      "name": "ヘレス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-065.webp"
+    },
+    {
+      "number": "FB12-066",
+      "name": "魔人ブウ：悪",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-066.webp"
+    },
+    {
+      "number": "FB12-067",
+      "name": "魔人ブウ：悪",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-067.webp"
+    },
+    {
+      "number": "FB12-068",
+      "name": "魔人ブウ：純粋",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-068.webp"
+    },
+    {
+      "number": "FB12-069",
+      "name": "モスコ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-069.webp"
+    },
+    {
+      "number": "FB12-070",
+      "name": "ラムーシ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-070.webp"
+    },
+    {
+      "number": "FB12-071",
+      "name": "リキール",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-071.webp"
+    },
+    {
+      "number": "FB12-072",
+      "name": "破壊神の審判",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-072.webp"
+    },
+    {
+      "number": "FB12-073",
+      "name": "ウイス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-073_f.webp"
+    },
+    {
+      "number": "FB12-073",
+      "name": "ウイス",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-073_f_p1.webp"
+    },
+    {
+      "number": "FB12-074",
+      "name": "アワモ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-074.webp"
+    },
+    {
+      "number": "FB12-075",
+      "name": "ヴァドス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-075.webp"
+    },
+    {
+      "number": "FB12-075",
+      "name": "ヴァドス",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-075_p1.webp"
+    },
+    {
+      "number": "FB12-076",
+      "name": "ウイス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-076.webp"
+    },
+    {
+      "number": "FB12-076",
+      "name": "ウイス",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-076_p1.webp"
+    },
+    {
+      "number": "FB12-077",
+      "name": "ウイス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-077.webp"
+    },
+    {
+      "number": "FB12-077",
+      "name": "ウイス",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-077_p1.webp"
+    },
+    {
+      "number": "FB12-078",
+      "name": "カンパーリ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-078.webp"
+    },
+    {
+      "number": "FB12-079",
+      "name": "クカテル",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-079.webp"
+    },
+    {
+      "number": "FB12-080",
+      "name": "クス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-080.webp"
+    },
+    {
+      "number": "FB12-080",
+      "name": "クス",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-080_p1.webp"
+    },
+    {
+      "number": "FB12-081",
+      "name": "コニック",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-081.webp"
+    },
+    {
+      "number": "FB12-082",
+      "name": "コルン",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-082.webp"
+    },
+    {
+      "number": "FB12-083",
+      "name": "サワア",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-083.webp"
+    },
+    {
+      "number": "FB12-084",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-084.webp"
+    },
+    {
+      "number": "FB12-085",
+      "name": "孫悟空/ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-085.webp"
+    },
+    {
+      "number": "FB12-086",
+      "name": "大神官",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-086.webp"
+    },
+    {
+      "number": "FB12-087",
+      "name": "パイクーハン",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-087.webp"
+    },
+    {
+      "number": "FB12-088",
+      "name": "マティーヌ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-088.webp"
+    },
+    {
+      "number": "FB12-089",
+      "name": "マルカリータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-089.webp"
+    },
+    {
+      "number": "FB12-090",
+      "name": "モヒイト",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-090.webp"
+    },
+    {
+      "number": "FB12-091",
+      "name": "予言魚",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-091.webp"
+    },
+    {
+      "number": "FB12-093",
+      "name": "圧倒的な見切り",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-093.webp"
+    },
+    {
+      "number": "FB12-094",
+      "name": "宇宙空間の移動",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-094.webp"
+    },
+    {
+      "number": "FB12-095",
+      "name": "神技の体現者",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-095.webp"
+    },
+    {
+      "number": "FB12-096",
+      "name": "破壊神の師匠",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-096.webp"
+    },
+    {
+      "number": "FB12-096",
+      "name": "破壊神の師匠",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-096_p1.webp"
+    },
+    {
+      "number": "FB12-097",
+      "name": "ソルベ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-097_f.webp"
+    },
+    {
+      "number": "FB12-097",
+      "name": "ソルベ",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-097_f_p1.webp"
+    },
+    {
+      "number": "FB12-098",
+      "name": "ゴールデンフリーザ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-098.webp"
+    },
+    {
+      "number": "FB12-099",
+      "name": "ゴールデンフリーザ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-099.webp"
+    },
+    {
+      "number": "FB12-099",
+      "name": "ゴールデンフリーザ",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-099_p1.webp"
+    },
+    {
+      "number": "FB12-101",
+      "name": "シサミ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-101.webp"
+    },
+    {
+      "number": "FB12-104",
+      "name": "ソルベ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-104.webp"
+    },
+    {
+      "number": "FB12-105",
+      "name": "ソルベ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-105.webp"
+    },
+    {
+      "number": "FB12-105",
+      "name": "ソルベ",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-105_p1.webp"
+    },
+    {
+      "number": "FB12-108",
+      "name": "トランクス：幼年期",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-108.webp"
+    },
+    {
+      "number": "FB12-109",
+      "name": "バビディ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-109.webp"
+    },
+    {
+      "number": "FB12-110",
+      "name": "ピラフ/シュウ/マイ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-110.webp"
+    },
+    {
+      "number": "FB12-110",
+      "name": "ピラフ/シュウ/マイ",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-110_p1.webp"
+    },
+    {
+      "number": "FB12-111",
+      "name": "フリーザ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-111.webp"
+    },
+    {
+      "number": "FB12-113",
+      "name": "フリーザ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-113.webp"
+    },
+    {
+      "number": "FB12-114",
+      "name": "フリーザ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-114.webp"
+    },
+    {
+      "number": "FB12-115",
+      "name": "フリーザ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-115.webp"
+    },
+    {
+      "number": "FB12-116",
+      "name": "フリーザ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-116.webp"
+    },
+    {
+      "number": "FB12-117",
+      "name": "フリーザ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-117.webp"
+    },
+    {
+      "number": "FB12-117",
+      "name": "フリーザ",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-117_p1.webp"
+    },
+    {
+      "number": "FB12-118",
+      "name": "ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-118.webp"
+    },
+    {
+      "number": "FB12-119",
+      "name": "ドラゴンボール",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-119.webp"
+    },
+    {
+      "number": "FB12-119",
+      "name": "ドラゴンボール",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-119_p1.webp"
+    },
+    {
+      "number": "FB12-121",
+      "name": "ベジータ",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-121.webp"
+    },
+    {
+      "number": "FB12-121",
+      "name": "ベジータ",
+      "variant": "p2",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-121_p2.webp"
+    },
+    {
+      "number": "FB12-122",
+      "name": "孫悟空",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-122.webp"
+    },
+    {
+      "number": "FB12-122",
+      "name": "孫悟空",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-122_p1.webp"
+    },
+    {
+      "number": "FB12-122",
+      "name": "孫悟空",
+      "variant": "p2",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-122_p2.webp"
+    },
+    {
+      "number": "FB12-123",
+      "name": "ビルス",
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-123.webp"
+    },
+    {
+      "number": "FB12-123",
+      "name": "ビルス",
+      "variant": "p1",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-123_p1.webp"
+    },
+    {
+      "number": "FB12-123",
+      "name": "ビルス",
+      "variant": "p2",
+      "parallel": true,
+      "image": "https://www.dbs-cardgame.com/fw/images/cards/card/jp/FB12-123_p2.webp"
+    }
+  ]
+}

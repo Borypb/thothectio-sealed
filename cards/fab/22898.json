@@ -31,7 +31,7 @@
           "sub": "Normal",
           "usd": 0.19,
           "low": 0.19,
-          "mid": 1.45
+          "mid": 2.69
         }
       ]
     },
@@ -65,7 +65,7 @@
           "sub": "Normal",
           "usd": 1.12,
           "low": 1.5,
-          "mid": 11.62
+          "mid": 11.83
         }
       ]
     },
@@ -116,8 +116,8 @@
         {
           "sub": "Normal",
           "usd": 1.06,
-          "low": 1.49,
-          "mid": 3.54
+          "low": 1.47,
+          "mid": 1.49
         }
       ]
     },
@@ -279,7 +279,7 @@
           "sub": "Normal",
           "usd": 0.25,
           "low": 0.25,
-          "mid": 0.28
+          "mid": 0.25
         }
       ]
     },
@@ -314,7 +314,7 @@
           "sub": "Normal",
           "usd": 0.3,
           "low": 0.3,
-          "mid": 0.39
+          "mid": 0.4
         }
       ]
     },
@@ -469,7 +469,14 @@
       "type": "Token",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/489142_200w.jpg",
       "url": "https://www.tcgplayer.com/product/489142/flesh-and-blood-tcg-blitz-deck-outsiders-arakni-bloodrot-pox",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 0.19,
+          "low": 4.18,
+          "mid": 4.18
+        }
+      ]
     },
     {
       "id": 489143,
@@ -492,5 +499,5 @@
       "prices": []
     }
   ],
-  "pricesAt": "2026-11-29"
+  "pricesAt": "2026-11-30"
 }

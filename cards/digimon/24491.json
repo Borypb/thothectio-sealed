@@ -9,7 +9,14 @@
       "type": "Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/662470_200w.jpg",
       "url": "https://www.tcgplayer.com/product/668154/digimon-card-game-starter-deck-22-amethyst-mandala-advanced-deck-set-release-event-cards-defense-plug-in-f",
-      "prices": [],
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 1.99,
+          "low": 1.99,
+          "mid": 1.99
+        }
+      ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/668154_200w.jpg"
     },
     {
@@ -20,7 +27,14 @@
       "type": "Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/663162_200w.jpg",
       "url": "https://www.tcgplayer.com/product/668155/digimon-card-game-starter-deck-22-amethyst-mandala-advanced-deck-set-release-event-cards-high-speed-plug-in-h",
-      "prices": [],
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 1.99,
+          "low": 1.99,
+          "mid": 1.99
+        }
+      ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/668155_200w.jpg"
     },
     {
@@ -57,5 +71,5 @@
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/668160_200w.jpg"
     }
   ],
-  "pricesAt": "2026-11-29"
+  "pricesAt": "2026-11-30"
 }

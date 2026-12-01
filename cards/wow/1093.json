@@ -44,6 +44,12 @@
       ],
       "prices": [
         {
+          "sub": "Normal",
+          "usd": 0.99,
+          "low": 0.99,
+          "mid": 0.99
+        },
+        {
           "sub": "Foil",
           "usd": 0.48,
           "low": 0.4,
@@ -628,7 +634,7 @@
           "sub": "Normal",
           "usd": 1,
           "low": 0.5,
-          "mid": 0.63
+          "mid": 2.25
         },
         {
           "sub": "Foil",
@@ -829,5 +835,5 @@
       "prices": []
     }
   ],
-  "pricesAt": "2026-11-30"
+  "pricesAt": "2026-12-01"
 }

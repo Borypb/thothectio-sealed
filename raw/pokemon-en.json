@@ -2,7 +2,7 @@
   "game": "pokemon",
   "lang": "en",
   "categoryId": 3,
-  "harvestedAt": "2026-11-30T14:34:07.854Z",
+  "harvestedAt": "2026-12-01T21:58:57.955Z",
   "groups": {
     "604": {
       "name": "Base Set",
@@ -6120,7 +6120,7 @@
     "1919": {
       "name": "SM - Guardians Rising",
       "abbreviation": "SM02",
-      "modifiedOn": "2026-11-25T07:56:21.253",
+      "modifiedOn": "2026-11-30T17:36:15.64",
       "publishedOn": "2017-05-05",
       "setCode": "sm2",
       "products": [
@@ -6769,7 +6769,7 @@
     "2069": {
       "name": "SM Trainer Kit: Lycanroc & Alolan Raichu",
       "abbreviation": "SMK1",
-      "modifiedOn": "2026-05-12T18:24:21.697",
+      "modifiedOn": "2026-12-01T13:58:48.58",
       "publishedOn": "2017-04-21",
       "products": [
         {
@@ -7853,7 +7853,7 @@
     "2289": {
       "name": "Blister Exclusives",
       "abbreviation": "BLE",
-      "modifiedOn": "2026-11-12T18:57:10.63",
+      "modifiedOn": "2026-11-30T17:25:40.073",
       "products": []
     },
     "2295": {
@@ -13492,7 +13492,7 @@
     "2585": {
       "name": "SWSH01: Sword & Shield Base Set",
       "abbreviation": "SWSH01",
-      "modifiedOn": "2026-11-11T20:16:08.17",
+      "modifiedOn": "2026-11-30T14:28:12.097",
       "publishedOn": "2020-02-07",
       "setCode": "swsh1",
       "products": [
@@ -14376,7 +14376,7 @@
     "2686": {
       "name": "Battle Academy",
       "abbreviation": "BTA",
-      "modifiedOn": "2026-06-19T03:04:36.477",
+      "modifiedOn": "2026-11-30T16:08:59.353",
       "publishedOn": "2020-07-31",
       "products": [
         {
@@ -19044,7 +19044,7 @@
     },
     "23330": {
       "name": "My First Battle",
-      "modifiedOn": "2025-10-08T18:54:49.893",
+      "modifiedOn": "2026-12-01T12:46:25.733",
       "publishedOn": "2023-09-29",
       "setCode": "mfb",
       "products": [
@@ -19744,7 +19744,7 @@
     "23520": {
       "name": "Battle Academy 2024",
       "abbreviation": "BA24",
-      "modifiedOn": "2025-06-16T17:22:44.953",
+      "modifiedOn": "2026-11-30T17:38:49.91",
       "publishedOn": "2024-06-21",
       "products": [
         {
@@ -21729,7 +21729,7 @@
     "24382": {
       "name": "SVE: Scarlet & Violet Energies",
       "abbreviation": "SVE",
-      "modifiedOn": "2026-11-11T01:11:50.253",
+      "modifiedOn": "2026-11-30T14:26:17.14",
       "publishedOn": "2023-03-31",
       "products": []
     },
@@ -21937,7 +21937,7 @@
     "24461": {
       "name": "MEE: Mega Evolution Energies",
       "abbreviation": "MEE",
-      "modifiedOn": "2026-11-20T19:54:13.48",
+      "modifiedOn": "2026-11-30T14:33:26.32",
       "publishedOn": "2025-09-26",
       "products": []
     },
@@ -22896,7 +22896,7 @@
     "24722": {
       "name": "ME: 30th Celebration",
       "abbreviation": "30C",
-      "modifiedOn": "2026-11-20T20:06:18.12",
+      "modifiedOn": "2026-12-01T14:38:32.557",
       "publishedOn": "2026-09-16",
       "setCode": "30th",
       "products": [
@@ -23307,6 +23307,14 @@
           "releasedOn": "2026-09-16",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/729930_200w.jpg",
           "url": "https://www.tcgplayer.com/product/729930/pokemon-me-30th-celebration-costco-pokemon-30th-celebration-2-pack-trainer-box-and-booster-bundle"
+        },
+        {
+          "tcgplayerId": 735958,
+          "name": "Pokémon 30th Celebration Mini Tin 4-Pack (Sam's Club)",
+          "kind": "mini_tin",
+          "releasedOn": "2026-09-16",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735958_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/735958/pokemon-me-30th-celebration-pokemon-30th-celebration-mini-tin-4-pack-sams-club"
         }
       ]
     },

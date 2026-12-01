@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "game": "pokemon",
   "lang": "en",
   "products": [
@@ -958,6 +958,20 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729930_200w.jpg",
       "source": {
         "tcgplayer": 729930
+      }
+    },
+    {
+      "id": "pkm-en-tcp735958",
+      "kind": "mini_tin",
+      "name": "Pokémon 30th Celebration Mini Tin 4-Pack (Sam's Club)",
+      "lang": "en",
+      "setIds": [
+        "pkm-30th"
+      ],
+      "releasedAt": "2026-09-16",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735958_200w.jpg",
+      "source": {
+        "tcgplayer": 735958
       }
     },
     {

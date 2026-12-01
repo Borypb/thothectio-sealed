@@ -14,7 +14,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.15,
           "low": 0.05,
-          "mid": 0.21
+          "mid": 0.25
         },
         {
           "sub": "1st Edition Normal",
@@ -147,9 +147,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 22.58,
-          "low": 18.1,
-          "mid": 29.76
+          "usd": 22.76,
+          "low": 18.25,
+          "mid": 30
         }
       ]
     },
@@ -183,7 +183,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.17,
           "low": 0.05,
-          "mid": 0.2
+          "mid": 0.21
         },
         {
           "sub": "1st Edition Normal",
@@ -216,9 +216,9 @@
         },
         {
           "sub": "1st Edition Normal",
-          "usd": 0.41,
+          "usd": 0.35,
           "low": 0.19,
-          "mid": 0.41
+          "mid": 0.35
         }
       ]
     },
@@ -256,7 +256,7 @@
         {
           "sub": "1st Edition Rainbow Foil",
           "usd": 398.95,
-          "low": 389.99,
+          "low": 397.95,
           "mid": 398.95
         },
         {
@@ -280,7 +280,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.08,
           "low": 0.04,
-          "mid": 0.13
+          "mid": 0.15
         },
         {
           "sub": "1st Edition Normal",
@@ -308,7 +308,14 @@
       "type": "Hero",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/225550_200w.jpg",
       "url": "https://www.tcgplayer.com/product/225550/flesh-and-blood-tcg-arcane-rising-azalea-viserai-rune-blood",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Unlimited Edition Normal",
+          "usd": 0.35,
+          "low": 0.35,
+          "mid": 0.35
+        }
+      ]
     },
     {
       "id": 225551,
@@ -329,19 +336,19 @@
           "sub": "1st Edition Normal",
           "usd": 3.92,
           "low": 2.49,
-          "mid": 4.82
+          "mid": 4.91
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 3.7,
+          "usd": 3.55,
           "low": 1.3,
-          "mid": 3.7
+          "mid": 3.67
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 5.93,
+          "usd": 5.27,
           "low": 4.49,
-          "mid": 6.25
+          "mid": 6.36
         }
       ]
     },
@@ -395,7 +402,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.71,
           "low": 0.28,
-          "mid": 0.75
+          "mid": 0.77
         },
         {
           "sub": "1st Edition Normal",
@@ -466,9 +473,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 3.6,
+          "usd": 3.38,
           "low": 1.77,
-          "mid": 3.49
+          "mid": 3.4
         }
       ]
     },
@@ -505,9 +512,9 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.66,
+          "usd": 0.63,
           "low": 0.1,
-          "mid": 0.9
+          "mid": 0.95
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -707,7 +714,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.2,
           "low": 0.16,
-          "mid": 0.29
+          "mid": 0.28
         }
       ]
     },
@@ -729,9 +736,9 @@
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 10.84,
-          "low": 9.83,
-          "mid": 10.84
+          "usd": 10.34,
+          "low": 8.99,
+          "mid": 10.34
         },
         {
           "sub": "1st Edition Normal",
@@ -771,9 +778,9 @@
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 29.68,
+          "usd": 28,
           "low": 22.5,
-          "mid": 29.68
+          "mid": 28
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -814,7 +821,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.25,
           "low": 0.1,
-          "mid": 0.33
+          "mid": 0.35
         }
       ]
     },
@@ -902,9 +909,9 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.26,
+          "usd": 0.21,
           "low": 0.05,
-          "mid": 0.27
+          "mid": 0.25
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -920,7 +927,7 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.55,
+          "usd": 0.53,
           "low": 0.25,
           "mid": 0.6
         }
@@ -945,7 +952,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.1,
           "low": 0.04,
-          "mid": 0.15
+          "mid": 0.16
         }
       ]
     },
@@ -1025,7 +1032,14 @@
       "type": "Hero;Weapon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/225591_200w.jpg",
       "url": "https://www.tcgplayer.com/product/225591/flesh-and-blood-tcg-arcane-rising-crucible-of-aetherweave-viserai-rune-blood",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Unlimited Edition Normal",
+          "usd": 0.35,
+          "low": 0.35,
+          "mid": 0.35
+        }
+      ]
     },
     {
       "id": 225593,
@@ -1039,21 +1053,21 @@
       "prices": [
         {
           "sub": "1st Edition Normal",
-          "usd": 0.5,
+          "usd": 0.49,
           "low": 0.02,
-          "mid": 0.5
+          "mid": 0.49
         },
         {
           "sub": "Unlimited Edition Normal",
           "usd": 0.1,
           "low": 0.03,
-          "mid": 0.18
+          "mid": 0.19
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 2.9,
+          "usd": 2.45,
           "low": 1.74,
-          "mid": 2.9
+          "mid": 2.45
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -1075,9 +1089,9 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.18,
+          "usd": 0.19,
           "low": 0.04,
-          "mid": 0.18
+          "mid": 0.19
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -1118,7 +1132,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.38,
           "low": 0.05,
-          "mid": 0.26
+          "mid": 0.3
         }
       ]
     },
@@ -1134,27 +1148,27 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.15,
+          "usd": 0.16,
           "low": 0.02,
-          "mid": 0.15
+          "mid": 0.16
         },
         {
           "sub": "1st Edition Rainbow Foil",
           "usd": 2,
           "low": 1.48,
-          "mid": 1.8
+          "mid": 1.72
         },
         {
           "sub": "1st Edition Normal",
-          "usd": 0.37,
+          "usd": 0.38,
           "low": 0.05,
-          "mid": 0.37
+          "mid": 0.38
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.27,
+          "usd": 0.25,
           "low": 0.09,
-          "mid": 0.27
+          "mid": 0.25
         }
       ]
     },
@@ -1177,7 +1191,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.08,
           "low": 0.04,
-          "mid": 0.15
+          "mid": 0.18
         }
       ]
     },
@@ -1216,14 +1230,14 @@
         {
           "sub": "1st Edition Rainbow Foil",
           "usd": 10.71,
-          "low": 32.99,
-          "mid": 41.5
+          "low": 31.96,
+          "mid": 32.5
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 3.01,
+          "usd": 3,
           "low": 2.24,
-          "mid": 3.24
+          "mid": 3.23
         }
       ]
     },
@@ -1276,9 +1290,9 @@
       "prices": [
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 8.28,
+          "usd": 6.97,
           "low": 4.69,
-          "mid": 8.28
+          "mid": 6.97
         },
         {
           "sub": "1st Edition Normal",
@@ -1296,7 +1310,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.1,
           "low": 0.09,
-          "mid": 0.28
+          "mid": 0.25
         }
       ]
     },
@@ -1318,9 +1332,9 @@
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 23.46,
+          "usd": 23.03,
           "low": 19.98,
-          "mid": 23.46
+          "mid": 23.03
         },
         {
           "sub": "Unlimited Edition Normal",
@@ -1392,19 +1406,19 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.14,
           "low": 0.05,
-          "mid": 0.22
+          "mid": 0.24
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 11.48,
-          "low": 9.95,
-          "mid": 11.48
+          "usd": 9.9,
+          "low": 9.86,
+          "mid": 9.9
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.73,
           "low": 0.5,
-          "mid": 0.83
+          "mid": 0.89
         }
       ]
     },
@@ -1440,7 +1454,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.88,
           "low": 0.5,
-          "mid": 0.91
+          "mid": 0.98
         }
       ]
     },
@@ -1476,7 +1490,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 2.99,
           "low": 1.93,
-          "mid": 2.65
+          "mid": 2.79
         }
       ]
     },
@@ -1494,25 +1508,25 @@
           "sub": "1st Edition Normal",
           "usd": 0.27,
           "low": 0.27,
-          "mid": 0.55
+          "mid": 0.5
         },
         {
           "sub": "Unlimited Edition Normal",
           "usd": 0.17,
           "low": 0.1,
-          "mid": 0.2
+          "mid": 0.23
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 16.38,
-          "low": 14.49,
-          "mid": 16.38
+          "usd": 15.45,
+          "low": 14.43,
+          "mid": 15.45
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.92,
           "low": 0.4,
-          "mid": 0.75
+          "mid": 0.85
         }
       ]
     },
@@ -1536,7 +1550,7 @@
           "sub": "1st Edition Normal",
           "usd": 0.2,
           "low": 0.2,
-          "mid": 0.55
+          "mid": 0.56
         },
         {
           "sub": "Unlimited Edition Normal",
@@ -1548,7 +1562,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.57,
           "low": 0.49,
-          "mid": 0.74
+          "mid": 0.75
         }
       ]
     },
@@ -1642,15 +1656,15 @@
         },
         {
           "sub": "1st Edition Normal",
-          "usd": 0.49,
+          "usd": 0.5,
           "low": 0.04,
-          "mid": 0.49
+          "mid": 0.5
         },
         {
           "sub": "Unlimited Edition Normal",
           "usd": 0.06,
           "low": 0.04,
-          "mid": 0.16
+          "mid": 0.2
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -1689,7 +1703,7 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.25,
+          "usd": 0.26,
           "low": 0.14,
           "mid": 0.26
         }
@@ -1720,7 +1734,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.1,
           "low": 0.04,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -1759,9 +1773,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.96,
+          "usd": 0.71,
           "low": 0.2,
-          "mid": 0.72
+          "mid": 0.74
         }
       ]
     },
@@ -1782,9 +1796,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 55.36,
-          "low": 41.49,
-          "mid": 55.36
+          "usd": 53.81,
+          "low": 41,
+          "mid": 53
         }
       ]
     },
@@ -1834,9 +1848,9 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 2.95,
+          "usd": 2.76,
           "low": 1.16,
-          "mid": 5.7
+          "mid": 6.11
         },
         {
           "sub": "1st Edition Normal",
@@ -1853,8 +1867,8 @@
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 15.96,
-          "low": 18,
-          "mid": 20.58
+          "low": 15.16,
+          "mid": 19.99
         }
       ]
     },
@@ -1869,8 +1883,8 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 10.46,
-          "low": 9.25,
+          "usd": 10.61,
+          "low": 9,
           "mid": 11.7
         },
         {
@@ -1888,7 +1902,7 @@
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 24.34,
-          "low": 24.89,
+          "low": 17.34,
           "mid": 25
         }
       ]
@@ -1912,7 +1926,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 4.59,
           "low": 3.7,
-          "mid": 5.46
+          "mid": 5.25
         },
         {
           "sub": "1st Edition Normal",
@@ -1924,7 +1938,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 7.53,
           "low": 7.88,
-          "mid": 12.05
+          "mid": 11.99
         }
       ]
     },
@@ -1955,7 +1969,7 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.86,
+          "usd": 0.82,
           "low": 0.1,
           "mid": 1
         },
@@ -1968,8 +1982,8 @@
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 6.35,
-          "low": 4.86,
-          "mid": 7.98
+          "low": 4.36,
+          "mid": 7
         }
       ]
     },
@@ -1991,7 +2005,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.36,
           "low": 0.15,
-          "mid": 0.5
+          "mid": 0.52
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -2002,8 +2016,8 @@
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.46,
-          "low": 0.46,
-          "mid": 2
+          "low": 0.39,
+          "mid": 1.99
         }
       ]
     },
@@ -2052,9 +2066,9 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 2.22,
+          "usd": 2.12,
           "low": 1.67,
-          "mid": 2.46
+          "mid": 2.35
         },
         {
           "sub": "1st Edition Normal",
@@ -2064,8 +2078,8 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 3.87,
-          "low": 4.35,
+          "usd": 3.91,
+          "low": 3,
           "mid": 6.49
         }
       ]
@@ -2118,7 +2132,7 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.1,
+          "usd": 0.13,
           "low": 0.03,
           "mid": 0.22
         },
@@ -2138,7 +2152,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.15,
           "low": 0.05,
-          "mid": 0.29
+          "mid": 0.3
         }
       ]
     },
@@ -2168,7 +2182,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.13,
           "low": 0.03,
-          "mid": 0.2
+          "mid": 0.21
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -2244,7 +2258,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.09,
           "low": 0.05,
-          "mid": 0.25
+          "mid": 0.24
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -2274,7 +2288,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.53,
           "low": 0.28,
-          "mid": 0.93
+          "mid": 0.95
         },
         {
           "sub": "1st Edition Normal",
@@ -2328,7 +2342,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.33,
           "low": 0.2,
-          "mid": 0.35
+          "mid": 0.37
         }
       ]
     },
@@ -2358,7 +2372,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.14,
           "low": 0.05,
-          "mid": 0.24
+          "mid": 0.25
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -2392,7 +2406,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.05,
           "low": 0.02,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "1st Edition Normal",
@@ -2450,7 +2464,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.08,
           "low": 0.01,
-          "mid": 0.17
+          "mid": 0.18
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -2480,7 +2494,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.06,
           "low": 0.02,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -2548,7 +2562,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.83,
           "low": 0.25,
-          "mid": 0.7
+          "mid": 0.64
         }
       ]
     },
@@ -2572,7 +2586,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.13,
           "low": 0.03,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -2612,7 +2626,7 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.15,
+          "usd": 0.16,
           "low": 0.04,
           "mid": 0.2
         },
@@ -2674,9 +2688,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.25,
+          "usd": 0.33,
           "low": 0.11,
-          "mid": 0.26
+          "mid": 0.27
         }
       ]
     },
@@ -2710,7 +2724,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.12,
           "low": 0.02,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -2794,7 +2808,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.33,
           "low": 0.05,
-          "mid": 0.33
+          "mid": 0.37
         }
       ]
     },
@@ -2834,13 +2848,13 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.07,
           "low": 0.01,
-          "mid": 0.16
+          "mid": 0.17
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.24,
+          "usd": 0.25,
           "low": 0.08,
-          "mid": 0.24
+          "mid": 0.25
         }
       ]
     },
@@ -2858,7 +2872,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.08,
           "low": 0.02,
-          "mid": 0.16
+          "mid": 0.18
         },
         {
           "sub": "1st Edition Normal",
@@ -2925,14 +2939,14 @@
         {
           "sub": "Unlimited Edition Normal",
           "usd": 0.2,
-          "low": 0.05,
-          "mid": 0.24
+          "low": 0.09,
+          "mid": 0.25
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 2.24,
+          "usd": 2.26,
           "low": 2.24,
-          "mid": 3
+          "mid": 2.77
         }
       ]
     },
@@ -2948,9 +2962,9 @@
       "prices": [
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 1.42,
+          "usd": 1,
           "low": 0.98,
-          "mid": 1.42
+          "mid": 1
         },
         {
           "sub": "Unlimited Edition Normal",
@@ -2984,7 +2998,7 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.16,
+          "usd": 0.18,
           "low": 0.05,
           "mid": 0.2
         },
@@ -3043,9 +3057,9 @@
       "prices": [
         {
           "sub": "1st Edition Normal",
-          "usd": 0.6,
+          "usd": 0.55,
           "low": 0.1,
-          "mid": 0.6
+          "mid": 0.55
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -3081,7 +3095,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.07,
           "low": 0.01,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -3166,9 +3180,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 82.16,
-          "low": 69.99,
-          "mid": 82
+          "usd": 77.97,
+          "low": 70.5,
+          "mid": 85.59
         }
       ]
     },
@@ -3191,7 +3205,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.12,
           "low": 0.04,
-          "mid": 0.21
+          "mid": 0.25
         }
       ]
     },
@@ -3212,7 +3226,7 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.19,
+          "usd": 0.2,
           "low": 0.05,
           "mid": 0.2
         },
@@ -3226,7 +3240,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.98,
           "low": 0.55,
-          "mid": 0.97
+          "mid": 0.99
         }
       ]
     },
@@ -3258,13 +3272,13 @@
       "prices": [
         {
           "sub": "1st Edition Normal",
-          "usd": 2.2,
-          "low": 1.98,
-          "mid": 3.99
+          "usd": 2.18,
+          "low": 1.99,
+          "mid": 4.5
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 1.07,
+          "usd": 1.09,
           "low": 0.44,
           "mid": 1.13
         },
@@ -3299,7 +3313,7 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.2,
+          "usd": 0.19,
           "low": 0.09,
           "mid": 0.25
         }
@@ -3324,7 +3338,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 3.81,
           "low": 3.05,
-          "mid": 4.25
+          "mid": 3.99
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -3336,7 +3350,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 19.79,
           "low": 16.48,
-          "mid": 24.99
+          "mid": 22.5
         }
       ]
     },
@@ -3353,7 +3367,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 1.8,
           "low": 0.55,
-          "mid": 1.86
+          "mid": 1.83
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -3371,7 +3385,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 4.2,
           "low": 1.37,
-          "mid": 5.28
+          "mid": 5.06
         }
       ]
     },
@@ -3411,7 +3425,7 @@
           "sub": "1st Edition Normal",
           "usd": 1.38,
           "low": 1,
-          "mid": 3
+          "mid": 2.95
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -3421,15 +3435,15 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 1.25,
+          "usd": 1.13,
           "low": 0.75,
           "mid": 1.49
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 3.57,
-          "low": 2.61,
-          "mid": 5.5
+          "usd": 3.77,
+          "low": 2.99,
+          "mid": 5.75
         }
       ]
     },
@@ -3468,7 +3482,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.37,
           "low": 0.1,
-          "mid": 0.49
+          "mid": 0.5
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -3521,7 +3535,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.26,
           "low": 0.1,
-          "mid": 0.25
+          "mid": 0.27
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -3533,7 +3547,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 1.42,
           "low": 0.4,
-          "mid": 1.38
+          "mid": 1.27
         }
       ]
     },
@@ -3626,7 +3640,7 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 1.22,
+          "usd": 1.16,
           "low": 0.65,
           "mid": 1
         }
@@ -3640,7 +3654,14 @@
       "type": "Hero",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/225721_200w.jpg",
       "url": "https://www.tcgplayer.com/product/225721/flesh-and-blood-tcg-arcane-rising-kano-viserai-rune-blood",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Unlimited Edition Normal",
+          "usd": 0.35,
+          "low": 0.35,
+          "mid": 0.35
+        }
+      ]
     },
     {
       "id": 225723,
@@ -3670,7 +3691,14 @@
       "type": "Hero;Weapon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/225727_200w.jpg",
       "url": "https://www.tcgplayer.com/product/225727/flesh-and-blood-tcg-arcane-rising-kano-dracai-of-aether-teklo-plasma-pistol",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Unlimited Edition Normal",
+          "usd": 0.35,
+          "low": 0.35,
+          "mid": 0.35
+        }
+      ]
     },
     {
       "id": 225729,
@@ -3705,12 +3733,12 @@
         {
           "sub": "1st Edition Normal",
           "usd": 2.38,
-          "low": 1.35,
-          "mid": 2.79
+          "low": 1.31,
+          "mid": 3
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.93,
+          "usd": 0.98,
           "low": 0.65,
           "mid": 1.46
         },
@@ -3722,9 +3750,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 3.66,
+          "usd": 3.56,
           "low": 2,
-          "mid": 3.95
+          "mid": 4
         }
       ]
     },
@@ -3776,9 +3804,9 @@
       "prices": [
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 1.6,
+          "usd": 1.69,
           "low": 1.49,
-          "mid": 1.6
+          "mid": 1.69
         },
         {
           "sub": "Unlimited Edition Normal",
@@ -3832,7 +3860,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.39,
           "low": 0.1,
-          "mid": 0.42
+          "mid": 0.44
         }
       ]
     },
@@ -3862,7 +3890,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.1,
           "low": 0.03,
-          "mid": 0.22
+          "mid": 0.23
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -3904,7 +3932,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 1.06,
           "low": 0.5,
-          "mid": 0.82
+          "mid": 0.91
         }
       ]
     },
@@ -3956,7 +3984,7 @@
           "sub": "1st Edition Normal",
           "usd": 0.24,
           "low": 0.24,
-          "mid": 0.83
+          "mid": 0.65
         },
         {
           "sub": "Unlimited Edition Normal",
@@ -4026,13 +4054,13 @@
           "sub": "1st Edition Rainbow Foil",
           "usd": 4.64,
           "low": 3.17,
-          "mid": 7.3
+          "mid": 4.64
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.71,
           "low": 0.1,
-          "mid": 0.49
+          "mid": 0.48
         }
       ]
     },
@@ -4093,9 +4121,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.33,
+          "usd": 0.36,
           "low": 0.16,
-          "mid": 0.35
+          "mid": 0.36
         }
       ]
     },
@@ -4125,13 +4153,13 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.05,
           "low": 0.04,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.42,
           "low": 0.05,
-          "mid": 0.41
+          "mid": 0.37
         }
       ]
     },
@@ -4167,7 +4195,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.42,
           "low": 0.15,
-          "mid": 0.35
+          "mid": 0.39
         }
       ]
     },
@@ -4179,7 +4207,14 @@
       "type": "Hero;Weapon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/225755_200w.jpg",
       "url": "https://www.tcgplayer.com/product/225755/flesh-and-blood-tcg-arcane-rising-nebula-blade-viserai-rune-blood",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Unlimited Edition Normal",
+          "usd": 0.35,
+          "low": 0.35,
+          "mid": 0.35
+        }
+      ]
     },
     {
       "id": 225757,
@@ -4213,7 +4248,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.96,
           "low": 0.25,
-          "mid": 0.67
+          "mid": 0.75
         }
       ]
     },
@@ -4230,13 +4265,13 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.07,
           "low": 0.03,
-          "mid": 0.16
+          "mid": 0.2
         },
         {
           "sub": "1st Edition Normal",
-          "usd": 0.45,
+          "usd": 0.4,
           "low": 0.24,
-          "mid": 0.45
+          "mid": 0.4
         }
       ]
     },
@@ -4365,7 +4400,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.13,
           "low": 0.05,
-          "mid": 0.21
+          "mid": 0.25
         },
         {
           "sub": "1st Edition Normal",
@@ -4399,9 +4434,9 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.17,
+          "usd": 0.15,
           "low": 0.04,
-          "mid": 0.18
+          "mid": 0.19
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -4473,7 +4508,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.16,
           "low": 0.04,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -4495,15 +4530,15 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.09,
+          "usd": 0.08,
           "low": 0.03,
           "mid": 0.19
         },
         {
           "sub": "1st Edition Rainbow Foil",
           "usd": 0.54,
-          "low": 0.5,
-          "mid": 1.49
+          "low": 0.49,
+          "mid": 1.02
         },
         {
           "sub": "1st Edition Normal",
@@ -4579,7 +4614,7 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.06,
+          "usd": 0.05,
           "low": 0.02,
           "mid": 0.19
         },
@@ -4587,7 +4622,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.46,
           "low": 0.09,
-          "mid": 0.42
+          "mid": 0.41
         }
       ]
     },
@@ -4622,7 +4657,7 @@
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.2,
-          "low": 0.16,
+          "low": 0.19,
           "mid": 0.3
         }
       ]
@@ -4645,9 +4680,9 @@
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 2,
+          "usd": 2.01,
           "low": 1.48,
-          "mid": 2
+          "mid": 2.01
         },
         {
           "sub": "1st Edition Normal",
@@ -4681,9 +4716,9 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.2,
+          "usd": 0.19,
           "low": 0.1,
-          "mid": 0.23
+          "mid": 0.25
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -4695,7 +4730,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.96,
           "low": 0.5,
-          "mid": 1
+          "mid": 0.99
         }
       ]
     },
@@ -4719,7 +4754,7 @@
           "sub": "1st Edition Rainbow Foil",
           "usd": 2.71,
           "low": 0.5,
-          "mid": 1.24
+          "mid": 1.37
         },
         {
           "sub": "Unlimited Edition Normal",
@@ -4760,14 +4795,14 @@
         {
           "sub": "1st Edition Rainbow Foil",
           "usd": 15,
-          "low": 15.34,
+          "low": 15.33,
           "mid": 28.67
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 1.5,
           "low": 1.2,
-          "mid": 1.58
+          "mid": 1.55
         }
       ]
     },
@@ -4819,14 +4854,14 @@
         {
           "sub": "1st Edition Cold Foil",
           "usd": 1600,
-          "low": 1550,
+          "low": 1425,
           "mid": 2127.47
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 40.73,
-          "low": 32.6,
-          "mid": 45
+          "usd": 39.25,
+          "low": 38.5,
+          "mid": 48.12
         }
       ]
     },
@@ -4842,9 +4877,9 @@
       "prices": [
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 5.26,
+          "usd": 4.99,
           "low": 3.49,
-          "mid": 5.26
+          "mid": 5
         },
         {
           "sub": "Unlimited Edition Normal",
@@ -4890,9 +4925,9 @@
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 3.5,
+          "usd": 3.51,
           "low": 0.25,
-          "mid": 3.5
+          "mid": 3.51
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -4914,9 +4949,9 @@
       "prices": [
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 0.8,
+          "usd": 0.81,
           "low": 0.5,
-          "mid": 0.8
+          "mid": 0.81
         },
         {
           "sub": "1st Edition Normal",
@@ -4951,19 +4986,19 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.08,
           "low": 0.02,
-          "mid": 0.15
+          "mid": 0.16
         },
         {
           "sub": "1st Edition Cold Foil",
           "usd": 21.03,
-          "low": 25,
+          "low": 24,
           "mid": 29.99
         },
         {
           "sub": "1st Edition Normal",
           "usd": 0.2,
           "low": 0.18,
-          "mid": 0.3
+          "mid": 0.25
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -4985,9 +5020,9 @@
       "prices": [
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 2.35,
-          "low": 1.49,
-          "mid": 2.35
+          "usd": 2.24,
+          "low": 0.81,
+          "mid": 2.24
         },
         {
           "sub": "1st Edition Normal",
@@ -5034,13 +5069,13 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.59,
           "low": 0.35,
-          "mid": 0.99
+          "mid": 0.94
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 2.2,
-          "low": 1.99,
-          "mid": 2.83
+          "usd": 2.17,
+          "low": 1.49,
+          "mid": 2.9
         }
       ]
     },
@@ -5070,7 +5105,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.05,
           "low": 0.03,
-          "mid": 0.16
+          "mid": 0.18
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -5093,7 +5128,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.99,
           "low": 0.8,
-          "mid": 1.97
+          "mid": 1.99
         },
         {
           "sub": "1st Edition Normal",
@@ -5111,7 +5146,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 5.97,
           "low": 3.73,
-          "mid": 6.55
+          "mid": 6.81
         }
       ]
     },
@@ -5129,7 +5164,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.07,
           "low": 0.03,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -5171,7 +5206,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.06,
           "low": 0.04,
-          "mid": 0.16
+          "mid": 0.17
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -5181,7 +5216,7 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.15,
+          "usd": 0.12,
           "low": 0.05,
           "mid": 0.25
         }
@@ -5212,13 +5247,13 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.39,
           "low": 0.15,
-          "mid": 0.7
+          "mid": 0.73
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.76,
           "low": 0.45,
-          "mid": 0.82
+          "mid": 0.84
         }
       ]
     },
@@ -5252,9 +5287,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.26,
+          "usd": 0.31,
           "low": 0.1,
-          "mid": 0.31
+          "mid": 0.28
         }
       ]
     },
@@ -5278,7 +5313,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.06,
           "low": 0.04,
-          "mid": 0.15
+          "mid": 0.17
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -5288,9 +5323,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.27,
+          "usd": 0.28,
           "low": 0.05,
-          "mid": 0.27
+          "mid": 0.28
         }
       ]
     },
@@ -5313,13 +5348,13 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.37,
           "low": 0.08,
-          "mid": 0.65
+          "mid": 0.71
         },
         {
           "sub": "1st Edition Rainbow Foil",
           "usd": 40.99,
           "low": 34.99,
-          "mid": 38.87
+          "mid": 37.07
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -5348,20 +5383,20 @@
         {
           "sub": "1st Edition Rainbow Foil",
           "usd": 0.39,
-          "low": 0.19,
+          "low": 0.18,
           "mid": 0.39
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.13,
+          "usd": 0.14,
           "low": 0.04,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.27,
+          "usd": 0.5,
           "low": 0.1,
-          "mid": 0.27
+          "mid": 0.46
         }
       ]
     },
@@ -5377,9 +5412,9 @@
       "prices": [
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 1.96,
+          "usd": 1.99,
           "low": 1.2,
-          "mid": 1.96
+          "mid": 1.99
         },
         {
           "sub": "Unlimited Edition Normal",
@@ -5421,7 +5456,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.05,
           "low": 0.04,
-          "mid": 0.16
+          "mid": 0.17
         },
         {
           "sub": "1st Edition Normal",
@@ -5486,7 +5521,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.29,
           "low": 0.15,
-          "mid": 0.37
+          "mid": 0.31
         },
         {
           "sub": "1st Edition Normal",
@@ -5522,7 +5557,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.19,
           "low": 0.04,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "1st Edition Normal",
@@ -5532,9 +5567,9 @@
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 1.04,
+          "usd": 1.07,
           "low": 0.23,
-          "mid": 1.04
+          "mid": 1.07
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -5558,19 +5593,19 @@
           "sub": "1st Edition Normal",
           "usd": 0.25,
           "low": 0.24,
-          "mid": 0.5
+          "mid": 0.49
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 2.22,
+          "usd": 2.25,
           "low": 0.88,
-          "mid": 2.22
+          "mid": 2.25
         },
         {
           "sub": "Unlimited Edition Normal",
           "usd": 0.12,
           "low": 0.03,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -5604,15 +5639,15 @@
         },
         {
           "sub": "1st Edition Normal",
-          "usd": 0.77,
-          "low": 0.75,
+          "usd": 0.62,
+          "low": 0.61,
           "mid": 0.81
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 4.91,
           "low": 2.93,
-          "mid": 4.39
+          "mid": 4.4
         }
       ]
     },
@@ -5629,7 +5664,7 @@
         {
           "sub": "1st Edition Rainbow Foil",
           "usd": 4.25,
-          "low": 1.78,
+          "low": 1.75,
           "mid": 4.25
         },
         {
@@ -5642,7 +5677,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.1,
           "low": 0.04,
-          "mid": 0.16
+          "mid": 0.17
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -5684,7 +5719,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.59,
           "low": 0.19,
-          "mid": 0.43
+          "mid": 0.49
         }
       ]
     },
@@ -5702,7 +5737,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.14,
           "low": 0.05,
-          "mid": 0.23
+          "mid": 0.22
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -5713,7 +5748,7 @@
         {
           "sub": "1st Edition Normal",
           "usd": 0.1,
-          "low": 0.19,
+          "low": 0.1,
           "mid": 0.49
         },
         {
@@ -5756,7 +5791,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.06,
           "low": 0.05,
-          "mid": 0.22
+          "mid": 0.25
         }
       ]
     },
@@ -5790,7 +5825,7 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 4.57,
+          "usd": 4.61,
           "low": 3.74,
           "mid": 5
         }
@@ -5810,13 +5845,13 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.1,
           "low": 0.03,
-          "mid": 0.15
+          "mid": 0.18
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 3.5,
-          "low": 3.08,
-          "mid": 3.5
+          "usd": 3.49,
+          "low": 3.05,
+          "mid": 3.49
         },
         {
           "sub": "1st Edition Normal",
@@ -5846,7 +5881,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.19,
           "low": 0.05,
-          "mid": 0.23
+          "mid": 0.25
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -5858,7 +5893,7 @@
           "sub": "1st Edition Normal",
           "usd": 0.4,
           "low": 0.25,
-          "mid": 0.6
+          "mid": 0.55
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -5888,7 +5923,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.15,
           "low": 0.03,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -5934,7 +5969,7 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 1.39,
+          "usd": 1.42,
           "low": 0.7,
           "mid": 1.25
         }
@@ -5958,9 +5993,9 @@
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 5.01,
+          "usd": 5.02,
           "low": 4,
-          "mid": 5.01
+          "mid": 5.02
         },
         {
           "sub": "1st Edition Normal",
@@ -5988,7 +6023,7 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.22,
+          "usd": 0.21,
           "low": 0.11,
           "mid": 0.3
         },
@@ -6006,7 +6041,7 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.99,
+          "usd": 0.93,
           "low": 0.26,
           "mid": 1.03
         }
@@ -6036,7 +6071,7 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.13,
+          "usd": 0.14,
           "low": 0.01,
           "mid": 0.2
         },
@@ -6080,7 +6115,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.34,
           "low": 0.25,
-          "mid": 0.46
+          "mid": 0.45
         }
       ]
     },
@@ -6096,14 +6131,14 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.22,
+          "usd": 0.23,
           "low": 0.05,
           "mid": 0.25
         },
         {
           "sub": "1st Edition Rainbow Foil",
           "usd": 7.73,
-          "low": 7.17,
+          "low": 7.13,
           "mid": 7.26
         },
         {
@@ -6152,7 +6187,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.27,
           "low": 0.15,
-          "mid": 0.28
+          "mid": 0.27
         }
       ]
     },
@@ -6180,15 +6215,15 @@
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 3.98,
+          "usd": 4.01,
           "low": 1.49,
-          "mid": 3.98
+          "mid": 4.01
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.24,
+          "usd": 0.25,
           "low": 0.01,
-          "mid": 0.24
+          "mid": 0.25
         }
       ]
     },
@@ -6223,8 +6258,8 @@
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.75,
-          "low": 0.34,
-          "mid": 0.77
+          "low": 0.37,
+          "mid": 0.8
         }
       ]
     },
@@ -6242,23 +6277,23 @@
           "sub": "1st Edition Rainbow Foil",
           "usd": 14.21,
           "low": 11.88,
-          "mid": 19.62
+          "mid": 19.24
         },
         {
           "sub": "1st Edition Normal",
           "usd": 2.25,
           "low": 1.99,
-          "mid": 4.36
+          "mid": 3.99
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 1.69,
-          "low": 0.95,
-          "mid": 2
+          "usd": 1.68,
+          "low": 0.99,
+          "mid": 2.13
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 4.31,
+          "usd": 4.28,
           "low": 2.99,
           "mid": 5
         }
@@ -6278,13 +6313,13 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.03,
           "low": 0.01,
-          "mid": 0.16
+          "mid": 0.18
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 1.28,
-          "low": 0.49,
-          "mid": 1.28
+          "usd": 0.94,
+          "low": 0.47,
+          "mid": 0.94
         },
         {
           "sub": "1st Edition Normal",
@@ -6332,7 +6367,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.21,
           "low": 0.1,
-          "mid": 0.27
+          "mid": 0.26
         }
       ]
     },
@@ -6398,7 +6433,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.06,
           "low": 0.01,
-          "mid": 0.17
+          "mid": 0.18
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -6439,7 +6474,7 @@
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.1,
-          "low": 0.1,
+          "low": 0.09,
           "mid": 0.25
         }
       ]
@@ -6468,9 +6503,9 @@
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 3.05,
+          "usd": 3.09,
           "low": 1.99,
-          "mid": 3.05
+          "mid": 3.09
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -6540,7 +6575,7 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.18,
+          "usd": 0.19,
           "low": 0.04,
           "mid": 0.2
         },
@@ -6572,7 +6607,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.07,
           "low": 0.03,
-          "mid": 0.16
+          "mid": 0.17
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -6602,7 +6637,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.14,
           "low": 0.04,
-          "mid": 0.17
+          "mid": 0.19
         },
         {
           "sub": "1st Edition Normal",
@@ -6654,9 +6689,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.31,
+          "usd": 0.3,
           "low": 0.16,
-          "mid": 0.31
+          "mid": 0.32
         }
       ]
     },
@@ -6722,7 +6757,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.12,
           "low": 0.01,
-          "mid": 0.17
+          "mid": 0.19
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -6786,9 +6821,9 @@
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 13,
-          "low": 1.86,
-          "mid": 13
+          "usd": 12.01,
+          "low": 1.83,
+          "mid": 12.01
         },
         {
           "sub": "1st Edition Normal",
@@ -6822,9 +6857,9 @@
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 2.13,
-          "low": 1.8,
-          "mid": 2.13
+          "usd": 2.03,
+          "low": 1.77,
+          "mid": 2.03
         },
         {
           "sub": "Unlimited Edition Normal",
@@ -6834,9 +6869,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.28,
+          "usd": 0.27,
           "low": 0.15,
-          "mid": 0.28
+          "mid": 0.27
         }
       ]
     },
@@ -6872,7 +6907,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.94,
           "low": 0.15,
-          "mid": 0.94
+          "mid": 0.95
         }
       ]
     },
@@ -6906,7 +6941,7 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.16,
+          "usd": 0.15,
           "low": 0.05,
           "mid": 0.25
         }
@@ -6936,13 +6971,13 @@
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 2,
+          "usd": 2.01,
           "low": 1.87,
-          "mid": 2
+          "mid": 2.01
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.2,
+          "usd": 0.25,
           "low": 0.05,
           "mid": 0.25
         }
@@ -6961,14 +6996,14 @@
         {
           "sub": "1st Edition Rainbow Foil",
           "usd": 3,
-          "low": 2.66,
+          "low": 2.63,
           "mid": 3
         },
         {
           "sub": "Unlimited Edition Normal",
           "usd": 0.12,
           "low": 0.03,
-          "mid": 0.17
+          "mid": 0.19
         },
         {
           "sub": "1st Edition Normal",
@@ -6978,7 +7013,7 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.2,
+          "usd": 0.25,
           "low": 0.13,
           "mid": 0.25
         }
@@ -7040,7 +7075,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.12,
           "low": 0.04,
-          "mid": 0.17
+          "mid": 0.19
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -7068,9 +7103,9 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.2,
+          "usd": 0.18,
           "low": 0.05,
-          "mid": 0.21
+          "mid": 0.22
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -7086,8 +7121,8 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 1.09,
-          "low": 1.12,
+          "usd": 1.07,
+          "low": 1.09,
           "mid": 2.49
         }
       ]
@@ -7129,7 +7164,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.09,
           "low": 0.05,
-          "mid": 0.24
+          "mid": 0.23
         },
         {
           "sub": "1st Edition Normal",
@@ -7181,9 +7216,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.31,
+          "usd": 0.32,
           "low": 0.05,
-          "mid": 0.31
+          "mid": 0.32
         }
       ]
     },
@@ -7213,7 +7248,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.09,
           "low": 0.03,
-          "mid": 0.21
+          "mid": 0.22
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -7235,27 +7270,27 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.16,
-          "low": 0.1,
-          "mid": 0.32
+          "usd": 3.9,
+          "low": 0.18,
+          "mid": 9.63
         },
         {
           "sub": "1st Edition Normal",
-          "usd": 0.9,
-          "low": 0.47,
-          "mid": 0.9
+          "usd": 1.65,
+          "low": 13,
+          "mid": 13
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 20.9,
-          "low": 15,
-          "mid": 20.9
+          "usd": 21.3,
+          "low": 20.9,
+          "mid": 22
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.74,
-          "low": 0.45,
-          "mid": 0.75
+          "usd": 6.02,
+          "low": 29.99,
+          "mid": 32.49
         }
       ]
     },
@@ -7271,27 +7306,27 @@
       "prices": [
         {
           "sub": "1st Edition Normal",
-          "usd": 0.6,
-          "low": 0.24,
-          "mid": 0.6
+          "usd": 0.42,
+          "low": 0.25,
+          "mid": 0.72
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.13,
-          "low": 0.05,
-          "mid": 0.25
+          "usd": 0.36,
+          "low": 0.13,
+          "mid": 0.5
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 3.3,
-          "low": 3.29,
-          "mid": 3.3
+          "usd": 3.34,
+          "low": 9.99,
+          "mid": 9.99
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.36,
+          "usd": 0.59,
           "low": 0.3,
-          "mid": 0.49
+          "mid": 0.59
         }
       ]
     },
@@ -7307,27 +7342,27 @@
       "prices": [
         {
           "sub": "1st Edition Normal",
-          "usd": 0.7,
+          "usd": 0.46,
           "low": 0.2,
-          "mid": 0.7
+          "mid": 0.8
         },
         {
           "sub": "1st Edition Rainbow Foil",
           "usd": 2.49,
-          "low": 2.48,
-          "mid": 2.49
+          "low": 29.98,
+          "mid": 29.99
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.13,
-          "low": 0.05,
-          "mid": 0.25
+          "usd": 0.28,
+          "low": 0.12,
+          "mid": 0.35
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.2,
+          "usd": 0.63,
           "low": 0.2,
-          "mid": 0.42
+          "mid": 0.99
         }
       ]
     },
@@ -7385,9 +7420,9 @@
         },
         {
           "sub": "1st Edition Normal",
-          "usd": 0.5,
+          "usd": 0.55,
           "low": 0.26,
-          "mid": 0.5
+          "mid": 0.55
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -7423,7 +7458,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.13,
           "low": 0.04,
-          "mid": 0.2
+          "mid": 0.21
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -7452,7 +7487,7 @@
         {
           "sub": "1st Edition Rainbow Foil",
           "usd": 1.99,
-          "low": 1.79,
+          "low": 1.76,
           "mid": 1.99
         },
         {
@@ -7463,15 +7498,15 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.23,
+          "usd": 0.22,
           "low": 0.05,
-          "mid": 0.22
+          "mid": 0.23
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 1,
           "low": 0.18,
-          "mid": 0.4
+          "mid": 0.37
         }
       ]
     },
@@ -7561,7 +7596,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.1,
           "low": 0.04,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "1st Edition Normal",
@@ -7571,9 +7606,9 @@
         },
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 4.99,
+          "usd": 5,
           "low": 3,
-          "mid": 4.99
+          "mid": 5
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -7603,7 +7638,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.09,
           "low": 0.02,
-          "mid": 0.18
+          "mid": 0.19
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -7613,7 +7648,7 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.21,
+          "usd": 0.16,
           "low": 0.1,
           "mid": 0.25
         }
@@ -7669,7 +7704,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.18,
           "low": 0.04,
-          "mid": 0.22
+          "mid": 0.25
         },
         {
           "sub": "1st Edition Normal",
@@ -7687,7 +7722,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.31,
           "low": 0.24,
-          "mid": 0.41
+          "mid": 0.43
         }
       ]
     },
@@ -7703,13 +7738,13 @@
       "prices": [
         {
           "sub": "1st Edition Rainbow Foil",
-          "usd": 1.67,
+          "usd": 1.54,
           "low": 1,
-          "mid": 1.67
+          "mid": 1.54
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.05,
+          "usd": 0.04,
           "low": 0.02,
           "mid": 0.15
         },
@@ -7723,7 +7758,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.38,
           "low": 0.09,
-          "mid": 0.27
+          "mid": 0.25
         }
       ]
     },
@@ -7757,9 +7792,9 @@
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 0.89,
+          "usd": 0.95,
           "low": 0.25,
-          "mid": 0.7
+          "mid": 0.8
         }
       ]
     },
@@ -7889,7 +7924,7 @@
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 32.08,
-          "low": 31.5,
+          "low": 28.78,
           "mid": 35.64
         }
       ]
@@ -7907,7 +7942,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.28,
           "low": 0.05,
-          "mid": 0.45
+          "mid": 0.49
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -7942,7 +7977,7 @@
           "sub": "1st Edition Rainbow Foil",
           "usd": 4.78,
           "low": 14.88,
-          "mid": 24.5
+          "mid": 24
         },
         {
           "sub": "Unlimited Edition Normal",
@@ -7952,15 +7987,15 @@
         },
         {
           "sub": "1st Edition Normal",
-          "usd": 3.44,
+          "usd": 3.47,
           "low": 2.49,
-          "mid": 3.44
+          "mid": 3.47
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 1.68,
-          "low": 0.88,
-          "mid": 1.76
+          "usd": 1.52,
+          "low": 0.89,
+          "mid": 1.69
         }
       ]
     },
@@ -8012,7 +8047,7 @@
           "sub": "Unlimited Edition Normal",
           "usd": 0.12,
           "low": 0.05,
-          "mid": 0.2
+          "mid": 0.21
         },
         {
           "sub": "1st Edition Normal",
@@ -8023,14 +8058,14 @@
         {
           "sub": "1st Edition Cold Foil",
           "usd": 69.95,
-          "low": 64.52,
-          "mid": 69.95
+          "low": 62.58,
+          "mid": 69.93
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 0.84,
           "low": 0.15,
-          "mid": 0.5
+          "mid": 0.67
         }
       ]
     },
@@ -8045,9 +8080,9 @@
       "prices": [
         {
           "sub": "1st Edition Normal",
-          "usd": 4.15,
+          "usd": 4.11,
           "low": 2.78,
-          "mid": 4.15
+          "mid": 4.11
         },
         {
           "sub": "1st Edition Rainbow Foil",
@@ -8065,7 +8100,7 @@
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 1.65,
           "low": 1,
-          "mid": 1.9
+          "mid": 2
         }
       ]
     },
@@ -8080,9 +8115,9 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 2.35,
+          "usd": 2.37,
           "low": 2,
-          "mid": 4.05
+          "mid": 3.99
         },
         {
           "sub": "1st Edition Normal",
@@ -8150,15 +8185,15 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.24,
+          "usd": 0.23,
           "low": 0.1,
-          "mid": 0.27
+          "mid": 0.28
         },
         {
           "sub": "1st Edition Cold Foil",
-          "usd": 199.99,
+          "usd": 179.99,
           "low": 179.99,
-          "mid": 199.99
+          "mid": 189.99
         },
         {
           "sub": "1st Edition Normal",
@@ -8185,9 +8220,9 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.69,
+          "usd": 0.67,
           "low": 0.49,
-          "mid": 0.93
+          "mid": 0.89
         },
         {
           "sub": "1st Edition Cold Foil",
@@ -8199,7 +8234,7 @@
           "sub": "1st Edition Normal",
           "usd": 0.77,
           "low": 0.73,
-          "mid": 1.5
+          "mid": 1
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
@@ -8226,21 +8261,21 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.41,
+          "usd": 0.39,
           "low": 0.19,
           "mid": 0.5
         },
         {
           "sub": "1st Edition Cold Foil",
-          "usd": 75.93,
+          "usd": 75.85,
           "low": 69,
-          "mid": 75.93
+          "mid": 75.85
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 3.52,
           "low": 1.5,
-          "mid": 3.91
+          "mid": 3.87
         }
       ]
     },
@@ -8255,9 +8290,9 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.81,
+          "usd": 0.74,
           "low": 0.49,
-          "mid": 1.12
+          "mid": 1.11
         },
         {
           "sub": "1st Edition Normal",
@@ -8274,8 +8309,8 @@
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 7.23,
-          "low": 5.5,
-          "mid": 7.99
+          "low": 5.49,
+          "mid": 7.94
         }
       ]
     },
@@ -8290,9 +8325,9 @@
       "prices": [
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 0.86,
+          "usd": 0.85,
           "low": 0.69,
-          "mid": 1.05
+          "mid": 1.01
         },
         {
           "sub": "1st Edition Normal",
@@ -8302,15 +8337,15 @@
         },
         {
           "sub": "1st Edition Cold Foil",
-          "usd": 147.26,
-          "low": 146.51,
-          "mid": 147.26
+          "usd": 142.06,
+          "low": 147.85,
+          "mid": 147.85
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
           "usd": 5.03,
           "low": 3.88,
-          "mid": 5.57
+          "mid": 5.5
         }
       ]
     },
@@ -8331,24 +8366,24 @@
         },
         {
           "sub": "Unlimited Edition Normal",
-          "usd": 49.21,
+          "usd": 49.25,
           "low": 46.99,
-          "mid": 54.99
+          "mid": 58
         },
         {
           "sub": "1st Edition Normal",
           "usd": 47.6,
-          "low": 60.85,
+          "low": 62.68,
           "mid": 95.65
         },
         {
           "sub": "Unlimited Edition Rainbow Foil",
-          "usd": 53.12,
-          "low": 52.98,
+          "usd": 53.27,
+          "low": 52.99,
           "mid": 60
         }
       ]
     }
   ],
-  "pricesAt": "2026-11-30"
+  "pricesAt": "2026-12-01"
 }

@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "game": "dragonball",
   "lang": "en",
   "products": [
@@ -31,6 +31,36 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/721537_200w.jpg",
       "source": {
         "tcgplayer": 721537
+      }
+    },
+    {
+      "id": "db-en-tcp735951",
+      "game": "dragonball",
+      "kind": "booster_box",
+      "name": "Story Booster 02 Booster Box",
+      "lang": "en",
+      "setIds": [
+        "db-g24963"
+      ],
+      "releasedAt": "2027-01-15",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735951_200w.jpg",
+      "source": {
+        "tcgplayer": 735951
+      }
+    },
+    {
+      "id": "db-en-tcp735953",
+      "game": "dragonball",
+      "kind": "booster",
+      "name": "Story Booster 02 Booster Pack",
+      "lang": "en",
+      "setIds": [
+        "db-g24963"
+      ],
+      "releasedAt": "2027-01-15",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735953_200w.jpg",
+      "source": {
+        "tcgplayer": 735953
       }
     },
     {

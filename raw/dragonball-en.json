@@ -2,7 +2,7 @@
   "game": "dragonball",
   "lang": "en",
   "categoryId": 80,
-  "harvestedAt": "2026-11-30T15:43:15.131Z",
+  "harvestedAt": "2026-12-01T22:48:55.352Z",
   "groups": {
     "23401": {
       "name": "Awakened Pulse",
@@ -1744,7 +1744,7 @@
     "24783": {
       "name": "Reach the God",
       "abbreviation": "FB12",
-      "modifiedOn": "2026-11-20T14:03:10.58",
+      "modifiedOn": "2026-12-01T19:47:01.153",
       "publishedOn": "2026-12-11",
       "setId": "db-g24783",
       "products": [
@@ -1838,6 +1838,39 @@
           "releasedOn": "2027-01-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/721538_200w.jpg",
           "url": "https://www.tcgplayer.com/product/721538/dragon-ball-super-fusion-world-starter-deck-14-the-prince-of-saiyan-starter-deck-14-the-prince-of-saiyan-display"
+        }
+      ]
+    },
+    "24963": {
+      "name": "Story Booster 02",
+      "abbreviation": "ST02",
+      "modifiedOn": "2026-12-01T14:01:54.76",
+      "publishedOn": "2027-01-15",
+      "setId": "db-g24963",
+      "products": [
+        {
+          "tcgplayerId": 735951,
+          "name": "Story Booster 02 Booster Box",
+          "kind": "booster_box",
+          "releasedOn": "2027-01-15",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735951_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/735951/dragon-ball-super-fusion-world-story-booster-02-story-booster-02-booster-box"
+        },
+        {
+          "tcgplayerId": 735952,
+          "name": "Story Booster 02 Booster Box Case",
+          "kind": "case",
+          "releasedOn": "2027-01-15",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735952_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/735952/dragon-ball-super-fusion-world-story-booster-02-story-booster-02-booster-box-case"
+        },
+        {
+          "tcgplayerId": 735953,
+          "name": "Story Booster 02 Booster Pack",
+          "kind": "booster",
+          "releasedOn": "2027-01-15",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735953_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/735953/dragon-ball-super-fusion-world-story-booster-02-story-booster-02-booster-pack"
         }
       ]
     }

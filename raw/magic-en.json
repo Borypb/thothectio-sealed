@@ -2,7 +2,7 @@
   "game": "magic",
   "lang": "en",
   "categoryId": 1,
-  "harvestedAt": "2026-11-30T15:41:34.376Z",
+  "harvestedAt": "2026-12-01T22:47:23.429Z",
   "groups": {
     "1": {
       "name": "10th Edition",
@@ -1887,7 +1887,7 @@
     "52": {
       "name": "Game Day & Store Championship Promos",
       "abbreviation": "GAME",
-      "modifiedOn": "2026-11-24T14:36:19.467",
+      "modifiedOn": "2026-11-30T21:35:23.92",
       "products": []
     },
     "53": {
@@ -2754,7 +2754,7 @@
     "70": {
       "name": "Magic 2012 (M12)",
       "abbreviation": "M12",
-      "modifiedOn": "2026-11-23T15:24:46.9",
+      "modifiedOn": "2026-11-30T18:47:06.85",
       "publishedOn": "2011-07-15",
       "setId": "mtg-m12",
       "products": [
@@ -2845,6 +2845,14 @@
           "releasedOn": "2011-07-15",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/244380_200w.jpg",
           "url": "https://www.tcgplayer.com/product/244380/magic-magic-2012-m12-magic-2012-m12-booster-battle-pack-display-box"
+        },
+        {
+          "tcgplayerId": 735802,
+          "name": "Magic 2012 (M12) - Intro Pack - Entangling Webs",
+          "kind": "deck",
+          "releasedOn": "2011-07-15",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735802_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/735802/magic-magic-2012-m12-magic-2012-m12-intro-pack-entangling-webs"
         }
       ]
     },
@@ -4128,7 +4136,7 @@
     "92": {
       "name": "Prerelease Cards",
       "abbreviation": "PRE",
-      "modifiedOn": "2026-11-28T20:40:34.32",
+      "modifiedOn": "2026-11-30T11:52:55.413",
       "products": []
     },
     "93": {
@@ -5400,7 +5408,7 @@
     "117": {
       "name": "Urza's Legacy",
       "abbreviation": "ULG",
-      "modifiedOn": "2026-09-18T02:39:05.793",
+      "modifiedOn": "2026-11-30T21:54:54.54",
       "publishedOn": "1999-02-15",
       "setId": "mtg-ulg",
       "products": [
@@ -7117,7 +7125,7 @@
     "1163": {
       "name": "Unique and Miscellaneous Promos",
       "abbreviation": "UMP",
-      "modifiedOn": "2026-11-23T17:42:42.693",
+      "modifiedOn": "2026-11-30T17:57:10.823",
       "products": [
         {
           "tcgplayerId": 217567,
@@ -7436,7 +7444,7 @@
     "1276": {
       "name": "Born of the Gods",
       "abbreviation": "BNG",
-      "modifiedOn": "2026-11-28T13:12:53.99",
+      "modifiedOn": "2026-11-30T12:23:27.673",
       "publishedOn": "2014-02-07",
       "setId": "mtg-bng",
       "products": [
@@ -8237,7 +8245,7 @@
     "1497": {
       "name": "Fate Reforged",
       "abbreviation": "FRF",
-      "modifiedOn": "2026-10-13T02:35:29.533",
+      "modifiedOn": "2026-11-30T12:29:54.1",
       "publishedOn": "2015-01-23",
       "setId": "mtg-frf",
       "products": [
@@ -12165,7 +12173,7 @@
     "2422": {
       "name": "Modern Horizons",
       "abbreviation": "MH1",
-      "modifiedOn": "2026-11-23T16:16:34.847",
+      "modifiedOn": "2026-12-01T05:19:04.77",
       "publishedOn": "2019-06-14",
       "setId": "mtg-mh1",
       "products": [
@@ -12959,7 +12967,7 @@
     "2576": {
       "name": "Secret Lair Drop Series",
       "abbreviation": "SLD",
-      "modifiedOn": "2026-11-25T15:00:08.55",
+      "modifiedOn": "2026-11-30T19:54:03.56",
       "setId": "mtg-sld",
       "products": [
         {
@@ -20907,6 +20915,75 @@
           "releasedOn": "2026-12-19",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/731791_200w.jpg",
           "url": "https://www.tcgplayer.com/product/731791/magic-secret-lair-drop-series-secret-lair-drop-secret-lair-x-star-trek-set-phasers-to-superdrop-united-federation-bundle"
+        },
+        {
+          "tcgplayerId": 732874,
+          "name": "Secret Lair Drop: Rise of the Polygons: Extra Life 2026 - Non-Foil Edition",
+          "kind": "collection",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/732874_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/732874/magic-secret-lair-drop-series-secret-lair-drop-rise-of-the-polygons-extra-life-2026-non-foil-edition"
+        },
+        {
+          "tcgplayerId": 732875,
+          "name": "Secret Lair Drop: Rise of the Polygons: Extra Life 2026 - Traditional Foil Edition",
+          "kind": "collection",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/732875_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/732875/magic-secret-lair-drop-series-secret-lair-drop-rise-of-the-polygons-extra-life-2026-traditional-foil-edition"
+        },
+        {
+          "tcgplayerId": 733451,
+          "name": "Secret Lair Drop: Rise of the Polygons: Extra Life 2026 Full Party Everything Bundle",
+          "kind": "bundle",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/733451_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/733451/magic-secret-lair-drop-series-secret-lair-drop-rise-of-the-polygons-extra-life-2026-full-party-everything-bundle"
+        },
+        {
+          "tcgplayerId": 735039,
+          "name": "Secret Lair Drop: Secret Lair x Dune: Balance of Power - Non-Foil Edition",
+          "kind": "collection",
+          "releasedOn": "2026-12-07",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735039_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/735039/magic-secret-lair-drop-series-secret-lair-drop-secret-lair-x-dune-balance-of-power-non-foil-edition"
+        },
+        {
+          "tcgplayerId": 735042,
+          "name": "Secret Lair Drop: Secret Lair x Dune: Balance of Power - Traditional Foil Edition",
+          "kind": "collection",
+          "releasedOn": "2026-12-07",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735042_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/735042/magic-secret-lair-drop-series-secret-lair-drop-secret-lair-x-dune-balance-of-power-traditional-foil-edition"
+        },
+        {
+          "tcgplayerId": 735048,
+          "name": "Secret Lair Drop: Secret Lair x Dune: Deserts of Arrakis - Non-Foil Edition",
+          "kind": "collection",
+          "releasedOn": "2026-12-07",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735048_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/735048/magic-secret-lair-drop-series-secret-lair-drop-secret-lair-x-dune-deserts-of-arrakis-non-foil-edition"
+        },
+        {
+          "tcgplayerId": 735051,
+          "name": "Secret Lair Drop: Secret Lair x Dune: Deserts of Arrakis - Traditional Foil Edition",
+          "kind": "collection",
+          "releasedOn": "2026-12-07",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735051_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/735051/magic-secret-lair-drop-series-secret-lair-drop-secret-lair-x-dune-deserts-of-arrakis-traditional-foil-edition"
+        },
+        {
+          "tcgplayerId": 735054,
+          "name": "Secret Lair Drop: Secret Lair x Dune: Spice - Halo Foil Edition",
+          "kind": "collection",
+          "releasedOn": "2026-12-07",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735054_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/735054/magic-secret-lair-drop-series-secret-lair-drop-secret-lair-x-dune-spice-halo-foil-edition"
+        },
+        {
+          "tcgplayerId": 735061,
+          "name": "Secret Lair Drop: Secret Lair x Dune: Desert Power Everything Bundle",
+          "kind": "bundle",
+          "releasedOn": "2026-12-07",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735061_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/735061/magic-secret-lair-drop-series-secret-lair-drop-secret-lair-x-dune-desert-power-everything-bundle"
         }
       ]
     },
@@ -20937,7 +21014,7 @@
     "2603": {
       "name": "Ikoria: Lair of Behemoths",
       "abbreviation": "IKO",
-      "modifiedOn": "2026-11-12T20:37:16.597",
+      "modifiedOn": "2026-11-30T11:57:42.843",
       "publishedOn": "2020-05-15",
       "setId": "mtg-iko",
       "products": [
@@ -21830,7 +21907,7 @@
     "2715": {
       "name": "The List Reprints",
       "abbreviation": "LIST",
-      "modifiedOn": "2026-11-28T12:57:03.03",
+      "modifiedOn": "2026-11-30T17:39:13.447",
       "products": []
     },
     "2716": {
@@ -25229,7 +25306,7 @@
     "17667": {
       "name": "Secret Lair Countdown Kit",
       "abbreviation": "SLC",
-      "modifiedOn": "2026-11-13T20:50:46.577",
+      "modifiedOn": "2026-11-30T21:24:55.987",
       "publishedOn": "2022-12-01",
       "setId": "mtg-slc",
       "products": [
@@ -25327,7 +25404,7 @@
     "17684": {
       "name": "Phyrexia: All Will Be One",
       "abbreviation": "ONE",
-      "modifiedOn": "2026-11-12T18:23:59.49",
+      "modifiedOn": "2026-11-30T12:01:20.35",
       "publishedOn": "2023-02-03",
       "setId": "mtg-one",
       "products": [
@@ -26180,7 +26257,7 @@
     "23020": {
       "name": "Commander Masters",
       "abbreviation": "CMM",
-      "modifiedOn": "2026-11-29T06:54:46.577",
+      "modifiedOn": "2026-12-01T19:24:54.11",
       "publishedOn": "2023-08-04",
       "setId": "mtg-cmm",
       "products": [
@@ -26891,7 +26968,7 @@
     "23316": {
       "name": "Commander: The Lost Caverns of Ixalan",
       "abbreviation": "LCC",
-      "modifiedOn": "2026-11-28T18:41:26.273",
+      "modifiedOn": "2026-11-30T20:33:56.93",
       "publishedOn": "2023-11-17",
       "setId": "mtg-lcc",
       "products": [
@@ -26955,7 +27032,7 @@
     "23319": {
       "name": "Ravnica Remastered",
       "abbreviation": "RVR",
-      "modifiedOn": "2026-11-23T16:00:14.103",
+      "modifiedOn": "2026-11-30T12:39:41.357",
       "publishedOn": "2024-01-12",
       "setId": "mtg-rvr",
       "products": [
@@ -27800,7 +27877,7 @@
     "23446": {
       "name": "Universes Beyond: Assassin's Creed",
       "abbreviation": "ACR",
-      "modifiedOn": "2026-11-23T14:31:46.1",
+      "modifiedOn": "2026-11-30T12:38:27.043",
       "publishedOn": "2024-07-05",
       "setId": "mtg-acr",
       "products": [
@@ -27913,7 +27990,7 @@
     "23447": {
       "name": "Bloomburrow",
       "abbreviation": "BLB",
-      "modifiedOn": "2026-11-28T01:08:39.047",
+      "modifiedOn": "2026-11-30T12:00:26.757",
       "publishedOn": "2024-08-02",
       "setId": "mtg-blb",
       "products": [
@@ -28200,7 +28277,7 @@
     "23550": {
       "name": "Duskmourn: House of Horror",
       "abbreviation": "DSK",
-      "modifiedOn": "2026-11-27T20:48:48.093",
+      "modifiedOn": "2026-12-01T05:11:04.723",
       "publishedOn": "2024-09-27",
       "setId": "mtg-dsk",
       "products": [
@@ -28841,7 +28918,7 @@
     "23874": {
       "name": "Aetherdrift",
       "abbreviation": "DFT",
-      "modifiedOn": "2026-11-23T14:49:16.653",
+      "modifiedOn": "2026-11-30T12:04:06.423",
       "publishedOn": "2025-02-14",
       "setId": "mtg-dft",
       "products": [
@@ -30420,7 +30497,7 @@
     "24463": {
       "name": "Lorwyn Eclipsed",
       "abbreviation": "ECL",
-      "modifiedOn": "2026-11-27T21:33:29.763",
+      "modifiedOn": "2026-11-30T16:05:47.467",
       "publishedOn": "2026-01-23",
       "setId": "mtg-ecl",
       "products": [
@@ -30614,7 +30691,7 @@
     "24465": {
       "name": "Promo Pack: Lorwyn Eclipsed",
       "abbreviation": "PPECL",
-      "modifiedOn": "2026-10-22T16:15:05.1",
+      "modifiedOn": "2026-11-30T16:05:59.073",
       "publishedOn": "2026-01-23",
       "products": [
         {
@@ -30879,7 +30956,7 @@
     "24553": {
       "name": "Marvel Super Heroes",
       "abbreviation": "MSH",
-      "modifiedOn": "2026-11-28T12:31:42.51",
+      "modifiedOn": "2026-11-30T11:50:37.987",
       "publishedOn": "2026-06-26",
       "setId": "mtg-msh",
       "products": [
@@ -32534,7 +32611,7 @@
     "24947": {
       "name": "Nauctis: The Sunken Realm",
       "abbreviation": "NAU",
-      "modifiedOn": "2026-11-17T16:30:18.59",
+      "modifiedOn": "2026-11-30T19:06:03.843",
       "publishedOn": "2027-02-05",
       "setId": "mtg-nau",
       "products": [
@@ -32657,6 +32734,14 @@
           "releasedOn": "2027-02-05",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/733603_200w.jpg",
           "url": "https://www.tcgplayer.com/product/733603/magic-nauctis-the-sunken-realm-nauctis-the-sunken-realm-secret-lair-bundle-case"
+        },
+        {
+          "tcgplayerId": 735799,
+          "name": "Nauctis: The Sunken Realm - Sunken Treasures Box Topper",
+          "kind": "collection",
+          "releasedOn": "2027-02-05",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735799_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/735799/magic-nauctis-the-sunken-realm-nauctis-the-sunken-realm-sunken-treasures-box-topper"
         }
       ]
     },

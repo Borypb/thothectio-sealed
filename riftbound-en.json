@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "game": "riftbound",
   "lang": "en",
   "products": [
@@ -76,6 +76,66 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/712813_200w.jpg",
       "source": {
         "tcgplayer": 712813
+      }
+    },
+    {
+      "id": "rb-en-tcp736053",
+      "game": "riftbound",
+      "kind": "deck",
+      "name": "Legacy - Champion Deck (Tryndamere)",
+      "lang": "en",
+      "setIds": [
+        "rb-g24832"
+      ],
+      "releasedAt": "2027-01-29",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736053_200w.jpg",
+      "source": {
+        "tcgplayer": 736053
+      }
+    },
+    {
+      "id": "rb-en-tcp736054",
+      "game": "riftbound",
+      "kind": "deck",
+      "name": "Legacy - Champion Deck (Ashe)",
+      "lang": "en",
+      "setIds": [
+        "rb-g24832"
+      ],
+      "releasedAt": "2027-01-29",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736054_200w.jpg",
+      "source": {
+        "tcgplayer": 736054
+      }
+    },
+    {
+      "id": "rb-en-tcp736055",
+      "game": "riftbound",
+      "kind": "deck",
+      "name": "Legacy - Champion Deck (Garen)",
+      "lang": "en",
+      "setIds": [
+        "rb-g24832"
+      ],
+      "releasedAt": "2027-01-29",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736055_200w.jpg",
+      "source": {
+        "tcgplayer": 736055
+      }
+    },
+    {
+      "id": "rb-en-tcp736056",
+      "game": "riftbound",
+      "kind": "deck",
+      "name": "Legacy - Champion Deck (Lux)",
+      "lang": "en",
+      "setIds": [
+        "rb-g24832"
+      ],
+      "releasedAt": "2027-01-29",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736056_200w.jpg",
+      "source": {
+        "tcgplayer": 736056
       }
     },
     {

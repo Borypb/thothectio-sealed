@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "game": "magic",
   "lang": "en",
   "products": [
@@ -496,6 +496,21 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/733602_200w.jpg",
       "source": {
         "tcgplayer": 733602
+      }
+    },
+    {
+      "id": "mtg-en-tcp735799",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Nauctis: The Sunken Realm - Sunken Treasures Box Topper",
+      "lang": "en",
+      "setIds": [
+        "mtg-nau"
+      ],
+      "releasedAt": "2027-02-05",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735799_200w.jpg",
+      "source": {
+        "tcgplayer": 735799
       }
     },
     {
@@ -1156,6 +1171,96 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723371_200w.jpg",
       "source": {
         "tcgplayer": 723371
+      }
+    },
+    {
+      "id": "mtg-en-tcp735039",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Dune: Balance of Power - Non-Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "releasedAt": "2026-12-07",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735039_200w.jpg",
+      "source": {
+        "tcgplayer": 735039
+      }
+    },
+    {
+      "id": "mtg-en-tcp735042",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Dune: Balance of Power - Traditional Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "releasedAt": "2026-12-07",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735042_200w.jpg",
+      "source": {
+        "tcgplayer": 735042
+      }
+    },
+    {
+      "id": "mtg-en-tcp735048",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Dune: Deserts of Arrakis - Non-Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "releasedAt": "2026-12-07",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735048_200w.jpg",
+      "source": {
+        "tcgplayer": 735048
+      }
+    },
+    {
+      "id": "mtg-en-tcp735051",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Dune: Deserts of Arrakis - Traditional Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "releasedAt": "2026-12-07",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735051_200w.jpg",
+      "source": {
+        "tcgplayer": 735051
+      }
+    },
+    {
+      "id": "mtg-en-tcp735054",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Dune: Spice - Halo Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "releasedAt": "2026-12-07",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735054_200w.jpg",
+      "source": {
+        "tcgplayer": 735054
+      }
+    },
+    {
+      "id": "mtg-en-tcp735061",
+      "game": "magic",
+      "kind": "bundle",
+      "name": "Secret Lair Drop: Secret Lair x Dune: Desert Power Everything Bundle",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "releasedAt": "2026-12-07",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735061_200w.jpg",
+      "source": {
+        "tcgplayer": 735061
       }
     },
     {
@@ -25975,6 +26080,21 @@
       }
     },
     {
+      "id": "mtg-en-tcp735802",
+      "game": "magic",
+      "kind": "deck",
+      "name": "Magic 2012 (M12) - Intro Pack - Entangling Webs",
+      "lang": "en",
+      "setIds": [
+        "mtg-m12"
+      ],
+      "releasedAt": "2011-07-15",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735802_200w.jpg",
+      "source": {
+        "tcgplayer": 735802
+      }
+    },
+    {
       "id": "mtg-en-tcp78318",
       "game": "magic",
       "kind": "bundle",
@@ -48279,6 +48399,34 @@
       }
     },
     {
+      "id": "mtg-en-tcp732874",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Rise of the Polygons: Extra Life 2026 - Non-Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/732874_200w.jpg",
+      "source": {
+        "tcgplayer": 732874
+      }
+    },
+    {
+      "id": "mtg-en-tcp732875",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Rise of the Polygons: Extra Life 2026 - Traditional Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/732875_200w.jpg",
+      "source": {
+        "tcgplayer": 732875
+      }
+    },
+    {
       "id": "mtg-en-tcp733447",
       "game": "magic",
       "kind": "booster",
@@ -48287,6 +48435,20 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/733447_200w.jpg",
       "source": {
         "tcgplayer": 733447
+      }
+    },
+    {
+      "id": "mtg-en-tcp733451",
+      "game": "magic",
+      "kind": "bundle",
+      "name": "Secret Lair Drop: Rise of the Polygons: Extra Life 2026 Full Party Everything Bundle",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/733451_200w.jpg",
+      "source": {
+        "tcgplayer": 733451
       }
     },
     {

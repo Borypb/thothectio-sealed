@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "items": {
     "sor-en-tcp521505": {
       "tp": {
@@ -8,7 +8,6 @@
     },
     "sor-en-tcp521506": {
       "tp": {
-        "market": 210,
         "low": 299
       }
     },
@@ -26,8 +25,8 @@
     },
     "sor-en-tcp521577": {
       "tp": {
-        "market": 885.78,
-        "low": 910.39
+        "market": 887.32,
+        "low": 935
       }
     },
     "sor-en-tcp521581": {
@@ -44,8 +43,8 @@
     },
     "sor-en-tcp521583": {
       "tp": {
-        "market": 64.79,
-        "low": 63.45
+        "market": 64.82,
+        "low": 63.39
       }
     },
     "sor-en-tcp522617": {
@@ -62,8 +61,8 @@
     },
     "sor-en-tcp522759": {
       "tp": {
-        "market": 169.57,
-        "low": 155.88
+        "market": 168.92,
+        "low": 159
       }
     },
     "sor-en-tcp522760": {
@@ -74,26 +73,26 @@
     },
     "sor-en-tcp522783": {
       "tp": {
-        "market": 44.01,
+        "market": 44.05,
         "low": 37.9
       }
     },
     "sor-en-tcp563830": {
       "tp": {
-        "market": 116.06,
-        "low": 109.99
+        "market": 115.4,
+        "low": 106.99
       }
     },
     "sor-en-tcp563831": {
       "tp": {
         "market": 741.43,
-        "low": 725.6
+        "low": 725.4
       }
     },
     "sor-en-tcp563832": {
       "tp": {
-        "market": 9.36,
-        "low": 6.49
+        "market": 9.21,
+        "low": 6.25
       }
     },
     "sor-en-tcp585315": {
@@ -110,25 +109,25 @@
     },
     "sor-en-tcp641955": {
       "tp": {
-        "market": 478.71,
-        "low": 444.99
+        "market": 472.95,
+        "low": 440
       }
     },
     "sor-en-tcp656589": {
       "tp": {
-        "market": 35.23,
-        "low": 37.99
+        "market": 37.79,
+        "low": 36.99
       }
     },
     "sor-en-tcp656590": {
       "tp": {
-        "market": 9.05,
+        "market": 9.1,
         "low": 8.95
       }
     },
     "sor-en-tcp656591": {
       "tp": {
-        "market": 171.51,
+        "market": 172.51,
         "low": 167.99
       }
     },
@@ -140,8 +139,8 @@
     },
     "sor-en-tcp722928": {
       "tp": {
-        "market": 96.13,
-        "low": 83.95
+        "market": 87.53,
+        "low": 83.57
       }
     }
   }

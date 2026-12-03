@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "game": "digimon",
   "lang": "en",
   "products": [
@@ -16,6 +16,36 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/712872_200w.jpg",
       "source": {
         "tcgplayer": 712872
+      }
+    },
+    {
+      "id": "dgm-en-tcp736143",
+      "game": "digimon",
+      "kind": "booster",
+      "name": "Malevolent VII Booster Pack",
+      "lang": "en",
+      "setIds": [
+        "dgm-g24931"
+      ],
+      "releasedAt": "2027-01-22",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736143_200w.jpg",
+      "source": {
+        "tcgplayer": 736143
+      }
+    },
+    {
+      "id": "dgm-en-tcp736144",
+      "game": "digimon",
+      "kind": "booster_box",
+      "name": "Malevolent VII Booster Box",
+      "lang": "en",
+      "setIds": [
+        "dgm-g24931"
+      ],
+      "releasedAt": "2027-01-22",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736144_200w.jpg",
+      "source": {
+        "tcgplayer": 736144
       }
     },
     {
@@ -3946,6 +3976,36 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/704963_200w.jpg",
       "source": {
         "tcgplayer": 704963
+      }
+    },
+    {
+      "id": "dgm-en-tcp736131",
+      "game": "digimon",
+      "kind": "booster",
+      "name": "Store Tournament 2026 Vol.4 Participation Pack",
+      "lang": "en",
+      "setIds": [
+        "dgm-g2737"
+      ],
+      "releasedAt": "2020-01-24",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736131_200w.jpg",
+      "source": {
+        "tcgplayer": 736131
+      }
+    },
+    {
+      "id": "dgm-en-tcp736135",
+      "game": "digimon",
+      "kind": "booster",
+      "name": "Store Tournament 2026 Vol.4 Winner Pack",
+      "lang": "en",
+      "setIds": [
+        "dgm-g2737"
+      ],
+      "releasedAt": "2020-01-24",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736135_200w.jpg",
+      "source": {
+        "tcgplayer": 736135
       }
     }
   ]

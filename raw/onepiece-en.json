@@ -2,12 +2,12 @@
   "game": "onepiece",
   "lang": "en",
   "categoryId": 68,
-  "harvestedAt": "2026-12-01T22:47:14.088Z",
+  "harvestedAt": "2026-12-03T03:57:32.807Z",
   "groups": {
     "3188": {
-      "name": "Romance Dawn",
+      "name": "OP01: Romance Dawn",
       "abbreviation": "OP01",
-      "modifiedOn": "2026-01-16T19:07:04.12",
+      "modifiedOn": "2026-12-02T16:08:36.587",
       "publishedOn": "2022-12-02",
       "setId": "op-op01",
       "products": [
@@ -17,7 +17,7 @@
           "kind": "booster",
           "releasedOn": "2022-12-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/450085_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/450085/one-piece-card-game-romance-dawn-romance-dawn-booster-pack"
+          "url": "https://www.tcgplayer.com/product/450085/one-piece-card-game-op01-romance-dawn-romance-dawn-booster-pack"
         },
         {
           "tcgplayerId": 450086,
@@ -25,7 +25,7 @@
           "kind": "booster_box",
           "releasedOn": "2022-12-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/450086_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/450086/one-piece-card-game-romance-dawn-romance-dawn-booster-box-wave-1-blue"
+          "url": "https://www.tcgplayer.com/product/450086/one-piece-card-game-op01-romance-dawn-romance-dawn-booster-box-wave-1-blue"
         },
         {
           "tcgplayerId": 450087,
@@ -33,7 +33,7 @@
           "kind": "case",
           "releasedOn": "2022-12-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/450087_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/450087/one-piece-card-game-romance-dawn-romance-dawn-booster-box-case-wave-2-white"
+          "url": "https://www.tcgplayer.com/product/450087/one-piece-card-game-op01-romance-dawn-romance-dawn-booster-box-case-wave-2-white"
         },
         {
           "tcgplayerId": 531774,
@@ -41,7 +41,7 @@
           "kind": "booster",
           "releasedOn": "2022-12-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/531774_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/531774/one-piece-card-game-romance-dawn-romance-dawn-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/531774/one-piece-card-game-op01-romance-dawn-romance-dawn-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 532645,
@@ -49,7 +49,7 @@
           "kind": "booster",
           "releasedOn": "2022-12-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/532645_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/532645/one-piece-card-game-romance-dawn-box-promotion-pack"
+          "url": "https://www.tcgplayer.com/product/532645/one-piece-card-game-op01-romance-dawn-box-promotion-pack"
         },
         {
           "tcgplayerId": 557280,
@@ -57,7 +57,7 @@
           "kind": "booster_box",
           "releasedOn": "2022-12-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/557280_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/557280/one-piece-card-game-romance-dawn-romance-dawn-booster-box-wave-2-white"
+          "url": "https://www.tcgplayer.com/product/557280/one-piece-card-game-op01-romance-dawn-romance-dawn-booster-box-wave-2-white"
         },
         {
           "tcgplayerId": 650853,
@@ -65,14 +65,14 @@
           "kind": "case",
           "releasedOn": "2022-12-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/650853_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/650853/one-piece-card-game-romance-dawn-romance-dawn-booster-box-case-wave-1-blue"
+          "url": "https://www.tcgplayer.com/product/650853/one-piece-card-game-op01-romance-dawn-romance-dawn-booster-box-case-wave-1-blue"
         }
       ]
     },
     "3189": {
       "name": "ST-01: Starter Deck 1 Straw Hat Crew",
       "abbreviation": "ST-01",
-      "modifiedOn": "2026-10-08T15:48:55.97",
+      "modifiedOn": "2026-12-02T16:13:02.087",
       "publishedOn": "2022-12-02",
       "setId": "op-st01",
       "products": [
@@ -97,7 +97,7 @@
     "3190": {
       "name": "ST-04: Starter Deck 4 Animal Kingdom Pirates",
       "abbreviation": "ST-04",
-      "modifiedOn": "2026-10-08T15:50:29.21",
+      "modifiedOn": "2026-12-02T16:14:38.597",
       "publishedOn": "2022-12-02",
       "setId": "op-st04",
       "products": [
@@ -122,7 +122,7 @@
     "3191": {
       "name": "ST-02: Starter Deck 2 Worst Generation",
       "abbreviation": "ST-02",
-      "modifiedOn": "2026-10-08T15:49:47.86",
+      "modifiedOn": "2026-12-02T16:13:24.307",
       "publishedOn": "2022-12-02",
       "setId": "op-st02",
       "products": [
@@ -147,7 +147,7 @@
     "3192": {
       "name": "ST-03: Starter Deck 3 The Seven Warlords of The Sea",
       "abbreviation": "ST-03",
-      "modifiedOn": "2026-10-08T15:50:16.85",
+      "modifiedOn": "2026-12-02T16:14:05.42",
       "publishedOn": "2022-12-02",
       "setId": "op-st03",
       "products": [
@@ -172,7 +172,7 @@
     "17658": {
       "name": "ST-02: Starter Deck 2 Worst Generation (Super Pre-Release Edition)",
       "abbreviation": "ST-02 PRE",
-      "modifiedOn": "2026-10-08T15:49:55.243",
+      "modifiedOn": "2026-12-02T16:13:36.19",
       "publishedOn": "2022-09-30",
       "products": [
         {
@@ -196,7 +196,7 @@
     "17659": {
       "name": "ST-01: Starter Deck 1 Straw Hat Crew (Super Pre-Release Edition)",
       "abbreviation": "ST-01 PRE",
-      "modifiedOn": "2026-10-08T15:49:40.697",
+      "modifiedOn": "2026-12-02T16:13:13.8",
       "publishedOn": "2022-09-30",
       "products": [
         {
@@ -220,7 +220,7 @@
     "17660": {
       "name": "ST-03: Starter Deck 3 The Seven Warlords of The Sea (Super Pre-Release Edition)",
       "abbreviation": "ST-03 PRE",
-      "modifiedOn": "2026-10-08T15:50:23.713",
+      "modifiedOn": "2026-12-02T16:14:26.42",
       "publishedOn": "2022-09-30",
       "products": [
         {
@@ -244,7 +244,7 @@
     "17661": {
       "name": "ST-04: Starter Deck 4 Animal Kingdom Pirates (Super Pre-Release Edition)",
       "abbreviation": "ST-04 PRE",
-      "modifiedOn": "2026-10-08T15:50:36.087",
+      "modifiedOn": "2026-12-02T16:14:49.74",
       "publishedOn": "2022-09-30",
       "products": [
         {
@@ -1572,7 +1572,7 @@
     "17687": {
       "name": "ST-05: Starter Deck 5 Film Edition",
       "abbreviation": "ST-05",
-      "modifiedOn": "2026-10-08T15:51:38.913",
+      "modifiedOn": "2026-12-02T16:15:25.603",
       "publishedOn": "2023-02-03",
       "setId": "op-st05",
       "products": [
@@ -1603,9 +1603,9 @@
       ]
     },
     "17698": {
-      "name": "Paramount War",
+      "name": "OP02: Paramount War",
       "abbreviation": "OP02",
-      "modifiedOn": "2025-05-19T18:00:59.76",
+      "modifiedOn": "2026-12-02T16:08:53.863",
       "publishedOn": "2023-03-10",
       "setId": "op-op02",
       "products": [
@@ -1615,7 +1615,7 @@
           "kind": "booster",
           "releasedOn": "2023-03-10",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/455865_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/455865/one-piece-card-game-paramount-war-paramount-war-booster-pack"
+          "url": "https://www.tcgplayer.com/product/455865/one-piece-card-game-op02-paramount-war-paramount-war-booster-pack"
         },
         {
           "tcgplayerId": 455866,
@@ -1623,7 +1623,7 @@
           "kind": "booster_box",
           "releasedOn": "2023-03-10",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/455866_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/455866/one-piece-card-game-paramount-war-paramount-war-booster-box"
+          "url": "https://www.tcgplayer.com/product/455866/one-piece-card-game-op02-paramount-war-paramount-war-booster-box"
         },
         {
           "tcgplayerId": 455867,
@@ -1631,7 +1631,7 @@
           "kind": "case",
           "releasedOn": "2023-03-10",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/455867_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/455867/one-piece-card-game-paramount-war-paramount-war-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/455867/one-piece-card-game-op02-paramount-war-paramount-war-booster-box-case"
         },
         {
           "tcgplayerId": 487126,
@@ -1639,7 +1639,7 @@
           "kind": "booster",
           "releasedOn": "2023-03-10",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/487126_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/487126/one-piece-card-game-paramount-war-revision-pack"
+          "url": "https://www.tcgplayer.com/product/487126/one-piece-card-game-op02-paramount-war-revision-pack"
         },
         {
           "tcgplayerId": 488298,
@@ -1647,7 +1647,7 @@
           "kind": "booster",
           "releasedOn": "2023-03-10",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/488298_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/488298/one-piece-card-game-paramount-war-box-promotion-pack"
+          "url": "https://www.tcgplayer.com/product/488298/one-piece-card-game-op02-paramount-war-box-promotion-pack"
         },
         {
           "tcgplayerId": 531775,
@@ -1655,14 +1655,14 @@
           "kind": "booster",
           "releasedOn": "2023-03-10",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/531775_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/531775/one-piece-card-game-paramount-war-paramount-war-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/531775/one-piece-card-game-op02-paramount-war-paramount-war-sleeved-booster-pack"
         }
       ]
     },
     "17699": {
       "name": "ST-06: Starter Deck 6 Absolute Justice",
       "abbreviation": "ST-06",
-      "modifiedOn": "2026-10-14T17:55:38.107",
+      "modifiedOn": "2026-12-02T16:16:32.373",
       "publishedOn": "2023-03-10",
       "setId": "op-st06",
       "products": [
@@ -1693,9 +1693,9 @@
       ]
     },
     "22890": {
-      "name": "Pillars of Strength",
+      "name": "OP03: Pillars of Strength",
       "abbreviation": "OP03",
-      "modifiedOn": "2025-11-10T18:37:04.147",
+      "modifiedOn": "2026-12-02T16:09:20.617",
       "publishedOn": "2023-06-30",
       "setId": "op-op03",
       "products": [
@@ -1705,7 +1705,7 @@
           "kind": "booster",
           "releasedOn": "2023-06-30",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/477175_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/477175/one-piece-card-game-pillars-of-strength-pillars-of-strength-booster-pack"
+          "url": "https://www.tcgplayer.com/product/477175/one-piece-card-game-op03-pillars-of-strength-pillars-of-strength-booster-pack"
         },
         {
           "tcgplayerId": 477176,
@@ -1713,7 +1713,7 @@
           "kind": "booster_box",
           "releasedOn": "2023-06-30",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/477176_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/477176/one-piece-card-game-pillars-of-strength-pillars-of-strength-booster-box"
+          "url": "https://www.tcgplayer.com/product/477176/one-piece-card-game-op03-pillars-of-strength-pillars-of-strength-booster-box"
         },
         {
           "tcgplayerId": 477177,
@@ -1721,7 +1721,7 @@
           "kind": "case",
           "releasedOn": "2023-06-30",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/477177_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/477177/one-piece-card-game-pillars-of-strength-pillars-of-strength-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/477177/one-piece-card-game-op03-pillars-of-strength-pillars-of-strength-booster-box-case"
         },
         {
           "tcgplayerId": 531776,
@@ -1729,14 +1729,14 @@
           "kind": "booster",
           "releasedOn": "2023-06-30",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/531776_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/531776/one-piece-card-game-pillars-of-strength-pillars-of-strength-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/531776/one-piece-card-game-op03-pillars-of-strength-pillars-of-strength-sleeved-booster-pack"
         }
       ]
     },
     "22930": {
       "name": "ST-07: Starter Deck 7 Big Mom Pirates",
       "abbreviation": "ST-07",
-      "modifiedOn": "2026-09-29T19:25:28.55",
+      "modifiedOn": "2026-12-02T16:16:48.893",
       "publishedOn": "2023-06-30",
       "setId": "op-st07",
       "products": [
@@ -1767,9 +1767,9 @@
       ]
     },
     "22934": {
-      "name": "Paramount War Pre-Release Cards",
+      "name": "OP02: Paramount War Release Event Cards",
       "abbreviation": "OP02 PRE",
-      "modifiedOn": "2024-01-04T21:54:19.293",
+      "modifiedOn": "2026-12-02T16:27:05.243",
       "publishedOn": "2023-03-03",
       "products": [
         {
@@ -1778,14 +1778,14 @@
           "kind": "build_battle",
           "releasedOn": "2023-03-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/482217_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/482217/one-piece-card-game-paramount-war-pre-release-cards-paramount-war-pre-release-pack"
+          "url": "https://www.tcgplayer.com/product/482217/one-piece-card-game-op02-paramount-war-release-event-cards-paramount-war-pre-release-pack"
         }
       ]
     },
     "22956": {
       "name": "ST-08: Starter Deck 8 Monkey.D.Luffy",
       "abbreviation": "ST-08",
-      "modifiedOn": "2026-09-29T19:25:34.5",
+      "modifiedOn": "2026-12-02T16:17:01.137",
       "publishedOn": "2023-08-11",
       "setId": "op-st08",
       "products": [
@@ -1818,7 +1818,7 @@
     "22957": {
       "name": "ST-09: Starter Deck 9 Yamato",
       "abbreviation": "ST-09",
-      "modifiedOn": "2026-10-08T15:57:26.273",
+      "modifiedOn": "2026-12-02T16:17:25.653",
       "publishedOn": "2023-08-11",
       "setId": "op-st09",
       "products": [
@@ -1849,9 +1849,9 @@
       ]
     },
     "23024": {
-      "name": "Kingdoms of Intrigue",
+      "name": "OP04: Kingdoms of Intrigue",
       "abbreviation": "OP04",
-      "modifiedOn": "2025-10-28T14:10:26.78",
+      "modifiedOn": "2026-12-02T16:09:30.603",
       "publishedOn": "2023-09-22",
       "setId": "op-op04",
       "products": [
@@ -1861,7 +1861,7 @@
           "kind": "booster",
           "releasedOn": "2023-09-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/485832_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/485832/one-piece-card-game-kingdoms-of-intrigue-kingdoms-of-intrigue-booster-pack"
+          "url": "https://www.tcgplayer.com/product/485832/one-piece-card-game-op04-kingdoms-of-intrigue-kingdoms-of-intrigue-booster-pack"
         },
         {
           "tcgplayerId": 485833,
@@ -1869,7 +1869,7 @@
           "kind": "booster_box",
           "releasedOn": "2023-09-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/485833_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/485833/one-piece-card-game-kingdoms-of-intrigue-kingdoms-of-intrigue-booster-box"
+          "url": "https://www.tcgplayer.com/product/485833/one-piece-card-game-op04-kingdoms-of-intrigue-kingdoms-of-intrigue-booster-box"
         },
         {
           "tcgplayerId": 485834,
@@ -1877,7 +1877,7 @@
           "kind": "case",
           "releasedOn": "2023-09-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/485834_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/485834/one-piece-card-game-kingdoms-of-intrigue-kingdoms-of-intrigue-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/485834/one-piece-card-game-op04-kingdoms-of-intrigue-kingdoms-of-intrigue-booster-box-case"
         },
         {
           "tcgplayerId": 493752,
@@ -1885,7 +1885,7 @@
           "kind": "blister",
           "releasedOn": "2023-09-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/493752_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/493752/one-piece-card-game-kingdoms-of-intrigue-double-pack-set-volume-1"
+          "url": "https://www.tcgplayer.com/product/493752/one-piece-card-game-op04-kingdoms-of-intrigue-double-pack-set-volume-1"
         },
         {
           "tcgplayerId": 514029,
@@ -1893,7 +1893,7 @@
           "kind": "case",
           "releasedOn": "2023-09-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/514029_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/514029/one-piece-card-game-kingdoms-of-intrigue-double-pack-set-volume-1-display"
+          "url": "https://www.tcgplayer.com/product/514029/one-piece-card-game-op04-kingdoms-of-intrigue-double-pack-set-volume-1-display"
         },
         {
           "tcgplayerId": 516954,
@@ -1901,7 +1901,7 @@
           "kind": "booster",
           "releasedOn": "2023-09-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/516954_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/516954/one-piece-card-game-kingdoms-of-intrigue-kingdoms-of-intrigue-dash-pack"
+          "url": "https://www.tcgplayer.com/product/516954/one-piece-card-game-op04-kingdoms-of-intrigue-kingdoms-of-intrigue-dash-pack"
         },
         {
           "tcgplayerId": 521201,
@@ -1909,7 +1909,7 @@
           "kind": "booster",
           "releasedOn": "2023-09-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/521201_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/521201/one-piece-card-game-kingdoms-of-intrigue-special-don-card-pack-dp-01"
+          "url": "https://www.tcgplayer.com/product/521201/one-piece-card-game-op04-kingdoms-of-intrigue-special-don-card-pack-dp-01"
         },
         {
           "tcgplayerId": 531777,
@@ -1917,14 +1917,14 @@
           "kind": "booster",
           "releasedOn": "2023-09-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/531777_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/531777/one-piece-card-game-kingdoms-of-intrigue-kingdoms-of-intrigue-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/531777/one-piece-card-game-op04-kingdoms-of-intrigue-kingdoms-of-intrigue-sleeved-booster-pack"
         }
       ]
     },
     "23213": {
-      "name": "Awakening of the New Era",
+      "name": "OP05: Awakening of the New Era",
       "abbreviation": "OP05",
-      "modifiedOn": "2026-01-12T12:04:25.403",
+      "modifiedOn": "2026-12-02T16:09:41.363",
       "publishedOn": "2023-12-08",
       "setId": "op-op05",
       "products": [
@@ -1934,7 +1934,7 @@
           "kind": "booster",
           "releasedOn": "2023-12-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/498733_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/498733/one-piece-card-game-awakening-of-the-new-era-awakening-of-the-new-era-booster-pack"
+          "url": "https://www.tcgplayer.com/product/498733/one-piece-card-game-op05-awakening-of-the-new-era-awakening-of-the-new-era-booster-pack"
         },
         {
           "tcgplayerId": 498734,
@@ -1942,7 +1942,7 @@
           "kind": "booster_box",
           "releasedOn": "2023-12-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/498734_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/498734/one-piece-card-game-awakening-of-the-new-era-awakening-of-the-new-era-booster-box"
+          "url": "https://www.tcgplayer.com/product/498734/one-piece-card-game-op05-awakening-of-the-new-era-awakening-of-the-new-era-booster-box"
         },
         {
           "tcgplayerId": 498735,
@@ -1950,7 +1950,7 @@
           "kind": "case",
           "releasedOn": "2023-12-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/498735_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/498735/one-piece-card-game-awakening-of-the-new-era-awakening-of-the-new-era-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/498735/one-piece-card-game-op05-awakening-of-the-new-era-awakening-of-the-new-era-booster-box-case"
         },
         {
           "tcgplayerId": 527060,
@@ -1958,7 +1958,7 @@
           "kind": "blister",
           "releasedOn": "2023-12-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/527060_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/527060/one-piece-card-game-awakening-of-the-new-era-double-pack-set-volume-2"
+          "url": "https://www.tcgplayer.com/product/527060/one-piece-card-game-op05-awakening-of-the-new-era-double-pack-set-volume-2"
         },
         {
           "tcgplayerId": 527062,
@@ -1966,7 +1966,7 @@
           "kind": "case",
           "releasedOn": "2023-12-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/527062_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/527062/one-piece-card-game-awakening-of-the-new-era-double-pack-set-volume-2-display"
+          "url": "https://www.tcgplayer.com/product/527062/one-piece-card-game-op05-awakening-of-the-new-era-double-pack-set-volume-2-display"
         },
         {
           "tcgplayerId": 527063,
@@ -1974,7 +1974,7 @@
           "kind": "case",
           "releasedOn": "2023-12-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/527063_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/527063/one-piece-card-game-awakening-of-the-new-era-double-pack-set-volume-2-display-case"
+          "url": "https://www.tcgplayer.com/product/527063/one-piece-card-game-op05-awakening-of-the-new-era-double-pack-set-volume-2-display-case"
         },
         {
           "tcgplayerId": 531575,
@@ -1982,7 +1982,7 @@
           "kind": "booster",
           "releasedOn": "2023-12-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/531575_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/531575/one-piece-card-game-awakening-of-the-new-era-awakening-of-the-new-era-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/531575/one-piece-card-game-op05-awakening-of-the-new-era-awakening-of-the-new-era-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 531974,
@@ -1990,14 +1990,14 @@
           "kind": "booster",
           "releasedOn": "2023-12-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/531974_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/531974/one-piece-card-game-awakening-of-the-new-era-special-don-card-pack-dp-02"
+          "url": "https://www.tcgplayer.com/product/531974/one-piece-card-game-op05-awakening-of-the-new-era-special-don-card-pack-dp-02"
         }
       ]
     },
     "23232": {
-      "name": "Pillars of Strength Pre-Release Cards",
+      "name": "OP03: Pillars of Strength Release Event Cards",
       "abbreviation": "OP03 PRE",
-      "modifiedOn": "2024-04-15T11:26:41.767",
+      "modifiedOn": "2026-12-02T16:27:24.297",
       "publishedOn": "2023-06-30",
       "products": [
         {
@@ -2006,14 +2006,14 @@
           "kind": "build_battle",
           "releasedOn": "2023-06-30",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/502624_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/502624/one-piece-card-game-pillars-of-strength-pre-release-cards-pillars-of-strength-pre-release-pack"
+          "url": "https://www.tcgplayer.com/product/502624/one-piece-card-game-op03-pillars-of-strength-release-event-cards-pillars-of-strength-pre-release-pack"
         }
       ]
     },
     "23243": {
       "name": "ST-10: Ultra Deck The Three Captains",
       "abbreviation": "ST-10",
-      "modifiedOn": "2026-09-29T19:20:29.013",
+      "modifiedOn": "2026-12-02T16:18:09.063",
       "publishedOn": "2023-11-10",
       "setId": "op-st10",
       "products": [
@@ -2046,7 +2046,7 @@
     "23250": {
       "name": "ST-11: Starter Deck 11 Uta",
       "abbreviation": "ST-11",
-      "modifiedOn": "2026-10-08T15:57:39.053",
+      "modifiedOn": "2026-12-02T16:18:30.687",
       "publishedOn": "2024-02-02",
       "setId": "op-st11",
       "products": [
@@ -2077,9 +2077,9 @@
       ]
     },
     "23272": {
-      "name": "Wings of the Captain",
+      "name": "OP06: Wings of the Captain",
       "abbreviation": "OP06",
-      "modifiedOn": "2025-09-17T15:38:05.033",
+      "modifiedOn": "2026-12-02T16:10:04.64",
       "publishedOn": "2024-03-15",
       "setId": "op-op06",
       "products": [
@@ -2089,7 +2089,7 @@
           "kind": "booster",
           "releasedOn": "2024-03-15",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/515077_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/515077/one-piece-card-game-wings-of-the-captain-wings-of-the-captain-booster-pack"
+          "url": "https://www.tcgplayer.com/product/515077/one-piece-card-game-op06-wings-of-the-captain-wings-of-the-captain-booster-pack"
         },
         {
           "tcgplayerId": 515080,
@@ -2097,7 +2097,7 @@
           "kind": "booster_box",
           "releasedOn": "2024-03-15",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/515080_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/515080/one-piece-card-game-wings-of-the-captain-wings-of-the-captain-booster-box"
+          "url": "https://www.tcgplayer.com/product/515080/one-piece-card-game-op06-wings-of-the-captain-wings-of-the-captain-booster-box"
         },
         {
           "tcgplayerId": 515081,
@@ -2105,7 +2105,7 @@
           "kind": "case",
           "releasedOn": "2024-03-15",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/515081_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/515081/one-piece-card-game-wings-of-the-captain-wings-of-the-captain-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/515081/one-piece-card-game-op06-wings-of-the-captain-wings-of-the-captain-booster-box-case"
         },
         {
           "tcgplayerId": 541542,
@@ -2113,7 +2113,7 @@
           "kind": "blister",
           "releasedOn": "2024-03-15",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/541542_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/541542/one-piece-card-game-wings-of-the-captain-double-pack-set-volume-3"
+          "url": "https://www.tcgplayer.com/product/541542/one-piece-card-game-op06-wings-of-the-captain-double-pack-set-volume-3"
         },
         {
           "tcgplayerId": 541543,
@@ -2121,7 +2121,7 @@
           "kind": "case",
           "releasedOn": "2024-03-15",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/541543_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/541543/one-piece-card-game-wings-of-the-captain-double-pack-set-volume-3-display"
+          "url": "https://www.tcgplayer.com/product/541543/one-piece-card-game-op06-wings-of-the-captain-double-pack-set-volume-3-display"
         },
         {
           "tcgplayerId": 541544,
@@ -2129,7 +2129,7 @@
           "kind": "case",
           "releasedOn": "2024-03-15",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/541544_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/541544/one-piece-card-game-wings-of-the-captain-double-pack-set-volume-3-display-case"
+          "url": "https://www.tcgplayer.com/product/541544/one-piece-card-game-op06-wings-of-the-captain-double-pack-set-volume-3-display-case"
         },
         {
           "tcgplayerId": 543371,
@@ -2137,7 +2137,7 @@
           "kind": "booster",
           "releasedOn": "2024-03-15",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/543371_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/543371/one-piece-card-game-wings-of-the-captain-wings-of-the-captain-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/543371/one-piece-card-game-op06-wings-of-the-captain-wings-of-the-captain-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 543906,
@@ -2145,14 +2145,14 @@
           "kind": "booster",
           "releasedOn": "2024-03-15",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/543906_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/543906/one-piece-card-game-wings-of-the-captain-special-don-card-pack-dp-03"
+          "url": "https://www.tcgplayer.com/product/543906/one-piece-card-game-op06-wings-of-the-captain-special-don-card-pack-dp-03"
         }
       ]
     },
     "23297": {
-      "name": "Kingdoms of Intrigue Pre-Release Cards",
+      "name": "OP04: Kingdoms of Intrigue Release Event Cards",
       "abbreviation": "OP04 PRE",
-      "modifiedOn": "2024-01-08T12:57:05.41",
+      "modifiedOn": "2026-12-02T16:28:06.597",
       "publishedOn": "2023-09-15",
       "products": [
         {
@@ -2161,7 +2161,7 @@
           "kind": "build_battle",
           "releasedOn": "2023-09-15",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/516961_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/516961/one-piece-card-game-kingdoms-of-intrigue-pre-release-cards-kingdoms-of-intrigue-pre-release-pack"
+          "url": "https://www.tcgplayer.com/product/516961/one-piece-card-game-op04-kingdoms-of-intrigue-release-event-cards-kingdoms-of-intrigue-pre-release-pack"
         }
       ]
     },
@@ -2286,9 +2286,9 @@
       ]
     },
     "23333": {
-      "name": "Extra Booster: Memorial Collection",
+      "name": "EB01: Extra Booster Memorial Collection",
       "abbreviation": "EB01",
-      "modifiedOn": "2026-10-07T11:49:17.39",
+      "modifiedOn": "2026-12-02T16:28:48.853",
       "publishedOn": "2024-05-03",
       "setId": "op-eb01",
       "products": [
@@ -2298,7 +2298,7 @@
           "kind": "booster",
           "releasedOn": "2024-05-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/521160_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/521160/one-piece-card-game-extra-booster-memorial-collection-memorial-collection-booster-pack"
+          "url": "https://www.tcgplayer.com/product/521160/one-piece-card-game-eb01-extra-booster-memorial-collection-memorial-collection-booster-pack"
         },
         {
           "tcgplayerId": 521161,
@@ -2306,7 +2306,7 @@
           "kind": "booster_box",
           "releasedOn": "2024-05-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/521161_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/521161/one-piece-card-game-extra-booster-memorial-collection-memorial-collection-booster-box"
+          "url": "https://www.tcgplayer.com/product/521161/one-piece-card-game-eb01-extra-booster-memorial-collection-memorial-collection-booster-box"
         },
         {
           "tcgplayerId": 521162,
@@ -2314,14 +2314,14 @@
           "kind": "case",
           "releasedOn": "2024-05-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/521162_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/521162/one-piece-card-game-extra-booster-memorial-collection-memorial-collection-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/521162/one-piece-card-game-eb01-extra-booster-memorial-collection-memorial-collection-booster-box-case"
         }
       ]
     },
     "23348": {
       "name": "ST-12: Starter Deck 12 Zoro and Sanji",
       "abbreviation": "ST-12",
-      "modifiedOn": "2026-10-08T15:57:47.483",
+      "modifiedOn": "2026-12-02T16:18:57.143",
       "publishedOn": "2024-03-15",
       "setId": "op-st12",
       "products": [
@@ -2385,9 +2385,9 @@
       ]
     },
     "23368": {
-      "name": "Awakening of the New Era: 1st Anniversary Tournament Cards",
+      "name": "OP05: Awakening of the New Era Release Event Cards (1st Anniversary Tournament)",
       "abbreviation": "OP05 ANN",
-      "modifiedOn": "2025-05-02T19:38:52.543",
+      "modifiedOn": "2026-12-02T16:28:22.16",
       "publishedOn": "2023-12-08",
       "products": [
         {
@@ -2396,14 +2396,14 @@
           "kind": "booster",
           "releasedOn": "2023-12-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/520771_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/520771/one-piece-card-game-awakening-of-the-new-era-1st-anniversary-tournament-cards-awakening-of-the-new-era-1st-anniversary-tournament-pack"
+          "url": "https://www.tcgplayer.com/product/520771/one-piece-card-game-op05-awakening-of-the-new-era-release-event-cards-1st-anniversary-tournament-awakening-of-the-new-era-1st-anniversary-tournament-pack"
         }
       ]
     },
     "23387": {
-      "name": "500 Years in the Future",
+      "name": "OP07: 500 Years in the Future",
       "abbreviation": "OP07",
-      "modifiedOn": "2026-01-22T13:59:19.727",
+      "modifiedOn": "2026-12-02T16:10:14",
       "publishedOn": "2024-06-28",
       "setId": "op-op07",
       "products": [
@@ -2413,7 +2413,7 @@
           "kind": "booster",
           "releasedOn": "2024-06-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/532104_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/532104/one-piece-card-game-500-years-in-the-future-500-years-in-the-future-booster-pack"
+          "url": "https://www.tcgplayer.com/product/532104/one-piece-card-game-op07-500-years-in-the-future-500-years-in-the-future-booster-pack"
         },
         {
           "tcgplayerId": 532105,
@@ -2421,7 +2421,7 @@
           "kind": "booster",
           "releasedOn": "2024-06-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/532105_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/532105/one-piece-card-game-500-years-in-the-future-500-years-in-the-future-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/532105/one-piece-card-game-op07-500-years-in-the-future-500-years-in-the-future-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 532106,
@@ -2429,7 +2429,7 @@
           "kind": "booster_box",
           "releasedOn": "2024-06-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/532106_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/532106/one-piece-card-game-500-years-in-the-future-500-years-in-the-future-booster-box"
+          "url": "https://www.tcgplayer.com/product/532106/one-piece-card-game-op07-500-years-in-the-future-500-years-in-the-future-booster-box"
         },
         {
           "tcgplayerId": 532107,
@@ -2437,7 +2437,7 @@
           "kind": "case",
           "releasedOn": "2024-06-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/532107_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/532107/one-piece-card-game-500-years-in-the-future-500-years-in-the-future-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/532107/one-piece-card-game-op07-500-years-in-the-future-500-years-in-the-future-booster-box-case"
         },
         {
           "tcgplayerId": 549493,
@@ -2445,7 +2445,7 @@
           "kind": "blister",
           "releasedOn": "2024-06-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/549493_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/549493/one-piece-card-game-500-years-in-the-future-double-pack-set-volume-4"
+          "url": "https://www.tcgplayer.com/product/549493/one-piece-card-game-op07-500-years-in-the-future-double-pack-set-volume-4"
         },
         {
           "tcgplayerId": 549495,
@@ -2453,7 +2453,7 @@
           "kind": "case",
           "releasedOn": "2024-06-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/549495_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/549495/one-piece-card-game-500-years-in-the-future-double-pack-set-volume-4-display"
+          "url": "https://www.tcgplayer.com/product/549495/one-piece-card-game-op07-500-years-in-the-future-double-pack-set-volume-4-display"
         },
         {
           "tcgplayerId": 549496,
@@ -2461,7 +2461,7 @@
           "kind": "case",
           "releasedOn": "2024-06-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/549496_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/549496/one-piece-card-game-500-years-in-the-future-double-pack-set-volume-4-display-case"
+          "url": "https://www.tcgplayer.com/product/549496/one-piece-card-game-op07-500-years-in-the-future-double-pack-set-volume-4-display-case"
         },
         {
           "tcgplayerId": 557077,
@@ -2469,14 +2469,14 @@
           "kind": "booster",
           "releasedOn": "2024-06-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/557077_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/557077/one-piece-card-game-500-years-in-the-future-special-don-card-pack-dp-04"
+          "url": "https://www.tcgplayer.com/product/557077/one-piece-card-game-op07-500-years-in-the-future-special-don-card-pack-dp-04"
         }
       ]
     },
     "23424": {
-      "name": "Wings of the Captain Pre-Release Cards",
+      "name": "OP06: Wings of the Captain Release Event Cards",
       "abbreviation": "OP06 PRE",
-      "modifiedOn": "2024-03-27T12:35:24.723",
+      "modifiedOn": "2026-12-02T16:28:42.527",
       "publishedOn": "2024-03-08",
       "products": [
         {
@@ -2485,14 +2485,14 @@
           "kind": "build_battle",
           "releasedOn": "2024-03-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/537437_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/537437/one-piece-card-game-wings-of-the-captain-pre-release-cards-wings-of-the-captain-pre-release-pack"
+          "url": "https://www.tcgplayer.com/product/537437/one-piece-card-game-op06-wings-of-the-captain-release-event-cards-wings-of-the-captain-pre-release-pack"
         }
       ]
     },
     "23462": {
-      "name": "Two Legends",
+      "name": "OP08: Two Legends",
       "abbreviation": "OP08",
-      "modifiedOn": "2026-04-05T14:04:26.857",
+      "modifiedOn": "2026-12-02T16:10:54.063",
       "publishedOn": "2024-09-13",
       "setId": "op-op08",
       "products": [
@@ -2502,7 +2502,7 @@
           "kind": "booster",
           "releasedOn": "2024-09-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/542502_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/542502/one-piece-card-game-two-legends-two-legends-booster-pack"
+          "url": "https://www.tcgplayer.com/product/542502/one-piece-card-game-op08-two-legends-two-legends-booster-pack"
         },
         {
           "tcgplayerId": 542503,
@@ -2510,7 +2510,7 @@
           "kind": "booster",
           "releasedOn": "2024-09-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/542503_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/542503/one-piece-card-game-two-legends-two-legends-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/542503/one-piece-card-game-op08-two-legends-two-legends-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 542504,
@@ -2518,7 +2518,7 @@
           "kind": "booster_box",
           "releasedOn": "2024-09-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/542504_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/542504/one-piece-card-game-two-legends-two-legends-booster-box"
+          "url": "https://www.tcgplayer.com/product/542504/one-piece-card-game-op08-two-legends-two-legends-booster-box"
         },
         {
           "tcgplayerId": 542505,
@@ -2526,7 +2526,7 @@
           "kind": "case",
           "releasedOn": "2024-09-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/542505_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/542505/one-piece-card-game-two-legends-two-legends-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/542505/one-piece-card-game-op08-two-legends-two-legends-booster-box-case"
         },
         {
           "tcgplayerId": 561689,
@@ -2534,7 +2534,7 @@
           "kind": "blister",
           "releasedOn": "2024-09-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/561689_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/561689/one-piece-card-game-two-legends-double-pack-set-volume-5"
+          "url": "https://www.tcgplayer.com/product/561689/one-piece-card-game-op08-two-legends-double-pack-set-volume-5"
         },
         {
           "tcgplayerId": 561690,
@@ -2542,7 +2542,7 @@
           "kind": "case",
           "releasedOn": "2024-09-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/561690_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/561690/one-piece-card-game-two-legends-double-pack-set-volume-5-display"
+          "url": "https://www.tcgplayer.com/product/561690/one-piece-card-game-op08-two-legends-double-pack-set-volume-5-display"
         },
         {
           "tcgplayerId": 561691,
@@ -2550,7 +2550,7 @@
           "kind": "case",
           "releasedOn": "2024-09-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/561691_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/561691/one-piece-card-game-two-legends-double-pack-set-volume-5-display-case"
+          "url": "https://www.tcgplayer.com/product/561691/one-piece-card-game-op08-two-legends-double-pack-set-volume-5-display-case"
         },
         {
           "tcgplayerId": 586061,
@@ -2558,7 +2558,7 @@
           "kind": "booster",
           "releasedOn": "2024-09-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/586061_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/586061/one-piece-card-game-two-legends-special-don-card-pack-dp-05"
+          "url": "https://www.tcgplayer.com/product/586061/one-piece-card-game-op08-two-legends-special-don-card-pack-dp-05"
         }
       ]
     },
@@ -2794,9 +2794,9 @@
       ]
     },
     "23496": {
-      "name": "Premium Booster -The Best-",
-      "abbreviation": "PRB-01",
-      "modifiedOn": "2026-02-06T14:23:33.453",
+      "name": "PRB01: Premium Booster -The Best-",
+      "abbreviation": "PRB01",
+      "modifiedOn": "2026-12-02T16:49:15.133",
       "publishedOn": "2024-11-08",
       "setId": "op-prb01",
       "products": [
@@ -2806,7 +2806,7 @@
           "kind": "booster",
           "releasedOn": "2024-11-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/545398_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/545398/one-piece-card-game-premium-booster-the-best-premium-booster-booster-pack"
+          "url": "https://www.tcgplayer.com/product/545398/one-piece-card-game-prb01-premium-booster-the-best-premium-booster-booster-pack"
         },
         {
           "tcgplayerId": 545399,
@@ -2814,7 +2814,7 @@
           "kind": "booster_box",
           "releasedOn": "2024-11-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/545399_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/545399/one-piece-card-game-premium-booster-the-best-premium-booster-booster-box"
+          "url": "https://www.tcgplayer.com/product/545399/one-piece-card-game-prb01-premium-booster-the-best-premium-booster-booster-box"
         },
         {
           "tcgplayerId": 545400,
@@ -2822,7 +2822,7 @@
           "kind": "case",
           "releasedOn": "2024-11-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/545400_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/545400/one-piece-card-game-premium-booster-the-best-premium-booster-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/545400/one-piece-card-game-prb01-premium-booster-the-best-premium-booster-booster-box-case"
         },
         {
           "tcgplayerId": 622980,
@@ -2830,14 +2830,14 @@
           "kind": "booster",
           "releasedOn": "2024-11-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/622980_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/622980/one-piece-card-game-premium-booster-the-best-premium-booster-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/622980/one-piece-card-game-prb01-premium-booster-the-best-premium-booster-sleeved-booster-pack"
         }
       ]
     },
     "23512": {
-      "name": "500 Years in the Future Pre-Release Cards",
+      "name": "OP07: 500 Years in the Future Release Event Cards",
       "abbreviation": "OP07 PRE",
-      "modifiedOn": "2025-05-01T18:10:31.933",
+      "modifiedOn": "2026-12-02T16:29:14.92",
       "publishedOn": "2024-06-21",
       "products": [
         {
@@ -2846,14 +2846,14 @@
           "kind": "build_battle",
           "releasedOn": "2024-06-21",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/552054_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/552054/one-piece-card-game-500-years-in-the-future-pre-release-cards-500-years-in-the-future-pre-release-pack"
+          "url": "https://www.tcgplayer.com/product/552054/one-piece-card-game-op07-500-years-in-the-future-release-event-cards-500-years-in-the-future-pre-release-pack"
         }
       ]
     },
     "23589": {
-      "name": "Emperors in the New World",
+      "name": "OP09: Emperors in the New World",
       "abbreviation": "OP09",
-      "modifiedOn": "2026-09-08T13:39:46.39",
+      "modifiedOn": "2026-12-02T16:11:20.363",
       "publishedOn": "2024-12-13",
       "setId": "op-op09",
       "products": [
@@ -2863,7 +2863,7 @@
           "kind": "booster",
           "releasedOn": "2024-12-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/563833_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/563833/one-piece-card-game-emperors-in-the-new-world-emperors-in-the-new-world-booster-pack"
+          "url": "https://www.tcgplayer.com/product/563833/one-piece-card-game-op09-emperors-in-the-new-world-emperors-in-the-new-world-booster-pack"
         },
         {
           "tcgplayerId": 563834,
@@ -2871,7 +2871,7 @@
           "kind": "booster_box",
           "releasedOn": "2024-12-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/563834_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/563834/one-piece-card-game-emperors-in-the-new-world-emperors-in-the-new-world-booster-box"
+          "url": "https://www.tcgplayer.com/product/563834/one-piece-card-game-op09-emperors-in-the-new-world-emperors-in-the-new-world-booster-box"
         },
         {
           "tcgplayerId": 563835,
@@ -2879,7 +2879,7 @@
           "kind": "case",
           "releasedOn": "2024-12-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/563835_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/563835/one-piece-card-game-emperors-in-the-new-world-emperors-in-the-new-world-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/563835/one-piece-card-game-op09-emperors-in-the-new-world-emperors-in-the-new-world-booster-box-case"
         },
         {
           "tcgplayerId": 563842,
@@ -2887,7 +2887,7 @@
           "kind": "blister",
           "releasedOn": "2024-12-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/563842_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/563842/one-piece-card-game-emperors-in-the-new-world-double-pack-set-volume-6"
+          "url": "https://www.tcgplayer.com/product/563842/one-piece-card-game-op09-emperors-in-the-new-world-double-pack-set-volume-6"
         },
         {
           "tcgplayerId": 563843,
@@ -2895,7 +2895,7 @@
           "kind": "case",
           "releasedOn": "2024-12-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/563843_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/563843/one-piece-card-game-emperors-in-the-new-world-double-pack-set-volume-6-display"
+          "url": "https://www.tcgplayer.com/product/563843/one-piece-card-game-op09-emperors-in-the-new-world-double-pack-set-volume-6-display"
         },
         {
           "tcgplayerId": 606604,
@@ -2903,7 +2903,7 @@
           "kind": "booster",
           "releasedOn": "2024-12-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/606604_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/606604/one-piece-card-game-emperors-in-the-new-world-emperors-in-the-new-world-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/606604/one-piece-card-game-op09-emperors-in-the-new-world-emperors-in-the-new-world-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 617844,
@@ -2911,14 +2911,14 @@
           "kind": "booster",
           "releasedOn": "2024-12-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/617844_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/617844/one-piece-card-game-emperors-in-the-new-world-special-don-card-pack-dp-06"
+          "url": "https://www.tcgplayer.com/product/617844/one-piece-card-game-op09-emperors-in-the-new-world-special-don-card-pack-dp-06"
         }
       ]
     },
     "23590": {
-      "name": "Emperors in the New World: 2nd Anniversary Tournament Cards",
+      "name": "OP09: Emperors in the New World Release Event Cards (2nd Anniversary Tournament)",
       "abbreviation": "OP09 ANN",
-      "modifiedOn": "2025-10-10T19:04:43.637",
+      "modifiedOn": "2026-12-02T16:42:45.177",
       "publishedOn": "2024-12-06",
       "products": [
         {
@@ -2927,14 +2927,14 @@
           "kind": "booster",
           "releasedOn": "2024-12-06",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/600705_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/600705/one-piece-card-game-emperors-in-the-new-world-2nd-anniversary-tournament-cards-emperors-in-the-new-world-2nd-anniversary-tournament-pack"
+          "url": "https://www.tcgplayer.com/product/600705/one-piece-card-game-op09-emperors-in-the-new-world-release-event-cards-2nd-anniversary-tournament-emperors-in-the-new-world-2nd-anniversary-tournament-pack"
         }
       ]
     },
     "23737": {
-      "name": "Two Legends Pre-Release Cards",
+      "name": "OP08: Two Legends Release Event Cards",
       "abbreviation": "OP08 PRE",
-      "modifiedOn": "2025-04-10T14:33:52.243",
+      "modifiedOn": "2026-12-02T16:42:08.627",
       "publishedOn": "2024-09-06",
       "products": [
         {
@@ -2943,14 +2943,14 @@
           "kind": "build_battle",
           "releasedOn": "2024-09-06",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/577144_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/577144/one-piece-card-game-two-legends-pre-release-cards-two-legends-pre-release-pack"
+          "url": "https://www.tcgplayer.com/product/577144/one-piece-card-game-op08-two-legends-release-event-cards-two-legends-pre-release-pack"
         }
       ]
     },
     "23766": {
-      "name": "Royal Blood",
+      "name": "OP10: Royal Blood",
       "abbreviation": "OP10",
-      "modifiedOn": "2026-07-16T18:40:09.333",
+      "modifiedOn": "2026-12-02T16:32:21.063",
       "publishedOn": "2025-03-21",
       "setId": "op-op10",
       "products": [
@@ -2960,7 +2960,7 @@
           "kind": "booster",
           "releasedOn": "2025-03-21",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/586670_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/586670/one-piece-card-game-royal-blood-royal-blood-booster-pack"
+          "url": "https://www.tcgplayer.com/product/586670/one-piece-card-game-op10-royal-blood-royal-blood-booster-pack"
         },
         {
           "tcgplayerId": 586671,
@@ -2968,7 +2968,7 @@
           "kind": "booster_box",
           "releasedOn": "2025-03-21",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/586671_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/586671/one-piece-card-game-royal-blood-royal-blood-booster-box"
+          "url": "https://www.tcgplayer.com/product/586671/one-piece-card-game-op10-royal-blood-royal-blood-booster-box"
         },
         {
           "tcgplayerId": 586673,
@@ -2976,7 +2976,7 @@
           "kind": "case",
           "releasedOn": "2025-03-21",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/586673_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/586673/one-piece-card-game-royal-blood-royal-blood-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/586673/one-piece-card-game-op10-royal-blood-royal-blood-booster-box-case"
         },
         {
           "tcgplayerId": 624523,
@@ -2984,14 +2984,14 @@
           "kind": "booster",
           "releasedOn": "2025-03-21",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/624523_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/624523/one-piece-card-game-royal-blood-royal-blood-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/624523/one-piece-card-game-op10-royal-blood-royal-blood-sleeved-booster-pack"
         }
       ]
     },
     "23834": {
-      "name": "Extra Booster: Anime 25th Collection",
+      "name": "EB02: Extra Booster Anime 25th Collection",
       "abbreviation": "EB02",
-      "modifiedOn": "2026-10-07T11:49:24.343",
+      "modifiedOn": "2026-12-02T16:29:43",
       "publishedOn": "2025-05-09",
       "setId": "op-eb02",
       "products": [
@@ -3001,7 +3001,7 @@
           "kind": "booster",
           "releasedOn": "2025-05-09",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/594068_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/594068/one-piece-card-game-extra-booster-anime-25th-collection-extra-booster-anime-25th-collection-pack"
+          "url": "https://www.tcgplayer.com/product/594068/one-piece-card-game-eb02-extra-booster-anime-25th-collection-extra-booster-anime-25th-collection-pack"
         },
         {
           "tcgplayerId": 594069,
@@ -3009,7 +3009,7 @@
           "kind": "booster",
           "releasedOn": "2025-05-09",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/594069_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/594069/one-piece-card-game-extra-booster-anime-25th-collection-extra-booster-anime-25th-collection-box"
+          "url": "https://www.tcgplayer.com/product/594069/one-piece-card-game-eb02-extra-booster-anime-25th-collection-extra-booster-anime-25th-collection-box"
         },
         {
           "tcgplayerId": 594070,
@@ -3017,7 +3017,7 @@
           "kind": "case",
           "releasedOn": "2025-05-09",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/594070_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/594070/one-piece-card-game-extra-booster-anime-25th-collection-extra-booster-anime-25th-collection-box-case"
+          "url": "https://www.tcgplayer.com/product/594070/one-piece-card-game-eb02-extra-booster-anime-25th-collection-extra-booster-anime-25th-collection-box-case"
         }
       ]
     },
@@ -3069,9 +3069,9 @@
       ]
     },
     "24068": {
-      "name": "Royal Blood Release Event Cards",
+      "name": "OP10: Royal Blood Release Event Cards",
       "abbreviation": "OP10 RE",
-      "modifiedOn": "2025-05-01T18:12:19.65",
+      "modifiedOn": "2026-12-02T16:12:36.29",
       "publishedOn": "2025-03-14",
       "products": [
         {
@@ -3080,14 +3080,14 @@
           "kind": "booster",
           "releasedOn": "2025-03-14",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/620841_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/620841/one-piece-card-game-royal-blood-release-event-cards-royal-blood-release-event-pack"
+          "url": "https://www.tcgplayer.com/product/620841/one-piece-card-game-op10-royal-blood-release-event-cards-royal-blood-release-event-pack"
         }
       ]
     },
     "24241": {
-      "name": "A Fist of Divine Speed",
+      "name": "OP11: A Fist of Divine Speed",
       "abbreviation": "OP11",
-      "modifiedOn": "2026-07-15T22:13:52.673",
+      "modifiedOn": "2026-12-02T16:33:15.63",
       "publishedOn": "2025-06-06",
       "setId": "op-op11",
       "products": [
@@ -3097,7 +3097,7 @@
           "kind": "blister",
           "releasedOn": "2025-06-06",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/606561_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/606561/one-piece-card-game-a-fist-of-divine-speed-double-pack-set-volume-7"
+          "url": "https://www.tcgplayer.com/product/606561/one-piece-card-game-op11-a-fist-of-divine-speed-double-pack-set-volume-7"
         },
         {
           "tcgplayerId": 606562,
@@ -3105,7 +3105,7 @@
           "kind": "case",
           "releasedOn": "2025-06-06",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/606562_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/606562/one-piece-card-game-a-fist-of-divine-speed-double-pack-set-volume-7-display"
+          "url": "https://www.tcgplayer.com/product/606562/one-piece-card-game-op11-a-fist-of-divine-speed-double-pack-set-volume-7-display"
         },
         {
           "tcgplayerId": 620179,
@@ -3113,7 +3113,7 @@
           "kind": "booster",
           "releasedOn": "2025-06-06",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/620179_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/620179/one-piece-card-game-a-fist-of-divine-speed-a-fist-of-divine-speed-booster-pack"
+          "url": "https://www.tcgplayer.com/product/620179/one-piece-card-game-op11-a-fist-of-divine-speed-a-fist-of-divine-speed-booster-pack"
         },
         {
           "tcgplayerId": 620180,
@@ -3121,7 +3121,7 @@
           "kind": "booster_box",
           "releasedOn": "2025-06-06",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/620180_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/620180/one-piece-card-game-a-fist-of-divine-speed-a-fist-of-divine-speed-booster-box"
+          "url": "https://www.tcgplayer.com/product/620180/one-piece-card-game-op11-a-fist-of-divine-speed-a-fist-of-divine-speed-booster-box"
         },
         {
           "tcgplayerId": 620181,
@@ -3129,7 +3129,7 @@
           "kind": "case",
           "releasedOn": "2025-06-06",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/620181_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/620181/one-piece-card-game-a-fist-of-divine-speed-a-fist-of-divine-speed-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/620181/one-piece-card-game-op11-a-fist-of-divine-speed-a-fist-of-divine-speed-booster-box-case"
         },
         {
           "tcgplayerId": 636741,
@@ -3137,7 +3137,7 @@
           "kind": "booster",
           "releasedOn": "2025-06-06",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/636741_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/636741/one-piece-card-game-a-fist-of-divine-speed-a-fist-of-divine-speed-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/636741/one-piece-card-game-op11-a-fist-of-divine-speed-a-fist-of-divine-speed-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 636743,
@@ -3145,14 +3145,14 @@
           "kind": "booster",
           "releasedOn": "2025-06-06",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/636743_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/636743/one-piece-card-game-a-fist-of-divine-speed-special-don-card-pack-dp-07"
+          "url": "https://www.tcgplayer.com/product/636743/one-piece-card-game-op11-a-fist-of-divine-speed-special-don-card-pack-dp-07"
         }
       ]
     },
     "24242": {
-      "name": "A Fist of Divine Speed Release Event Cards",
+      "name": "OP11: A Fist of Divine Speed Release Event Cards",
       "abbreviation": "OP11 RE",
-      "modifiedOn": "2025-06-10T18:38:30.397",
+      "modifiedOn": "2026-12-02T16:46:24.023",
       "publishedOn": "2025-05-30",
       "products": [
         {
@@ -3161,7 +3161,7 @@
           "kind": "booster",
           "releasedOn": "2025-05-30",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/634527_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/634527/one-piece-card-game-a-fist-of-divine-speed-release-event-cards-a-fist-of-divine-speed-release-event-pack"
+          "url": "https://www.tcgplayer.com/product/634527/one-piece-card-game-op11-a-fist-of-divine-speed-release-event-cards-a-fist-of-divine-speed-release-event-pack"
         }
       ]
     },
@@ -3316,9 +3316,9 @@
       ]
     },
     "24302": {
-      "name": "Legacy of the Master",
+      "name": "OP12: Legacy of the Master",
       "abbreviation": "OP12",
-      "modifiedOn": "2026-07-15T22:13:17.917",
+      "modifiedOn": "2026-12-02T16:34:09.75",
       "publishedOn": "2025-08-22",
       "setId": "op-op12",
       "products": [
@@ -3328,7 +3328,7 @@
           "kind": "booster",
           "releasedOn": "2025-08-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/628345_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/628345/one-piece-card-game-legacy-of-the-master-legacy-of-the-master-booster-pack"
+          "url": "https://www.tcgplayer.com/product/628345/one-piece-card-game-op12-legacy-of-the-master-legacy-of-the-master-booster-pack"
         },
         {
           "tcgplayerId": 628346,
@@ -3336,7 +3336,7 @@
           "kind": "booster_box",
           "releasedOn": "2025-08-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/628346_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/628346/one-piece-card-game-legacy-of-the-master-legacy-of-the-master-booster-box"
+          "url": "https://www.tcgplayer.com/product/628346/one-piece-card-game-op12-legacy-of-the-master-legacy-of-the-master-booster-box"
         },
         {
           "tcgplayerId": 628347,
@@ -3344,7 +3344,7 @@
           "kind": "case",
           "releasedOn": "2025-08-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/628347_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/628347/one-piece-card-game-legacy-of-the-master-legacy-of-the-master-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/628347/one-piece-card-game-op12-legacy-of-the-master-legacy-of-the-master-booster-box-case"
         },
         {
           "tcgplayerId": 628348,
@@ -3352,7 +3352,7 @@
           "kind": "blister",
           "releasedOn": "2025-08-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/628348_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/628348/one-piece-card-game-legacy-of-the-master-double-pack-set-vol-8"
+          "url": "https://www.tcgplayer.com/product/628348/one-piece-card-game-op12-legacy-of-the-master-double-pack-set-vol-8"
         },
         {
           "tcgplayerId": 628349,
@@ -3360,7 +3360,7 @@
           "kind": "case",
           "releasedOn": "2025-08-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/628349_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/628349/one-piece-card-game-legacy-of-the-master-double-pack-set-vol-8-display"
+          "url": "https://www.tcgplayer.com/product/628349/one-piece-card-game-op12-legacy-of-the-master-double-pack-set-vol-8-display"
         },
         {
           "tcgplayerId": 650645,
@@ -3368,7 +3368,7 @@
           "kind": "booster",
           "releasedOn": "2025-08-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/650645_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/650645/one-piece-card-game-legacy-of-the-master-legacy-of-the-master-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/650645/one-piece-card-game-op12-legacy-of-the-master-legacy-of-the-master-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 651980,
@@ -3376,14 +3376,14 @@
           "kind": "booster",
           "releasedOn": "2025-08-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/651980_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/651980/one-piece-card-game-legacy-of-the-master-special-don-card-pack-dp-08"
+          "url": "https://www.tcgplayer.com/product/651980/one-piece-card-game-op12-legacy-of-the-master-special-don-card-pack-dp-08"
         }
       ]
     },
     "24303": {
-      "name": "Carrying On His Will",
+      "name": "OP13: Carrying On His Will",
       "abbreviation": "OP13",
-      "modifiedOn": "2026-10-01T14:45:26.337",
+      "modifiedOn": "2026-12-02T16:35:07.88",
       "publishedOn": "2025-11-07",
       "setId": "op-op13",
       "products": [
@@ -3393,7 +3393,7 @@
           "kind": "booster",
           "releasedOn": "2025-11-07",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/628351_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/628351/one-piece-card-game-carrying-on-his-will-carrying-on-his-will-booster-pack"
+          "url": "https://www.tcgplayer.com/product/628351/one-piece-card-game-op13-carrying-on-his-will-carrying-on-his-will-booster-pack"
         },
         {
           "tcgplayerId": 628352,
@@ -3401,7 +3401,7 @@
           "kind": "booster_box",
           "releasedOn": "2025-11-07",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/628352_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/628352/one-piece-card-game-carrying-on-his-will-carrying-on-his-will-booster-box"
+          "url": "https://www.tcgplayer.com/product/628352/one-piece-card-game-op13-carrying-on-his-will-carrying-on-his-will-booster-box"
         },
         {
           "tcgplayerId": 628353,
@@ -3409,7 +3409,7 @@
           "kind": "case",
           "releasedOn": "2025-11-07",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/628353_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/628353/one-piece-card-game-carrying-on-his-will-carrying-on-his-will-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/628353/one-piece-card-game-op13-carrying-on-his-will-carrying-on-his-will-booster-box-case"
         },
         {
           "tcgplayerId": 652643,
@@ -3417,7 +3417,7 @@
           "kind": "booster",
           "releasedOn": "2025-11-07",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/652643_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/652643/one-piece-card-game-carrying-on-his-will-carrying-on-his-will-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/652643/one-piece-card-game-op13-carrying-on-his-will-carrying-on-his-will-sleeved-booster-pack"
         }
       ]
     },
@@ -3447,9 +3447,9 @@
       ]
     },
     "24305": {
-      "name": "Premium Booster -The Best- Vol. 2",
-      "abbreviation": "PRB-02",
-      "modifiedOn": "2026-07-15T22:12:21.567",
+      "name": "PRB02: Premium Booster -The Best- Vol. 2",
+      "abbreviation": "PRB02",
+      "modifiedOn": "2026-12-02T16:43:58.623",
       "publishedOn": "2025-10-03",
       "setId": "op-prb02",
       "products": [
@@ -3459,7 +3459,7 @@
           "kind": "booster",
           "releasedOn": "2025-10-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/628451_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/628451/one-piece-card-game-premium-booster-the-best-vol-2-premium-booster-vol-2-booster-pack"
+          "url": "https://www.tcgplayer.com/product/628451/one-piece-card-game-prb02-premium-booster-the-best-vol-2-premium-booster-vol-2-booster-pack"
         },
         {
           "tcgplayerId": 628452,
@@ -3467,7 +3467,7 @@
           "kind": "booster_box",
           "releasedOn": "2025-10-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/628452_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/628452/one-piece-card-game-premium-booster-the-best-vol-2-premium-booster-vol-2-booster-box"
+          "url": "https://www.tcgplayer.com/product/628452/one-piece-card-game-prb02-premium-booster-the-best-vol-2-premium-booster-vol-2-booster-box"
         },
         {
           "tcgplayerId": 628453,
@@ -3475,7 +3475,7 @@
           "kind": "case",
           "releasedOn": "2025-10-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/628453_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/628453/one-piece-card-game-premium-booster-the-best-vol-2-premium-booster-vol-2-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/628453/one-piece-card-game-prb02-premium-booster-the-best-vol-2-premium-booster-vol-2-booster-box-case"
         },
         {
           "tcgplayerId": 657211,
@@ -3483,14 +3483,14 @@
           "kind": "booster",
           "releasedOn": "2025-10-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/657211_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/657211/one-piece-card-game-premium-booster-the-best-vol-2-premium-booster-vol-2-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/657211/one-piece-card-game-prb02-premium-booster-the-best-vol-2-premium-booster-vol-2-sleeved-booster-pack"
         }
       ]
     },
     "24306": {
-      "name": "Learn Together Deck Set",
-      "abbreviation": "LT-01",
-      "modifiedOn": "2026-10-08T15:46:59.827",
+      "name": "LT01: Learn Together Deck Set",
+      "abbreviation": "LT01",
+      "modifiedOn": "2026-12-02T16:39:06.61",
       "publishedOn": "2025-10-03",
       "products": [
         {
@@ -3499,7 +3499,7 @@
           "kind": "deck",
           "releasedOn": "2025-10-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/628478_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/628478/one-piece-card-game-learn-together-deck-set-learn-together-deck-set"
+          "url": "https://www.tcgplayer.com/product/628478/one-piece-card-game-lt01-learn-together-deck-set-learn-together-deck-set"
         },
         {
           "tcgplayerId": 628479,
@@ -3507,14 +3507,14 @@
           "kind": "case",
           "releasedOn": "2025-10-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/628479_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/628479/one-piece-card-game-learn-together-deck-set-learn-together-deck-set-display"
+          "url": "https://www.tcgplayer.com/product/628479/one-piece-card-game-lt01-learn-together-deck-set-learn-together-deck-set-display"
         }
       ]
     },
     "24406": {
-      "name": "Legacy of the Master Release Event Cards",
+      "name": "OP12: Legacy of the Master Release Event Cards",
       "abbreviation": "OP12 RE",
-      "modifiedOn": "2025-08-15T13:27:08.743",
+      "modifiedOn": "2026-12-02T16:51:27.31",
       "publishedOn": "2025-08-15",
       "products": [
         {
@@ -3523,14 +3523,14 @@
           "kind": "booster",
           "releasedOn": "2025-08-15",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/649244_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/649244/one-piece-card-game-legacy-of-the-master-release-event-cards-legacy-of-the-master-release-event-pack"
+          "url": "https://www.tcgplayer.com/product/649244/one-piece-card-game-op12-legacy-of-the-master-release-event-cards-legacy-of-the-master-release-event-pack"
         }
       ]
     },
     "24498": {
-      "name": "Carrying On His Will: 3rd Anniversary Tournament Cards",
+      "name": "OP13: Carrying On His Will Release Event Cards (3rd Anniversary Tournament)",
       "abbreviation": "OP13 ANN",
-      "modifiedOn": "2026-06-28T15:47:13.743",
+      "modifiedOn": "2026-12-02T16:52:05.16",
       "publishedOn": "2025-10-31",
       "products": [
         {
@@ -3539,7 +3539,7 @@
           "kind": "booster",
           "releasedOn": "2025-10-31",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/657796_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/657796/one-piece-card-game-carrying-on-his-will-3rd-anniversary-tournament-cards-carrying-on-his-will-3rd-anniversary-tournament-pack"
+          "url": "https://www.tcgplayer.com/product/657796/one-piece-card-game-op13-carrying-on-his-will-release-event-cards-3rd-anniversary-tournament-carrying-on-his-will-3rd-anniversary-tournament-pack"
         },
         {
           "tcgplayerId": 657797,
@@ -3547,14 +3547,14 @@
           "kind": "booster",
           "releasedOn": "2025-10-31",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/657797_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/657797/one-piece-card-game-carrying-on-his-will-3rd-anniversary-tournament-cards-carrying-on-his-will-3rd-anniversary-tournament-3-brothers-pack"
+          "url": "https://www.tcgplayer.com/product/657797/one-piece-card-game-op13-carrying-on-his-will-release-event-cards-3rd-anniversary-tournament-carrying-on-his-will-3rd-anniversary-tournament-3-brothers-pack"
         }
       ]
     },
     "24537": {
-      "name": "The Azure Sea's Seven",
+      "name": "OP14-EB04: The Azure Sea's Seven",
       "abbreviation": "OP14-EB04",
-      "modifiedOn": "2026-10-07T11:48:59.68",
+      "modifiedOn": "2026-12-02T16:36:56.277",
       "publishedOn": "2026-01-16",
       "products": [
         {
@@ -3563,7 +3563,7 @@
           "kind": "booster_box",
           "releasedOn": "2026-01-16",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/665598_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/665598/one-piece-card-game-the-azure-seas-seven-the-azure-seas-seven-booster-box"
+          "url": "https://www.tcgplayer.com/product/665598/one-piece-card-game-op14-eb04-the-azure-seas-seven-the-azure-seas-seven-booster-box"
         },
         {
           "tcgplayerId": 665599,
@@ -3571,7 +3571,7 @@
           "kind": "case",
           "releasedOn": "2026-01-16",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/665599_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/665599/one-piece-card-game-the-azure-seas-seven-the-azure-seas-seven-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/665599/one-piece-card-game-op14-eb04-the-azure-seas-seven-the-azure-seas-seven-booster-box-case"
         },
         {
           "tcgplayerId": 666576,
@@ -3579,7 +3579,7 @@
           "kind": "booster",
           "releasedOn": "2026-01-16",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/666576_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/666576/one-piece-card-game-the-azure-seas-seven-the-azure-seas-seven-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/666576/one-piece-card-game-op14-eb04-the-azure-seas-seven-the-azure-seas-seven-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 666577,
@@ -3587,7 +3587,7 @@
           "kind": "booster",
           "releasedOn": "2026-01-16",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/666577_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/666577/one-piece-card-game-the-azure-seas-seven-the-azure-seas-seven-booster-pack"
+          "url": "https://www.tcgplayer.com/product/666577/one-piece-card-game-op14-eb04-the-azure-seas-seven-the-azure-seas-seven-booster-pack"
         },
         {
           "tcgplayerId": 666578,
@@ -3595,7 +3595,7 @@
           "kind": "blister",
           "releasedOn": "2026-01-16",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/666578_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/666578/one-piece-card-game-the-azure-seas-seven-double-pack-set-vol-9"
+          "url": "https://www.tcgplayer.com/product/666578/one-piece-card-game-op14-eb04-the-azure-seas-seven-double-pack-set-vol-9"
         },
         {
           "tcgplayerId": 666579,
@@ -3603,7 +3603,7 @@
           "kind": "case",
           "releasedOn": "2026-01-16",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/666579_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/666579/one-piece-card-game-the-azure-seas-seven-double-pack-set-vol-9-display"
+          "url": "https://www.tcgplayer.com/product/666579/one-piece-card-game-op14-eb04-the-azure-seas-seven-double-pack-set-vol-9-display"
         },
         {
           "tcgplayerId": 672372,
@@ -3611,7 +3611,7 @@
           "kind": "booster",
           "releasedOn": "2026-01-16",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/672372_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/672372/one-piece-card-game-the-azure-seas-seven-the-azure-seas-seven-dash-pack"
+          "url": "https://www.tcgplayer.com/product/672372/one-piece-card-game-op14-eb04-the-azure-seas-seven-the-azure-seas-seven-dash-pack"
         },
         {
           "tcgplayerId": 675812,
@@ -3619,14 +3619,14 @@
           "kind": "booster",
           "releasedOn": "2026-01-16",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/675812_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/675812/one-piece-card-game-the-azure-seas-seven-special-don-card-pack-dp-09"
+          "url": "https://www.tcgplayer.com/product/675812/one-piece-card-game-op14-eb04-the-azure-seas-seven-special-don-card-pack-dp-09"
         }
       ]
     },
     "24545": {
-      "name": "Extra Booster: One Piece Heroines Edition",
+      "name": "EB03: Extra Booster One Piece Heroines Edition",
       "abbreviation": "EB03",
-      "modifiedOn": "2026-11-14T17:27:22.377",
+      "modifiedOn": "2026-12-02T16:30:36.88",
       "publishedOn": "2026-02-20",
       "setId": "op-eb03",
       "products": [
@@ -3636,7 +3636,7 @@
           "kind": "booster",
           "releasedOn": "2026-02-20",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/666727_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/666727/one-piece-card-game-extra-booster-one-piece-heroines-edition-extra-booster-one-piece-heroines-edition-pack"
+          "url": "https://www.tcgplayer.com/product/666727/one-piece-card-game-eb03-extra-booster-one-piece-heroines-edition-extra-booster-one-piece-heroines-edition-pack"
         },
         {
           "tcgplayerId": 666891,
@@ -3644,7 +3644,7 @@
           "kind": "booster",
           "releasedOn": "2026-02-20",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/666891_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/666891/one-piece-card-game-extra-booster-one-piece-heroines-edition-extra-booster-one-piece-heroines-edition-box"
+          "url": "https://www.tcgplayer.com/product/666891/one-piece-card-game-eb03-extra-booster-one-piece-heroines-edition-extra-booster-one-piece-heroines-edition-box"
         },
         {
           "tcgplayerId": 666892,
@@ -3652,7 +3652,7 @@
           "kind": "case",
           "releasedOn": "2026-02-20",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/666892_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/666892/one-piece-card-game-extra-booster-one-piece-heroines-edition-extra-booster-one-piece-heroines-edition-box-case"
+          "url": "https://www.tcgplayer.com/product/666892/one-piece-card-game-eb03-extra-booster-one-piece-heroines-edition-extra-booster-one-piece-heroines-edition-box-case"
         },
         {
           "tcgplayerId": 675744,
@@ -3660,7 +3660,7 @@
           "kind": "booster",
           "releasedOn": "2026-02-20",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/675744_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/675744/one-piece-card-game-extra-booster-one-piece-heroines-edition-one-piece-heroines-campaign-dash-pack"
+          "url": "https://www.tcgplayer.com/product/675744/one-piece-card-game-eb03-extra-booster-one-piece-heroines-edition-one-piece-heroines-campaign-dash-pack"
         },
         {
           "tcgplayerId": 679503,
@@ -3668,7 +3668,7 @@
           "kind": "booster",
           "releasedOn": "2026-02-20",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/679503_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/679503/one-piece-card-game-extra-booster-one-piece-heroines-edition-extra-booster-one-piece-heroines-edition-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/679503/one-piece-card-game-eb03-extra-booster-one-piece-heroines-edition-extra-booster-one-piece-heroines-edition-sleeved-booster-pack"
         }
       ]
     },
@@ -3706,9 +3706,9 @@
       ]
     },
     "24579": {
-      "name": "The Azure Sea's Seven Release Event Cards",
+      "name": "OP14-EB04: The Azure Sea's Seven Release Event Cards",
       "abbreviation": "OP14 RE",
-      "modifiedOn": "2026-06-16T01:31:33.443",
+      "modifiedOn": "2026-12-02T16:10:14.58",
       "publishedOn": "2026-01-09",
       "products": [
         {
@@ -3717,14 +3717,14 @@
           "kind": "booster",
           "releasedOn": "2026-01-09",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/671882_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/671882/one-piece-card-game-the-azure-seas-seven-release-event-cards-the-azure-seas-seven-release-event-pack"
+          "url": "https://www.tcgplayer.com/product/671882/one-piece-card-game-op14-eb04-the-azure-seas-seven-release-event-cards-the-azure-seas-seven-release-event-pack"
         }
       ]
     },
     "24637": {
-      "name": "Adventure on Kami's Island",
+      "name": "OP15-EB04: Adventure on Kami's Island",
       "abbreviation": "OP15-EB04",
-      "modifiedOn": "2026-10-07T11:48:44.107",
+      "modifiedOn": "2026-12-02T16:38:12.587",
       "publishedOn": "2026-04-03",
       "products": [
         {
@@ -3733,7 +3733,7 @@
           "kind": "booster",
           "releasedOn": "2026-04-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/682056_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/682056/one-piece-card-game-adventure-on-kamis-island-adventure-on-kamis-island-booster-pack"
+          "url": "https://www.tcgplayer.com/product/682056/one-piece-card-game-op15-eb04-adventure-on-kamis-island-adventure-on-kamis-island-booster-pack"
         },
         {
           "tcgplayerId": 682057,
@@ -3741,7 +3741,7 @@
           "kind": "booster_box",
           "releasedOn": "2026-04-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/682057_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/682057/one-piece-card-game-adventure-on-kamis-island-adventure-on-kamis-island-booster-box"
+          "url": "https://www.tcgplayer.com/product/682057/one-piece-card-game-op15-eb04-adventure-on-kamis-island-adventure-on-kamis-island-booster-box"
         },
         {
           "tcgplayerId": 682058,
@@ -3749,7 +3749,7 @@
           "kind": "case",
           "releasedOn": "2026-04-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/682058_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/682058/one-piece-card-game-adventure-on-kamis-island-adventure-on-kamis-island-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/682058/one-piece-card-game-op15-eb04-adventure-on-kamis-island-adventure-on-kamis-island-booster-box-case"
         },
         {
           "tcgplayerId": 682789,
@@ -3757,7 +3757,7 @@
           "kind": "blister",
           "releasedOn": "2026-04-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/682789_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/682789/one-piece-card-game-adventure-on-kamis-island-double-pack-set-vol-10"
+          "url": "https://www.tcgplayer.com/product/682789/one-piece-card-game-op15-eb04-adventure-on-kamis-island-double-pack-set-vol-10"
         },
         {
           "tcgplayerId": 682790,
@@ -3765,7 +3765,7 @@
           "kind": "case",
           "releasedOn": "2026-04-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/682790_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/682790/one-piece-card-game-adventure-on-kamis-island-double-pack-set-vol-10-display"
+          "url": "https://www.tcgplayer.com/product/682790/one-piece-card-game-op15-eb04-adventure-on-kamis-island-double-pack-set-vol-10-display"
         },
         {
           "tcgplayerId": 686290,
@@ -3773,7 +3773,7 @@
           "kind": "booster",
           "releasedOn": "2026-04-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/686290_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/686290/one-piece-card-game-adventure-on-kamis-island-adventure-on-kamis-island-dash-pack"
+          "url": "https://www.tcgplayer.com/product/686290/one-piece-card-game-op15-eb04-adventure-on-kamis-island-adventure-on-kamis-island-dash-pack"
         },
         {
           "tcgplayerId": 688634,
@@ -3781,7 +3781,7 @@
           "kind": "booster",
           "releasedOn": "2026-04-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/688634_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/688634/one-piece-card-game-adventure-on-kamis-island-adventure-on-kamis-island-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/688634/one-piece-card-game-op15-eb04-adventure-on-kamis-island-adventure-on-kamis-island-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 689162,
@@ -3789,14 +3789,14 @@
           "kind": "booster",
           "releasedOn": "2026-04-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/689162_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/689162/one-piece-card-game-adventure-on-kamis-island-special-don-card-pack-dp-10"
+          "url": "https://www.tcgplayer.com/product/689162/one-piece-card-game-op15-eb04-adventure-on-kamis-island-special-don-card-pack-dp-10"
         }
       ]
     },
     "24638": {
-      "name": "Adventure on Kami's Island Release Event Cards",
+      "name": "OP15-EB04: Adventure on Kami's Island Release Event Cards",
       "abbreviation": "OP15 RE",
-      "modifiedOn": "2026-04-21T20:49:19.597",
+      "modifiedOn": "2026-12-02T16:54:58.48",
       "publishedOn": "2026-03-27",
       "products": [
         {
@@ -3805,14 +3805,14 @@
           "kind": "booster",
           "releasedOn": "2026-03-27",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/686456_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/686456/one-piece-card-game-adventure-on-kamis-island-release-event-cards-adventure-on-kamis-island-release-event-pack"
+          "url": "https://www.tcgplayer.com/product/686456/one-piece-card-game-op15-eb04-adventure-on-kamis-island-release-event-cards-adventure-on-kamis-island-release-event-pack"
         }
       ]
     },
     "24664": {
-      "name": "The Time of Battle",
+      "name": "OP16: The Time of Battle",
       "abbreviation": "OP16",
-      "modifiedOn": "2026-08-12T15:26:22.413",
+      "modifiedOn": "2026-12-02T16:40:20.783",
       "publishedOn": "2026-06-12",
       "setId": "op-op16",
       "products": [
@@ -3822,7 +3822,7 @@
           "kind": "booster_box",
           "releasedOn": "2026-06-12",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/689336_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/689336/one-piece-card-game-the-time-of-battle-the-time-of-battle-booster-box"
+          "url": "https://www.tcgplayer.com/product/689336/one-piece-card-game-op16-the-time-of-battle-the-time-of-battle-booster-box"
         },
         {
           "tcgplayerId": 689338,
@@ -3830,7 +3830,7 @@
           "kind": "case",
           "releasedOn": "2026-06-12",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/689338_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/689338/one-piece-card-game-the-time-of-battle-the-time-of-battle-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/689338/one-piece-card-game-op16-the-time-of-battle-the-time-of-battle-booster-box-case"
         },
         {
           "tcgplayerId": 689341,
@@ -3838,7 +3838,7 @@
           "kind": "booster",
           "releasedOn": "2026-06-12",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/689341_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/689341/one-piece-card-game-the-time-of-battle-the-time-of-battle-booster-pack"
+          "url": "https://www.tcgplayer.com/product/689341/one-piece-card-game-op16-the-time-of-battle-the-time-of-battle-booster-pack"
         },
         {
           "tcgplayerId": 689347,
@@ -3846,7 +3846,7 @@
           "kind": "booster",
           "releasedOn": "2026-06-12",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/689347_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/689347/one-piece-card-game-the-time-of-battle-the-time-of-battle-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/689347/one-piece-card-game-op16-the-time-of-battle-the-time-of-battle-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 693364,
@@ -3854,7 +3854,7 @@
           "kind": "blister",
           "releasedOn": "2026-06-12",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/693364_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/693364/one-piece-card-game-the-time-of-battle-double-pack-set-vol-11"
+          "url": "https://www.tcgplayer.com/product/693364/one-piece-card-game-op16-the-time-of-battle-double-pack-set-vol-11"
         },
         {
           "tcgplayerId": 693365,
@@ -3862,7 +3862,7 @@
           "kind": "case",
           "releasedOn": "2026-06-12",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/693365_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/693365/one-piece-card-game-the-time-of-battle-double-pack-set-vol-11-display"
+          "url": "https://www.tcgplayer.com/product/693365/one-piece-card-game-op16-the-time-of-battle-double-pack-set-vol-11-display"
         },
         {
           "tcgplayerId": 701593,
@@ -3870,14 +3870,14 @@
           "kind": "booster",
           "releasedOn": "2026-06-12",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/701593_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/701593/one-piece-card-game-the-time-of-battle-special-don-card-pack-dp-11"
+          "url": "https://www.tcgplayer.com/product/701593/one-piece-card-game-op16-the-time-of-battle-special-don-card-pack-dp-11"
         }
       ]
     },
     "24677": {
-      "name": "The Time of Battle Release Event Cards",
+      "name": "OP16: The Time of Battle Release Event Cards",
       "abbreviation": "OP16 RE",
-      "modifiedOn": "2026-06-16T15:41:06.043",
+      "modifiedOn": "2026-12-02T16:55:44.16",
       "publishedOn": "2026-06-05",
       "products": [
         {
@@ -3886,7 +3886,7 @@
           "kind": "booster",
           "releasedOn": "2026-06-05",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/697491_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/697491/one-piece-card-game-the-time-of-battle-release-event-cards-the-time-of-battle-release-event-pack"
+          "url": "https://www.tcgplayer.com/product/697491/one-piece-card-game-op16-the-time-of-battle-release-event-cards-the-time-of-battle-release-event-pack"
         }
       ]
     },
@@ -3924,9 +3924,9 @@
       ]
     },
     "24708": {
-      "name": "Set Sail Deck Set",
+      "name": "SD01: Set Sail Deck Set",
       "abbreviation": "SD01",
-      "modifiedOn": "2026-10-08T15:47:05.967",
+      "modifiedOn": "2026-12-02T16:45:59.72",
       "publishedOn": "2026-09-18",
       "products": [
         {
@@ -3935,7 +3935,7 @@
           "kind": "deck",
           "releasedOn": "2026-09-18",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/694893_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/694893/one-piece-card-game-set-sail-deck-set-set-sail-deck-set"
+          "url": "https://www.tcgplayer.com/product/694893/one-piece-card-game-sd01-set-sail-deck-set-set-sail-deck-set"
         },
         {
           "tcgplayerId": 694894,
@@ -3943,14 +3943,14 @@
           "kind": "case",
           "releasedOn": "2026-09-18",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/694894_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/694894/one-piece-card-game-set-sail-deck-set-set-sail-deck-set-display"
+          "url": "https://www.tcgplayer.com/product/694894/one-piece-card-game-sd01-set-sail-deck-set-set-sail-deck-set-display"
         }
       ]
     },
     "24736": {
-      "name": "The World's Strongest Warriors",
+      "name": "OP17: The World's Strongest Warriors",
       "abbreviation": "OP17",
-      "modifiedOn": "2026-10-28T14:57:47.407",
+      "modifiedOn": "2026-12-02T16:42:07.92",
       "publishedOn": "2026-08-28",
       "setId": "op-op17",
       "products": [
@@ -3960,7 +3960,7 @@
           "kind": "booster_box",
           "releasedOn": "2026-08-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/704752_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/704752/one-piece-card-game-the-worlds-strongest-warriors-the-worlds-strongest-warriors-booster-box"
+          "url": "https://www.tcgplayer.com/product/704752/one-piece-card-game-op17-the-worlds-strongest-warriors-the-worlds-strongest-warriors-booster-box"
         },
         {
           "tcgplayerId": 704754,
@@ -3968,7 +3968,7 @@
           "kind": "case",
           "releasedOn": "2026-08-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/704754_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/704754/one-piece-card-game-the-worlds-strongest-warriors-the-worlds-strongest-warriors-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/704754/one-piece-card-game-op17-the-worlds-strongest-warriors-the-worlds-strongest-warriors-booster-box-case"
         },
         {
           "tcgplayerId": 704755,
@@ -3976,7 +3976,7 @@
           "kind": "booster",
           "releasedOn": "2026-08-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/704755_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/704755/one-piece-card-game-the-worlds-strongest-warriors-the-worlds-strongest-warriors-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/704755/one-piece-card-game-op17-the-worlds-strongest-warriors-the-worlds-strongest-warriors-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 704756,
@@ -3984,7 +3984,7 @@
           "kind": "booster",
           "releasedOn": "2026-08-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/704756_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/704756/one-piece-card-game-the-worlds-strongest-warriors-the-worlds-strongest-warriors-booster-pack"
+          "url": "https://www.tcgplayer.com/product/704756/one-piece-card-game-op17-the-worlds-strongest-warriors-the-worlds-strongest-warriors-booster-pack"
         },
         {
           "tcgplayerId": 704757,
@@ -3992,7 +3992,7 @@
           "kind": "blister",
           "releasedOn": "2026-08-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/704757_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/704757/one-piece-card-game-the-worlds-strongest-warriors-double-pack-set-vol-12"
+          "url": "https://www.tcgplayer.com/product/704757/one-piece-card-game-op17-the-worlds-strongest-warriors-double-pack-set-vol-12"
         },
         {
           "tcgplayerId": 704878,
@@ -4000,7 +4000,7 @@
           "kind": "case",
           "releasedOn": "2026-08-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/704878_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/704878/one-piece-card-game-the-worlds-strongest-warriors-double-pack-set-vol-12-display"
+          "url": "https://www.tcgplayer.com/product/704878/one-piece-card-game-op17-the-worlds-strongest-warriors-double-pack-set-vol-12-display"
         }
       ]
     },
@@ -4155,9 +4155,9 @@
       ]
     },
     "24775": {
-      "name": "The World's Strongest Warriors Release Event Cards",
+      "name": "OP17: The World's Strongest Warriors Release Event Cards",
       "abbreviation": "OP17 RE",
-      "modifiedOn": "2026-09-01T11:12:42.277",
+      "modifiedOn": "2026-12-02T16:59:20.357",
       "publishedOn": "2026-08-21",
       "products": [
         {
@@ -4166,14 +4166,14 @@
           "kind": "booster",
           "releasedOn": "2026-08-21",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/712741_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/712741/one-piece-card-game-the-worlds-strongest-warriors-release-event-cards-the-worlds-strongest-warriors-4th-anniversary-tournament-pack"
+          "url": "https://www.tcgplayer.com/product/712741/one-piece-card-game-op17-the-worlds-strongest-warriors-release-event-cards-the-worlds-strongest-warriors-4th-anniversary-tournament-pack"
         }
       ]
     },
     "24820": {
-      "name": "Extra Booster: One Piece Heroines Edition Vol. 2",
+      "name": "EB05: Extra Booster One Piece Heroines Edition Vol. 2",
       "abbreviation": "EB05",
-      "modifiedOn": "2026-11-25T20:26:28.353",
+      "modifiedOn": "2026-12-02T16:31:31.507",
       "publishedOn": "2026-10-30",
       "setId": "op-eb05",
       "products": [
@@ -4183,7 +4183,7 @@
           "kind": "booster",
           "releasedOn": "2026-10-30",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/711383_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/711383/one-piece-card-game-extra-booster-one-piece-heroines-edition-vol-2-extra-booster-one-piece-heroines-edition-vol2-booster-pack"
+          "url": "https://www.tcgplayer.com/product/711383/one-piece-card-game-eb05-extra-booster-one-piece-heroines-edition-vol-2-extra-booster-one-piece-heroines-edition-vol2-booster-pack"
         },
         {
           "tcgplayerId": 711384,
@@ -4191,7 +4191,7 @@
           "kind": "booster",
           "releasedOn": "2026-10-30",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/711384_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/711384/one-piece-card-game-extra-booster-one-piece-heroines-edition-vol-2-extra-booster-one-piece-heroines-edition-vol2-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/711384/one-piece-card-game-eb05-extra-booster-one-piece-heroines-edition-vol-2-extra-booster-one-piece-heroines-edition-vol2-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 711385,
@@ -4199,7 +4199,7 @@
           "kind": "booster_box",
           "releasedOn": "2026-10-30",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/711385_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/711385/one-piece-card-game-extra-booster-one-piece-heroines-edition-vol-2-extra-booster-one-piece-heroines-edition-vol2-booster-box"
+          "url": "https://www.tcgplayer.com/product/711385/one-piece-card-game-eb05-extra-booster-one-piece-heroines-edition-vol-2-extra-booster-one-piece-heroines-edition-vol2-booster-box"
         },
         {
           "tcgplayerId": 711386,
@@ -4207,14 +4207,14 @@
           "kind": "case",
           "releasedOn": "2026-10-30",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/711386_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/711386/one-piece-card-game-extra-booster-one-piece-heroines-edition-vol-2-extra-booster-one-piece-heroines-edition-vol2-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/711386/one-piece-card-game-eb05-extra-booster-one-piece-heroines-edition-vol-2-extra-booster-one-piece-heroines-edition-vol2-booster-box-case"
         }
       ]
     },
     "24833": {
-      "name": "The Dominance of God",
+      "name": "OP18: The Dominance of God",
       "abbreviation": "OP18",
-      "modifiedOn": "2026-11-25T20:35:31.87",
+      "modifiedOn": "2026-12-02T18:51:47.133",
       "publishedOn": "2026-11-20",
       "setId": "op-op18",
       "products": [
@@ -4224,7 +4224,7 @@
           "kind": "booster_box",
           "releasedOn": "2026-11-20",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/712901_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/712901/one-piece-card-game-the-dominance-of-god-the-dominance-of-god-booster-box"
+          "url": "https://www.tcgplayer.com/product/712901/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-booster-box"
         },
         {
           "tcgplayerId": 712902,
@@ -4232,7 +4232,7 @@
           "kind": "case",
           "releasedOn": "2026-11-20",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/712902_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/712902/one-piece-card-game-the-dominance-of-god-the-dominance-of-god-booster-box-case"
+          "url": "https://www.tcgplayer.com/product/712902/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-booster-box-case"
         },
         {
           "tcgplayerId": 712903,
@@ -4240,7 +4240,7 @@
           "kind": "booster",
           "releasedOn": "2026-11-20",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/712903_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/712903/one-piece-card-game-the-dominance-of-god-the-dominance-of-god-sleeved-booster-pack"
+          "url": "https://www.tcgplayer.com/product/712903/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-sleeved-booster-pack"
         },
         {
           "tcgplayerId": 712904,
@@ -4248,7 +4248,7 @@
           "kind": "booster",
           "releasedOn": "2026-11-20",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/712904_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/712904/one-piece-card-game-the-dominance-of-god-the-dominance-of-god-booster-pack"
+          "url": "https://www.tcgplayer.com/product/712904/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-booster-pack"
         },
         {
           "tcgplayerId": 712907,
@@ -4256,7 +4256,7 @@
           "kind": "blister",
           "releasedOn": "2026-11-20",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/712907_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/712907/one-piece-card-game-the-dominance-of-god-double-pack-set-vol-13"
+          "url": "https://www.tcgplayer.com/product/712907/one-piece-card-game-op18-the-dominance-of-god-double-pack-set-vol-13"
         },
         {
           "tcgplayerId": 712909,
@@ -4264,14 +4264,14 @@
           "kind": "case",
           "releasedOn": "2026-11-20",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/712909_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/712909/one-piece-card-game-the-dominance-of-god-double-pack-set-vol-13-display"
+          "url": "https://www.tcgplayer.com/product/712909/one-piece-card-game-op18-the-dominance-of-god-double-pack-set-vol-13-display"
         }
       ]
     },
     "24834": {
-      "name": "The Dominance of God Release Event Cards",
+      "name": "OP18: The Dominance of God Release Event Cards",
       "abbreviation": "OP18 RE",
-      "modifiedOn": "2026-11-23T14:39:09.643",
+      "modifiedOn": "2026-12-02T16:57:07.48",
       "publishedOn": "2026-11-13",
       "products": [
         {
@@ -4280,14 +4280,14 @@
           "kind": "booster",
           "releasedOn": "2026-11-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/733372_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/733372/one-piece-card-game-the-dominance-of-god-release-event-cards-the-dominance-of-god-4th-anniversary-tournament-pack"
+          "url": "https://www.tcgplayer.com/product/733372/one-piece-card-game-op18-the-dominance-of-god-release-event-cards-the-dominance-of-god-4th-anniversary-tournament-pack"
         }
       ]
     },
     "24946": {
-      "name": "Extra Booster: East Blue",
+      "name": "EB06: Extra Booster East Blue",
       "abbreviation": "EB06",
-      "modifiedOn": "2026-12-01T13:42:51.537",
+      "modifiedOn": "2026-12-02T16:21:10.78",
       "publishedOn": "2027-01-29",
       "setId": "op-eb06",
       "products": [
@@ -4297,7 +4297,7 @@
           "kind": "booster",
           "releasedOn": "2027-01-29",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/733408_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/733408/one-piece-card-game-extra-booster-east-blue-extra-booster-east-blue-box"
+          "url": "https://www.tcgplayer.com/product/733408/one-piece-card-game-eb06-extra-booster-east-blue-extra-booster-east-blue-box"
         },
         {
           "tcgplayerId": 733409,
@@ -4305,7 +4305,7 @@
           "kind": "case",
           "releasedOn": "2027-01-29",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/733409_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/733409/one-piece-card-game-extra-booster-east-blue-extra-booster-east-blue-box-case"
+          "url": "https://www.tcgplayer.com/product/733409/one-piece-card-game-eb06-extra-booster-east-blue-extra-booster-east-blue-box-case"
         },
         {
           "tcgplayerId": 733410,
@@ -4313,7 +4313,7 @@
           "kind": "booster",
           "releasedOn": "2027-01-29",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/733410_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/733410/one-piece-card-game-extra-booster-east-blue-extra-booster-east-blue-pack"
+          "url": "https://www.tcgplayer.com/product/733410/one-piece-card-game-eb06-extra-booster-east-blue-extra-booster-east-blue-pack"
         }
       ]
     },

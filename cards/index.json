@@ -598,6 +598,16 @@
       "category": "Digimon Card Game",
       "sets": [
         {
+          "groupId": 24931,
+          "name": "Malevolent VII",
+          "code": "EX-14",
+          "releasedAt": "2027-01-22",
+          "modifiedOn": "2026-12-02T17:00:40.83",
+          "count": 1,
+          "file": "cards/digimon/24931.json",
+          "version": "cc997cd81646"
+        },
+        {
           "groupId": 24865,
           "name": "Ignition of X",
           "code": "BT27",
@@ -1582,7 +1592,7 @@
           "name": "Digimon Promotion Cards",
           "code": "D-PR",
           "releasedAt": "2020-01-24",
-          "modifiedOn": "2026-10-30T17:22:28.05",
+          "modifiedOn": "2026-12-02T13:58:56.07",
           "count": 508,
           "file": "cards/digimon/2737.json",
           "version": "d971aa3d638b"
@@ -4575,5 +4585,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-01"
+  "updatedAt": "2026-12-03"
 }

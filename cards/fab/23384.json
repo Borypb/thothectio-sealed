@@ -29,9 +29,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.47,
+          "usd": 0.45,
           "low": 0.4,
-          "mid": 0.47
+          "mid": 0.45
         }
       ]
     },
@@ -48,7 +48,7 @@
           "sub": "Normal",
           "usd": 0.3,
           "low": 0.2,
-          "mid": 0.45
+          "mid": 0.48
         }
       ]
     },
@@ -80,9 +80,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.25,
+          "usd": 0.26,
           "low": 0.1,
-          "mid": 0.25
+          "mid": 0.26
         }
       ]
     },
@@ -99,7 +99,7 @@
           "sub": "Normal",
           "usd": 0.15,
           "low": 0.1,
-          "mid": 0.25
+          "mid": 0.26
         }
       ]
     },
@@ -114,9 +114,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.25,
+          "usd": 0.26,
           "low": 0.1,
-          "mid": 0.25
+          "mid": 0.26
         }
       ]
     },
@@ -134,7 +134,7 @@
           "sub": "Normal",
           "usd": 0.23,
           "low": 0.24,
-          "mid": 0.29
+          "mid": 0.3
         }
       ]
     },
@@ -186,9 +186,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.25,
+          "usd": 0.26,
           "low": 0.1,
-          "mid": 0.25
+          "mid": 0.26
         }
       ]
     },
@@ -204,9 +204,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.27,
+          "usd": 0.29,
           "low": 0.1,
-          "mid": 0.27
+          "mid": 0.29
         }
       ]
     },
@@ -240,9 +240,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.29,
+          "usd": 0.3,
           "low": 0.1,
-          "mid": 0.29
+          "mid": 0.3
         }
       ]
     },
@@ -290,14 +290,7 @@
       "type": "Instant",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/537323_200w.jpg",
       "url": "https://www.tcgplayer.com/product/537323/flesh-and-blood-tcg-blitz-deck-heavy-hitters-kassai-take-it-on-the-chin",
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 1.23,
-          "low": 0.3,
-          "mid": 0.3
-        }
-      ]
+      "prices": []
     },
     {
       "id": 537324,
@@ -311,9 +304,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.26,
+          "usd": 0.27,
           "low": 0.1,
-          "mid": 0.26
+          "mid": 0.27
         }
       ]
     },
@@ -331,7 +324,7 @@
           "sub": "Normal",
           "usd": 0.3,
           "low": 0.1,
-          "mid": 0.26
+          "mid": 0.27
         }
       ]
     },
@@ -365,9 +358,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.27,
+          "usd": 0.29,
           "low": 0.1,
-          "mid": 0.27
+          "mid": 0.29
         }
       ]
     },
@@ -403,7 +396,7 @@
           "sub": "Normal",
           "usd": 0.3,
           "low": 0.2,
-          "mid": 0.26
+          "mid": 0.27
         }
       ]
     },
@@ -439,7 +432,7 @@
           "sub": "Normal",
           "usd": 1.24,
           "low": 0.8,
-          "mid": 1.2
+          "mid": 1.11
         }
       ]
     },
@@ -457,7 +450,7 @@
           "sub": "Normal",
           "usd": 0.2,
           "low": 0.1,
-          "mid": 0.27
+          "mid": 0.29
         }
       ]
     },
@@ -474,7 +467,7 @@
           "sub": "Normal",
           "usd": 0.17,
           "low": 0.1,
-          "mid": 0.25
+          "mid": 0.28
         }
       ]
     },
@@ -530,5 +523,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-01"
+  "pricesAt": "2026-12-03"
 }

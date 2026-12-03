@@ -13,7 +13,7 @@
         {
           "sub": "Rainbow Foil",
           "usd": 24.07,
-          "low": 11.8,
+          "low": 11.34,
           "mid": 16.98
         }
       ]
@@ -30,9 +30,9 @@
       "prices": [
         {
           "sub": "Rainbow Foil",
-          "usd": 3.03,
-          "low": 2,
-          "mid": 3.03
+          "usd": 3.01,
+          "low": 1.99,
+          "mid": 3.01
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/707170_200w.jpg"
@@ -50,7 +50,7 @@
           "sub": "Cold Foil",
           "usd": 1.15,
           "low": 0.18,
-          "mid": 0.85
+          "mid": 0.9
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/707171_200w.jpg"
@@ -68,7 +68,7 @@
           "sub": "Cold Foil",
           "usd": 0.98,
           "low": 0.1,
-          "mid": 0.83
+          "mid": 0.91
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/707172_200w.jpg"
@@ -109,5 +109,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-01"
+  "pricesAt": "2026-12-03"
 }

@@ -1,8 +1,23 @@
 {
-  "version": 5,
+  "version": 6,
   "game": "yugioh",
   "lang": "en",
   "products": [
+    {
+      "id": "ygo-en-tcp736402",
+      "game": "yugioh",
+      "kind": "booster_box",
+      "name": "Immortal Phoenix  Booster Box  [1st Edition]",
+      "lang": "en",
+      "setIds": [
+        "ygo-imph"
+      ],
+      "releasedAt": "2027-01-29",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736402_200w.jpg",
+      "source": {
+        "tcgplayer": 736402
+      }
+    },
     {
       "id": "ygo-en-tcp713237",
       "game": "yugioh",

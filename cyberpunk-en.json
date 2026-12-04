@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "game": "cyberpunk",
   "lang": "en",
   "products": [
@@ -421,21 +421,6 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/718647_200w.jpg",
       "source": {
         "tcgplayer": 718647
-      }
-    },
-    {
-      "id": "cyb-en-tcp717414",
-      "game": "cyberpunk",
-      "kind": "collection",
-      "name": "Alpha Kit",
-      "lang": "en",
-      "setIds": [
-        "cyb-g24881"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/717414_200w.jpg",
-      "source": {
-        "tcgplayer": 717414
       }
     }
   ]

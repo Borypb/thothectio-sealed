@@ -1,33 +1,38 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": {
     "pal-en-tcp713785": {
       "tp": {
         "market": 1207.32,
-        "low": 915
+        "low": 910
       }
     },
     "pal-en-tcp713786": {
       "tp": {
-        "market": 79.16,
+        "market": 79.98,
         "low": 66.8
       }
     },
     "pal-en-tcp713787": {
       "tp": {
-        "market": 6.47,
+        "market": 6.3,
         "low": 0.51
+      }
+    },
+    "pal-en-tcp725648": {
+      "tp": {
+        "low": 69.99
       }
     },
     "pal-en-tcp713790": {
       "tp": {
-        "market": 202.4,
+        "market": 197.76,
         "low": 105
       }
     },
     "pal-en-tcp713791": {
       "tp": {
-        "market": 23.45,
+        "market": 24.28,
         "low": 20
       }
     },
@@ -43,25 +48,25 @@
     },
     "pal-en-tcp713794": {
       "tp": {
-        "market": 195.87,
+        "market": 192.09,
         "low": 100
       }
     },
     "pal-en-tcp713795": {
       "tp": {
-        "market": 20.55,
-        "low": 17.02
+        "market": 21.15,
+        "low": 17
       }
     },
     "pal-en-tcp716519": {
       "tp": {
-        "market": 37.53,
+        "market": 37.96,
         "low": 35
       }
     },
     "pal-en-tcp716520": {
       "tp": {
-        "market": 379.62,
+        "market": 375.61,
         "low": 359.98
       }
     },
@@ -84,7 +89,7 @@
     },
     "pal-en-tcp724539": {
       "tp": {
-        "market": 51.85,
+        "market": 50.52,
         "low": 39.99
       }
     },
@@ -102,7 +107,7 @@
     "pal-en-tcp730047": {
       "tp": {
         "market": 69.23,
-        "low": 59.77
+        "low": 59.75
       }
     }
   }

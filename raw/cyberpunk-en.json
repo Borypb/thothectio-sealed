@@ -2,7 +2,7 @@
   "game": "cyberpunk",
   "lang": "en",
   "categoryId": 92,
-  "harvestedAt": "2026-12-03T03:59:26.474Z",
+  "harvestedAt": "2026-12-04T05:21:13.617Z",
   "groups": {
     "24845": {
       "name": "Welcome to Night City - Beta",
@@ -221,19 +221,10 @@
     "24881": {
       "name": "Alpha Kit",
       "abbreviation": "AK",
-      "modifiedOn": "2026-09-15T14:34:14.323",
+      "modifiedOn": "2026-12-03T17:00:34.383",
       "publishedOn": "2026-09-04",
       "setId": "cyb-g24881",
-      "products": [
-        {
-          "tcgplayerId": 717414,
-          "name": "Alpha Kit",
-          "kind": "collection",
-          "releasedOn": "2026-09-04",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/717414_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/717414/cyberpunk-tcg-alpha-kit-alpha-kit"
-        }
-      ]
+      "products": []
     },
     "24883": {
       "name": "Edgerunner Open Season 1",

@@ -47,7 +47,14 @@
       "type": "Unit",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/719653_200w.jpg",
       "url": "https://www.tcgplayer.com/product/719653/cyberpunk-tcg-set-1-promos-misty-olszewski-mender-of-broken-spirits",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 249.99,
+          "low": 249.99,
+          "mid": 249.99
+        }
+      ]
     },
     {
       "id": 733735,
@@ -60,9 +67,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 12.27,
-          "low": 8.99,
-          "mid": 12.48
+          "usd": 11.62,
+          "low": 5.19,
+          "mid": 12.03
         }
       ]
     },
@@ -79,8 +86,8 @@
         {
           "sub": "Foil",
           "usd": 71.81,
-          "low": 55,
-          "mid": 71.9
+          "low": 50,
+          "mid": 71.99
         }
       ]
     },
@@ -95,8 +102,8 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 33.06,
-          "low": 28,
+          "usd": 32.38,
+          "low": 25,
           "mid": 31.48
         }
       ]
@@ -114,11 +121,11 @@
         {
           "sub": "Foil",
           "usd": 217.5,
-          "low": 217.5,
+          "low": 215,
           "mid": 269
         }
       ]
     }
   ],
-  "pricesAt": "2026-12-03"
+  "pricesAt": "2026-12-04"
 }

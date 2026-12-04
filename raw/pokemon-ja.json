@@ -2,7 +2,7 @@
   "game": "pokemon",
   "lang": "ja",
   "categoryId": 85,
-  "harvestedAt": "2026-12-03T03:12:43.053Z",
+  "harvestedAt": "2026-12-04T02:01:22.157Z",
   "groups": {
     "23598": {
       "name": "SV1a: Triplet Beat",
@@ -2803,9 +2803,18 @@
     "23826": {
       "name": "sGG: Gengar VMAX High-Class Deck",
       "abbreviation": "sGG",
-      "modifiedOn": "2026-12-01T14:43:56.193",
+      "modifiedOn": "2026-12-02T20:43:26.13",
       "publishedOn": "2021-07-07",
-      "products": []
+      "products": [
+        {
+          "tcgplayerId": 736372,
+          "name": "Gengar VMAX & Inteleon VMAX High-Class Deck Double Box",
+          "kind": "collection",
+          "releasedOn": "2021-07-07",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/736372_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/736372/pokemon-japan-sgg-gengar-vmax-high-class-deck-gengar-vmax-and-inteleon-vmax-high-class-deck-double-box"
+        }
+      ]
     },
     "23827": {
       "name": "sGI: Inteleon VMAX High-Class Deck",

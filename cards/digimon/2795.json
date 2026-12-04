@@ -63,7 +63,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.13,
+          "usd": 0.12,
           "low": 0.03,
           "mid": 0.25
         }
@@ -267,9 +267,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.34,
+          "usd": 0.35,
           "low": 0.19,
-          "mid": 0.5
+          "mid": 0.51
         }
       ]
     },
@@ -318,14 +318,7 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/246233_200w.jpg",
       "url": "https://www.tcgplayer.com/product/246233/digimon-card-game-starter-deck-06-venomous-violet-devimon-st6-08-2021-championship-online-regional-online-champion",
-      "prices": [
-        {
-          "sub": "Foil",
-          "usd": 229.93,
-          "low": 229.93,
-          "mid": 229.93
-        }
-      ]
+      "prices": []
     },
     {
       "id": 263707,
@@ -382,5 +375,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-03"
+  "pricesAt": "2026-12-04"
 }

@@ -1,0 +1,463 @@
+{
+ "fp": 1,
+ "fmt": 2,
+ "updatedAt": "2026-12-05T13:39:45.113Z",
+ "files": {
+  "pokemon-fr": {
+   "game": "pokemon",
+   "lang": "fr",
+   "count": 22683,
+   "total": 22841,
+   "records": 22683,
+   "bytes": 10763337,
+   "parts": [
+    {
+     "file": "pokemon-fr.0.1eb8ee2318",
+     "n": 20000,
+     "bytes": 9206074
+    },
+    {
+     "file": "pokemon-fr.1.99166335ed",
+     "n": 2683,
+     "bytes": 1557263
+    }
+   ]
+  },
+  "pokemon-en": {
+   "game": "pokemon",
+   "lang": "en",
+   "count": 23588,
+   "total": 23752,
+   "records": 23588,
+   "bytes": 11102013,
+   "parts": [
+    {
+     "file": "pokemon-en.0.22ebf31ecc",
+     "n": 20000,
+     "bytes": 9102342
+    },
+    {
+     "file": "pokemon-en.1.4d97cb0965",
+     "n": 3588,
+     "bytes": 1999671
+    }
+   ]
+  },
+  "pokemon-ja": {
+   "game": "pokemon",
+   "lang": "ja",
+   "count": 21828,
+   "total": 21832,
+   "records": 21828,
+   "bytes": 6208261,
+   "parts": [
+    {
+     "file": "pokemon-ja.0.98f6df7be3",
+     "n": 20000,
+     "bytes": 5360142
+    },
+    {
+     "file": "pokemon-ja.1.3d224c8450",
+     "n": 1828,
+     "bytes": 848119
+    }
+   ]
+  },
+  "onepiece-en": {
+   "game": "onepiece",
+   "lang": "en",
+   "count": 5118,
+   "total": 5118,
+   "records": 5118,
+   "bytes": 1603191,
+   "parts": [
+    {
+     "file": "onepiece-en.0.98d4eadafa",
+     "n": 5118,
+     "bytes": 1603191
+    }
+   ]
+  },
+  "onepiece-ja": {
+   "game": "onepiece",
+   "lang": "ja",
+   "count": 5273,
+   "total": 5273,
+   "records": 5273,
+   "bytes": 1704506,
+   "parts": [
+    {
+     "file": "onepiece-ja.0.c106695e69",
+     "n": 5273,
+     "bytes": 1704506
+    }
+   ]
+  },
+  "onepiece-fr": {
+   "game": "onepiece",
+   "lang": "fr",
+   "count": 3144,
+   "total": 3144,
+   "records": 3144,
+   "bytes": 996677,
+   "parts": [
+    {
+     "file": "onepiece-fr.0.108e548d59",
+     "n": 3144,
+     "bytes": 996677
+    }
+   ]
+  },
+  "lorcana-en": {
+   "game": "lorcana",
+   "lang": "en",
+   "count": 3515,
+   "total": 3515,
+   "records": 3515,
+   "bytes": 2248873,
+   "parts": [
+    {
+     "file": "lorcana-en.0.c0e4559fd5",
+     "n": 3515,
+     "bytes": 2248873
+    }
+   ]
+  },
+  "riftbound-en": {
+   "game": "riftbound",
+   "lang": "en",
+   "count": 1687,
+   "total": 1807,
+   "records": 1687,
+   "bytes": 830477,
+   "parts": [
+    {
+     "file": "riftbound-en.0.2f616dfb19",
+     "n": 1687,
+     "bytes": 830477
+    }
+   ]
+  },
+  "dragonball-en": {
+   "game": "dragonball",
+   "lang": "en",
+   "count": 3387,
+   "total": 3410,
+   "records": 3387,
+   "bytes": 1648438,
+   "parts": [
+    {
+     "file": "dragonball-en.0.e8b2ab0d8e",
+     "n": 3387,
+     "bytes": 1648438
+    }
+   ]
+  },
+  "digimon-en": {
+   "game": "digimon",
+   "lang": "en",
+   "count": 8275,
+   "total": 8479,
+   "records": 8275,
+   "bytes": 3946969,
+   "parts": [
+    {
+     "file": "digimon-en.0.463c7b0b10",
+     "n": 8275,
+     "bytes": 3946969
+    }
+   ]
+  },
+  "palworld-en": {
+   "game": "palworld",
+   "lang": "en",
+   "count": 645,
+   "total": 647,
+   "records": 645,
+   "bytes": 312160,
+   "parts": [
+    {
+     "file": "palworld-en.0.1939e368b8",
+     "n": 645,
+     "bytes": 312160
+    }
+   ]
+  },
+  "cyberpunk-en": {
+   "game": "cyberpunk",
+   "lang": "en",
+   "count": 488,
+   "total": 488,
+   "records": 488,
+   "bytes": 229168,
+   "parts": [
+    {
+     "file": "cyberpunk-en.0.326a498144",
+     "n": 488,
+     "bytes": 229168
+    }
+   ]
+  },
+  "gundam-en": {
+   "game": "gundam",
+   "lang": "en",
+   "count": 2196,
+   "total": 2201,
+   "records": 2196,
+   "bytes": 1034422,
+   "parts": [
+    {
+     "file": "gundam-en.0.56e70ca257",
+     "n": 2196,
+     "bytes": 1034422
+    }
+   ]
+  },
+  "wow-en": {
+   "game": "wow",
+   "lang": "en",
+   "count": 4638,
+   "total": 4672,
+   "records": 4638,
+   "bytes": 2328041,
+   "parts": [
+    {
+     "file": "wow-en.0.f2c3e4af8b",
+     "n": 4638,
+     "bytes": 2328041
+    }
+   ]
+  },
+  "fab-en": {
+   "game": "fab",
+   "lang": "en",
+   "count": 10989,
+   "total": 11015,
+   "records": 10989,
+   "bytes": 5346901,
+   "parts": [
+    {
+     "file": "fab-en.0.b8bef01b66",
+     "n": 10989,
+     "bytes": 5346901
+    }
+   ]
+  },
+  "sorcery-en": {
+   "game": "sorcery",
+   "lang": "en",
+   "count": 3257,
+   "total": 3290,
+   "records": 3257,
+   "bytes": 1417218,
+   "parts": [
+    {
+     "file": "sorcery-en.0.30d3c174f7",
+     "n": 3257,
+     "bytes": 1417218
+    }
+   ]
+  },
+  "yugioh-en": {
+   "game": "yugioh",
+   "lang": "en",
+   "count": 14883,
+   "total": 14883,
+   "records": 14883,
+   "bytes": 9797494,
+   "parts": [
+    {
+     "file": "yugioh-en.0.dfea48f404",
+     "n": 14883,
+     "bytes": 9797494
+    }
+   ]
+  },
+  "pokemon-de": {
+   "game": "pokemon",
+   "lang": "de",
+   "count": 21122,
+   "total": 21134,
+   "records": 21122,
+   "bytes": 10170123,
+   "parts": [
+    {
+     "file": "pokemon-de.0.6671e8c987",
+     "n": 20000,
+     "bytes": 9500408
+    },
+    {
+     "file": "pokemon-de.1.bcccb6d30d",
+     "n": 1122,
+     "bytes": 669715
+    }
+   ]
+  },
+  "pokemon-es": {
+   "game": "pokemon",
+   "lang": "es",
+   "count": 17321,
+   "total": 17338,
+   "records": 17321,
+   "bytes": 8095650,
+   "parts": [
+    {
+     "file": "pokemon-es.0.99dac2f3d9",
+     "n": 17321,
+     "bytes": 8095650
+    }
+   ]
+  },
+  "pokemon-it": {
+   "game": "pokemon",
+   "lang": "it",
+   "count": 16219,
+   "total": 16315,
+   "records": 16219,
+   "bytes": 7555516,
+   "parts": [
+    {
+     "file": "pokemon-it.0.a0b842a54d",
+     "n": 16219,
+     "bytes": 7555516
+    }
+   ]
+  },
+  "pokemon-pt": {
+   "game": "pokemon",
+   "lang": "pt",
+   "count": 15855,
+   "total": 16020,
+   "records": 15855,
+   "bytes": 7513654,
+   "parts": [
+    {
+     "file": "pokemon-pt.0.8d1057b9cb",
+     "n": 15855,
+     "bytes": 7513654
+    }
+   ]
+  },
+  "pokemon-ko": {
+   "game": "pokemon",
+   "lang": "ko",
+   "count": 6,
+   "total": 6,
+   "records": 6,
+   "bytes": 6453,
+   "parts": [
+    {
+     "file": "pokemon-ko.0.2f9a74df12",
+     "n": 6,
+     "bytes": 6453
+    }
+   ]
+  },
+  "pokemon-zh": {
+   "game": "pokemon",
+   "lang": "zh",
+   "count": 2152,
+   "total": 2152,
+   "records": 2152,
+   "bytes": 905948,
+   "parts": [
+    {
+     "file": "pokemon-zh.0.a17b5eb887",
+     "n": 2152,
+     "bytes": 905948
+    }
+   ]
+  },
+  "pokemon-zh-cn": {
+   "game": "pokemon",
+   "lang": "zh-cn",
+   "count": 6,
+   "total": 6,
+   "records": 6,
+   "bytes": 6456,
+   "parts": [
+    {
+     "file": "pokemon-zh-cn.0.471282f0af",
+     "n": 6,
+     "bytes": 6456
+    }
+   ]
+  },
+  "pokemon-nl": {
+   "game": "pokemon",
+   "lang": "nl",
+   "count": 1916,
+   "total": 1916,
+   "records": 1916,
+   "bytes": 1071218,
+   "parts": [
+    {
+     "file": "pokemon-nl.0.bad5a4d0d4",
+     "n": 1916,
+     "bytes": 1071218
+    }
+   ]
+  },
+  "pokemon-pl": {
+   "game": "pokemon",
+   "lang": "pl",
+   "count": 2144,
+   "total": 2144,
+   "records": 2144,
+   "bytes": 1251348,
+   "parts": [
+    {
+     "file": "pokemon-pl.0.02bccf118d",
+     "n": 2144,
+     "bytes": 1251348
+    }
+   ]
+  },
+  "pokemon-ru": {
+   "game": "pokemon",
+   "lang": "ru",
+   "count": 2144,
+   "total": 2144,
+   "records": 2144,
+   "bytes": 1251348,
+   "parts": [
+    {
+     "file": "pokemon-ru.0.db9e4bb19f",
+     "n": 2144,
+     "bytes": 1251348
+    }
+   ]
+  },
+  "pokemon-th": {
+   "game": "pokemon",
+   "lang": "th",
+   "count": 1229,
+   "total": 1230,
+   "records": 1229,
+   "bytes": 532198,
+   "parts": [
+    {
+     "file": "pokemon-th.0.93580d2c2f",
+     "n": 1229,
+     "bytes": 532198
+    }
+   ]
+  },
+  "pokemon-id": {
+   "game": "pokemon",
+   "lang": "id",
+   "count": 1158,
+   "total": 1158,
+   "records": 1158,
+   "bytes": 469317,
+   "parts": [
+    {
+     "file": "pokemon-id.0.a2d39384c5",
+     "n": 1158,
+     "bytes": 469317
+    }
+   ]
+  }
+ },
+ "commit": "24702ce72e1aaff2ab9fc607ea69b018645001f6"
+}

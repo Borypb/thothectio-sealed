@@ -8614,6 +8614,7 @@
     "kind": "collection",
     "name": "Coffret Dresseur Premium XY",
     "lang": "fr",
+    "releasedAt": "2017-03-19",
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/148226_200w.jpg",
     "imageLang": "en",
     "derived": {
@@ -14226,6 +14227,19 @@
     "derived": {
       "from": "tcgplayer:718643",
       "en": "League Battle Deck [Mega Greninja ex]"
+    }
+  },
+  {
+    "id": "pkm-fr-tcp736404",
+    "kind": "collection",
+    "name": "Coffret Jour 2027",
+    "lang": "fr",
+    "releasedAt": "2027-01-29",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/736404_200w.jpg",
+    "imageLang": "en",
+    "derived": {
+      "from": "tcgplayer:736404",
+      "en": "Pokemon Day 2027 Collection"
     }
   },
   {

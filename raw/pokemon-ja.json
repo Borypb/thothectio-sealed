@@ -2,7 +2,7 @@
   "game": "pokemon",
   "lang": "ja",
   "categoryId": 85,
-  "harvestedAt": "2026-12-04T04:51:00.160Z",
+  "harvestedAt": "2026-12-05T12:39:54.553Z",
   "groups": {
     "23598": {
       "name": "SV1a: Triplet Beat",
@@ -1662,7 +1662,7 @@
     "23689": {
       "name": "SM10: Double Blaze",
       "abbreviation": "SM10",
-      "modifiedOn": "2026-10-22T14:24:14.513",
+      "modifiedOn": "2026-12-04T17:10:24.393",
       "publishedOn": "2019-03-01",
       "setCode": "SM10",
       "products": [
@@ -1737,27 +1737,10 @@
     "23692": {
       "name": "SM1+: Sun & Moon",
       "abbreviation": "SM1+",
-      "modifiedOn": "2026-10-07T16:16:47.6",
+      "modifiedOn": "2026-12-04T16:15:49.513",
       "publishedOn": "2017-01-27",
       "setCode": "SM1+",
-      "products": [
-        {
-          "tcgplayerId": 576920,
-          "name": "Sun & Moon Booster Pack",
-          "kind": "booster",
-          "releasedOn": "2017-01-27",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/576920_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/576920/pokemon-japan-sm1plus-sun-and-moon-sun-and-moon-booster-pack"
-        },
-        {
-          "tcgplayerId": 576921,
-          "name": "Sun & Moon Booster Box",
-          "kind": "booster_box",
-          "releasedOn": "2017-01-27",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/576921_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/576921/pokemon-japan-sm1plus-sun-and-moon-sun-and-moon-booster-box"
-        }
-      ]
+      "products": []
     },
     "23693": {
       "name": "SM2+: Facing a New Trial",
@@ -2244,7 +2227,7 @@
     },
     "23724": {
       "name": "Rocket Gang",
-      "modifiedOn": "2026-10-07T19:39:47.633",
+      "modifiedOn": "2026-12-04T14:42:31.93",
       "publishedOn": "1997-11-21",
       "products": []
     },
@@ -2342,7 +2325,7 @@
     "23779": {
       "name": "SV-P Promotional Cards",
       "abbreviation": "SV-P",
-      "modifiedOn": "2026-11-30T21:43:02.217",
+      "modifiedOn": "2026-12-04T17:30:33.113",
       "publishedOn": "2024-10-18",
       "products": [
         {
@@ -2803,7 +2786,7 @@
     "23826": {
       "name": "sGG: Gengar VMAX High-Class Deck",
       "abbreviation": "sGG",
-      "modifiedOn": "2026-12-02T20:43:26.13",
+      "modifiedOn": "2026-12-04T17:07:08.767",
       "publishedOn": "2021-07-07",
       "products": [
         {
@@ -3201,49 +3184,65 @@
     "23880": {
       "name": "sm1+: Enhanced Expansion Pack Sun & Moon",
       "abbreviation": "sm1+",
-      "modifiedOn": "2026-02-13T18:19:52.953",
+      "modifiedOn": "2026-12-04T16:17:03.45",
       "publishedOn": "2017-01-27",
       "setCode": "SM1+",
       "products": [
         {
+          "tcgplayerId": 576920,
+          "name": "Sun & Moon Booster Pack",
+          "kind": "booster",
+          "releasedOn": "2017-01-27",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/576920_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/576920/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-sun-and-moon-booster-pack"
+        },
+        {
+          "tcgplayerId": 576921,
+          "name": "Sun & Moon Booster Box",
+          "kind": "booster_box",
+          "releasedOn": "2017-01-27",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/576921_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/576921/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-sun-and-moon-booster-box"
+        },
+        {
           "tcgplayerId": 597805,
-          "name": "Basic Fairy Energy",
+          "name": "Basic Fairy Energy (Mirror Holo)",
           "kind": "other",
           "releasedOn": "2017-01-27",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/597805_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/597805/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-fairy-energy"
+          "url": "https://www.tcgplayer.com/product/597805/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-fairy-energy-mirror-holo"
         },
         {
           "tcgplayerId": 597806,
-          "name": "Basic Fire Energy",
+          "name": "Basic Fire Energy (Mirror Holo)",
           "kind": "other",
           "releasedOn": "2017-01-27",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/597806_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/597806/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-fire-energy"
+          "url": "https://www.tcgplayer.com/product/597806/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-fire-energy-mirror-holo"
         },
         {
           "tcgplayerId": 597807,
-          "name": "Basic Grass Energy",
+          "name": "Basic Grass Energy (Mirror Holo)",
           "kind": "other",
           "releasedOn": "2017-01-27",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/597807_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/597807/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-grass-energy"
+          "url": "https://www.tcgplayer.com/product/597807/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-grass-energy-mirror-holo"
         },
         {
           "tcgplayerId": 597808,
-          "name": "Basic Metal Energy",
+          "name": "Basic Metal Energy (Mirror Holo)",
           "kind": "other",
           "releasedOn": "2017-01-27",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/597808_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/597808/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-metal-energy"
+          "url": "https://www.tcgplayer.com/product/597808/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-metal-energy-mirror-holo"
         },
         {
           "tcgplayerId": 597809,
-          "name": "Basic Psychic Energy",
+          "name": "Basic Psychic Energy (Mirror Holo)",
           "kind": "other",
           "releasedOn": "2017-01-27",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/597809_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/597809/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-psychic-energy"
+          "url": "https://www.tcgplayer.com/product/597809/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-psychic-energy-mirror-holo"
         }
       ]
     },
@@ -5402,7 +5401,7 @@
     "24399": {
       "name": "m1L: Mega Brave",
       "abbreviation": "m1L",
-      "modifiedOn": "2026-10-07T16:00:21.84",
+      "modifiedOn": "2026-12-04T16:37:27.887",
       "publishedOn": "2025-08-01",
       "setCode": "M1L",
       "products": [

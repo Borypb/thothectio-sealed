@@ -2,7 +2,7 @@
   "game": "pokemon",
   "lang": "en",
   "categoryId": 3,
-  "harvestedAt": "2026-12-04T04:50:59.554Z",
+  "harvestedAt": "2026-12-05T12:39:46.624Z",
   "groups": {
     "604": {
       "name": "Base Set",
@@ -2532,7 +2532,8 @@
     "1423": {
       "name": "Nintendo Promos",
       "abbreviation": "PR",
-      "modifiedOn": "2026-08-21T13:51:33.157",
+      "modifiedOn": "2026-12-04T18:55:38.543",
+      "publishedOn": "2003-08-01",
       "products": []
     },
     "1424": {
@@ -3974,7 +3975,7 @@
     "1528": {
       "name": "Jumbo Cards",
       "abbreviation": "PR",
-      "modifiedOn": "2026-11-25T17:30:03.36",
+      "modifiedOn": "2026-12-04T15:35:43.64",
       "publishedOn": "2015-04-01",
       "setCode": "jumbo",
       "products": []
@@ -5543,7 +5544,7 @@
     "1840": {
       "name": "Deck Exclusives",
       "abbreviation": "PR",
-      "modifiedOn": "2026-12-02T19:12:47.417",
+      "modifiedOn": "2026-12-04T03:59:38.623",
       "publishedOn": "2016-09-01",
       "products": []
     },
@@ -6417,12 +6418,14 @@
     "1938": {
       "name": "Alternate Art Promos",
       "abbreviation": "PR",
-      "modifiedOn": "2026-08-20T17:41:47.18",
+      "modifiedOn": "2026-12-04T18:58:55.973",
+      "publishedOn": "2017-03-19",
       "products": [
         {
           "tcgplayerId": 148226,
           "name": "Premium Trainer's XY Collection",
           "kind": "collection",
+          "releasedOn": "2017-03-19",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/148226_200w.jpg",
           "url": "https://www.tcgplayer.com/product/148226/pokemon-alternate-art-promos-premium-trainers-xy-collection"
         }
@@ -6976,7 +6979,8 @@
     "2175": {
       "name": "Burger King Promos",
       "abbreviation": "BKP",
-      "modifiedOn": "2026-04-14T16:51:40.05",
+      "modifiedOn": "2026-12-04T18:56:14.883",
+      "publishedOn": "2008-07-07",
       "products": []
     },
     "2178": {
@@ -7167,12 +7171,14 @@
     "2205": {
       "name": "Pikachu World Collection Promos",
       "abbreviation": "PWCP",
-      "modifiedOn": "2026-05-05T13:38:49.02",
+      "modifiedOn": "2026-12-04T18:56:37.173",
+      "publishedOn": "2000-09-12",
       "products": [
         {
           "tcgplayerId": 161757,
           "name": "Pikachu World Collection Promo Set",
           "kind": "collection",
+          "releasedOn": "2000-09-12",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/161757_200w.jpg",
           "url": "https://www.tcgplayer.com/product/161757/pokemon-pikachu-world-collection-promos-pikachu-world-collection-promo-set"
         },
@@ -7180,6 +7186,7 @@
           "tcgplayerId": 215162,
           "name": "Pikachu World Collection Promo Set (2010)",
           "kind": "collection",
+          "releasedOn": "2000-09-12",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/215162_200w.jpg",
           "url": "https://www.tcgplayer.com/product/215162/pokemon-pikachu-world-collection-promos-pikachu-world-collection-promo-set-2010"
         },
@@ -7187,6 +7194,7 @@
           "tcgplayerId": 215164,
           "name": "Pikachu World Collection Promo Set (2010) (Green)",
           "kind": "collection",
+          "releasedOn": "2000-09-12",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/215164_200w.jpg",
           "url": "https://www.tcgplayer.com/product/215164/pokemon-pikachu-world-collection-promos-pikachu-world-collection-promo-set-2010-green"
         }
@@ -8109,7 +8117,8 @@
     "2332": {
       "name": "Professor Program Promos",
       "abbreviation": "PPP",
-      "modifiedOn": "2026-11-18T17:26:51.413",
+      "modifiedOn": "2026-12-04T18:58:05.88",
+      "publishedOn": "2004-08-30",
       "products": []
     },
     "2364": {
@@ -8122,7 +8131,7 @@
     "2374": {
       "name": "Miscellaneous Cards & Products",
       "abbreviation": "MCAP",
-      "modifiedOn": "2026-12-03T16:17:14",
+      "modifiedOn": "2026-12-03T20:20:33.163",
       "products": [
         {
           "tcgplayerId": 179376,
@@ -12513,6 +12522,21 @@
           "releasedOn": "2027-01-15",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/735298_200w.jpg",
           "url": "https://www.tcgplayer.com/product/735298/pokemon-miscellaneous-cards-and-products-valentines-day-box-case"
+        },
+        {
+          "tcgplayerId": 736404,
+          "name": "Pokemon Day 2027 Collection",
+          "kind": "collection",
+          "releasedOn": "2027-01-29",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/736404_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/736404/pokemon-miscellaneous-cards-and-products-pokemon-day-2027-collection"
+        },
+        {
+          "tcgplayerId": 736405,
+          "name": "Pokemon Day 2027 Collection Case",
+          "kind": "case",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/736405_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/736405/pokemon-miscellaneous-cards-and-products-pokemon-day-2027-collection-case"
         }
       ]
     },
@@ -13491,8 +13515,8 @@
     },
     "2585": {
       "name": "SWSH01: Sword & Shield Base Set",
-      "abbreviation": "SWSH01",
-      "modifiedOn": "2026-11-30T14:28:12.097",
+      "abbreviation": "SSH",
+      "modifiedOn": "2026-12-04T17:45:58.367",
       "publishedOn": "2020-02-07",
       "setCode": "swsh1",
       "products": [
@@ -13804,8 +13828,8 @@
     },
     "2626": {
       "name": "SWSH02: Rebel Clash",
-      "abbreviation": "SWSH02",
-      "modifiedOn": "2026-11-12T18:38:09.743",
+      "abbreviation": "RCL",
+      "modifiedOn": "2026-12-04T17:46:11.683",
       "publishedOn": "2020-05-01",
       "setCode": "swsh2",
       "products": [
@@ -14013,8 +14037,8 @@
     },
     "2675": {
       "name": "SWSH03: Darkness Ablaze",
-      "abbreviation": "SWSH03",
-      "modifiedOn": "2026-10-27T04:45:50.927",
+      "abbreviation": "DAA",
+      "modifiedOn": "2026-12-04T17:46:21.723",
       "publishedOn": "2020-08-14",
       "setCode": "swsh3",
       "products": [
@@ -14230,8 +14254,8 @@
     },
     "2685": {
       "name": "Champion's Path",
-      "abbreviation": "CHP",
-      "modifiedOn": "2026-09-10T17:58:40.943",
+      "abbreviation": "CPA",
+      "modifiedOn": "2026-12-04T17:49:36.623",
       "publishedOn": "2020-09-25",
       "setCode": "swsh3.5",
       "products": [
@@ -14254,7 +14278,7 @@
         {
           "tcgplayerId": 218792,
           "name": "Champion's Path Pin Collection Display: Turffield, Hulbury, & Motostoke Gyms",
-          "kind": "collection",
+          "kind": "case",
           "releasedOn": "2020-09-25",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/218792_200w.jpg",
           "url": "https://www.tcgplayer.com/product/218792/pokemon-champions-path-champions-path-pin-collection-display-turffield-hulbury-and-motostoke-gyms"
@@ -14350,7 +14374,7 @@
         {
           "tcgplayerId": 218852,
           "name": "Champion's Path Pin Collection Display: Ballonlea, Spikemuth, & Hammerlocke Gyms",
-          "kind": "collection",
+          "kind": "case",
           "releasedOn": "2020-11-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/218852_200w.jpg",
           "url": "https://www.tcgplayer.com/product/218852/pokemon-champions-path-champions-path-pin-collection-display-ballonlea-spikemuth-and-hammerlocke-gyms"
@@ -14362,14 +14386,6 @@
           "releasedOn": "2020-09-25",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/247385_200w.jpg",
           "url": "https://www.tcgplayer.com/product/247385/pokemon-champions-path-champions-path-elite-trainer-box-case"
-        },
-        {
-          "tcgplayerId": 265318,
-          "name": "Champion's Path Booster Pack Art Bundle [Set of 4]",
-          "kind": "booster",
-          "releasedOn": "2020-09-25",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/265318_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/265318/pokemon-champions-path-champions-path-booster-pack-art-bundle-set-of-4"
         }
       ]
     },
@@ -14391,8 +14407,8 @@
     },
     "2701": {
       "name": "SWSH04: Vivid Voltage",
-      "abbreviation": "SWSH04",
-      "modifiedOn": "2026-11-23T12:29:25.473",
+      "abbreviation": "VIV",
+      "modifiedOn": "2026-12-04T17:46:31.067",
       "publishedOn": "2020-11-13",
       "setCode": "swsh4",
       "products": [
@@ -14833,8 +14849,8 @@
     },
     "2765": {
       "name": "SWSH05: Battle Styles",
-      "abbreviation": "SWSH05",
-      "modifiedOn": "2026-11-09T13:41:55.3",
+      "abbreviation": "BST",
+      "modifiedOn": "2026-12-04T17:46:41.617",
       "publishedOn": "2021-03-19",
       "setCode": "swsh5",
       "products": [
@@ -15152,8 +15168,8 @@
     },
     "2807": {
       "name": "SWSH06: Chilling Reign",
-      "abbreviation": "SWSH06",
-      "modifiedOn": "2026-10-12T18:41:04.683",
+      "abbreviation": "CRE",
+      "modifiedOn": "2026-12-04T17:46:56.943",
       "publishedOn": "2021-06-18",
       "setCode": "swsh6",
       "products": [
@@ -15353,8 +15369,8 @@
     },
     "2848": {
       "name": "SWSH07: Evolving Skies",
-      "abbreviation": "SWSH07",
-      "modifiedOn": "2026-11-23T12:28:26.4",
+      "abbreviation": "EVS",
+      "modifiedOn": "2026-12-04T17:47:15.993",
       "publishedOn": "2021-08-27",
       "setCode": "swsh7",
       "products": [
@@ -15586,8 +15602,8 @@
     },
     "2867": {
       "name": "Celebrations",
-      "abbreviation": "CLB",
-      "modifiedOn": "2026-11-28T01:06:59.287",
+      "abbreviation": "CEL",
+      "modifiedOn": "2026-12-04T17:50:46.533",
       "publishedOn": "2021-10-08",
       "setCode": "cel25",
       "products": [
@@ -15867,8 +15883,8 @@
     },
     "2906": {
       "name": "SWSH08: Fusion Strike",
-      "abbreviation": "SWSH08",
-      "modifiedOn": "2026-11-21T02:58:43.173",
+      "abbreviation": "FST",
+      "modifiedOn": "2026-12-04T17:47:24.43",
       "publishedOn": "2021-11-12",
       "setCode": "swsh8",
       "products": [
@@ -16116,8 +16132,8 @@
     },
     "2948": {
       "name": "SWSH09: Brilliant Stars",
-      "abbreviation": "SWSH09",
-      "modifiedOn": "2026-11-17T05:32:02.413",
+      "abbreviation": "BRS",
+      "modifiedOn": "2026-12-04T17:47:36.157",
       "publishedOn": "2022-02-25",
       "setCode": "swsh9",
       "products": [
@@ -16333,16 +16349,16 @@
     },
     "3020": {
       "name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "abbreviation": "SWSH09:TG",
-      "modifiedOn": "2026-12-03T16:13:37.937",
+      "abbreviation": "BRS:TG",
+      "modifiedOn": "2026-12-04T17:47:46.073",
       "publishedOn": "2022-02-25",
       "setCode": "swsh9tg",
       "products": []
     },
     "3040": {
       "name": "SWSH10: Astral Radiance",
-      "abbreviation": "SWSH10",
-      "modifiedOn": "2026-10-23T05:03:29.61",
+      "abbreviation": "ASR",
+      "modifiedOn": "2026-12-04T17:47:54.433",
       "publishedOn": "2022-05-27",
       "setCode": "swsh10",
       "products": [
@@ -16863,8 +16879,8 @@
     },
     "3068": {
       "name": "SWSH10: Astral Radiance Trainer Gallery",
-      "abbreviation": "SWSH10:TG",
-      "modifiedOn": "2026-09-09T01:36:14.657",
+      "abbreviation": "ASR:TG",
+      "modifiedOn": "2026-12-04T17:48:01.843",
       "publishedOn": "2022-05-27",
       "setCode": "swsh10tg",
       "products": []
@@ -16878,8 +16894,8 @@
     },
     "3118": {
       "name": "SWSH11: Lost Origin",
-      "abbreviation": "SWSH11",
-      "modifiedOn": "2026-10-14T13:10:00.38",
+      "abbreviation": "LOR",
+      "modifiedOn": "2026-12-04T17:48:22.813",
       "publishedOn": "2022-09-09",
       "setCode": "swsh11",
       "products": [
@@ -17191,8 +17207,8 @@
     },
     "3170": {
       "name": "SWSH12: Silver Tempest",
-      "abbreviation": "SWSH12",
-      "modifiedOn": "2026-11-20T20:15:22.8",
+      "abbreviation": "SIT",
+      "modifiedOn": "2026-12-04T17:49:05.14",
       "publishedOn": "2022-11-11",
       "setCode": "swsh12",
       "products": [
@@ -17384,8 +17400,8 @@
     },
     "3172": {
       "name": "SWSH11: Lost Origin Trainer Gallery",
-      "abbreviation": "SWSH11: TG",
-      "modifiedOn": "2026-11-28T07:50:02.463",
+      "abbreviation": "LOR:TG",
+      "modifiedOn": "2026-12-04T17:48:55.08",
       "publishedOn": "2022-09-09",
       "setCode": "swsh11tg",
       "products": []
@@ -17424,8 +17440,8 @@
     },
     "17674": {
       "name": "SWSH12: Silver Tempest Trainer Gallery",
-      "abbreviation": "SWSH12: TG",
-      "modifiedOn": "2026-09-10T18:13:54.153",
+      "abbreviation": "SIT:TG",
+      "modifiedOn": "2026-12-04T17:49:14.333",
       "publishedOn": "2022-11-11",
       "setCode": "swsh12tg",
       "products": []
@@ -21950,7 +21966,8 @@
     },
     "24529": {
       "name": "Player Placement Trainer Promos",
-      "modifiedOn": "2026-09-25T14:30:40.993",
+      "abbreviation": "PP",
+      "modifiedOn": "2026-12-04T18:54:55.223",
       "publishedOn": "2026-01-02",
       "products": []
     },
@@ -23482,7 +23499,7 @@
     "24837": {
       "name": "ME: 30th Celebration Classic Collection",
       "abbreviation": "30C",
-      "modifiedOn": "2026-11-20T20:03:59.693",
+      "modifiedOn": "2026-12-04T18:59:15.977",
       "publishedOn": "2026-09-16",
       "products": []
     },

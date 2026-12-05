@@ -1,8 +1,21 @@
 {
-  "version": 13,
+  "version": 14,
   "game": "pokemon",
   "lang": "fr",
   "products": [
+    {
+      "id": "pkm-fr-tcp736404",
+      "kind": "collection",
+      "name": "Coffret Jour 2027",
+      "lang": "fr",
+      "releasedAt": "2027-01-29",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736404_200w.jpg",
+      "imageLang": "en",
+      "derived": {
+        "from": "tcgplayer:736404",
+        "en": "Pokemon Day 2027 Collection"
+      }
+    },
     {
       "id": "pkm-fr-tcp704149",
       "kind": "tin",
@@ -13042,6 +13055,20 @@
       }
     },
     {
+      "id": "pkm-fr-tcp148226",
+      "kind": "collection",
+      "name": "Coffret Dresseur Premium XY",
+      "lang": "fr",
+      "releasedAt": "2017-03-19",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/148226_200w.jpg",
+      "imageLang": "en",
+      "derived": {
+        "from": "tcgplayer:148226",
+        "en": "Premium Trainer's XY Collection",
+        "by": "relecture"
+      }
+    },
+    {
       "id": "pkm-fr-sm1-booster",
       "kind": "booster",
       "name": "Booster Soleil et Lune",
@@ -21205,19 +21232,6 @@
       "derived": {
         "from": "tcgplayer:141228",
         "en": "POP Series 2 Pack"
-      }
-    },
-    {
-      "id": "pkm-fr-tcp148226",
-      "kind": "collection",
-      "name": "Coffret Dresseur Premium XY",
-      "lang": "fr",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/148226_200w.jpg",
-      "imageLang": "en",
-      "derived": {
-        "from": "tcgplayer:148226",
-        "en": "Premium Trainer's XY Collection",
-        "by": "relecture"
       }
     },
     {

@@ -10,7 +10,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723306_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723306/digimon-card-game-ignition-of-x-lordknightmon-x-antibody-ultimate-thrusting-sword-gran-rozerio",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 10,
+          "low": 8.47,
+          "mid": 10
+        }
+      ]
     },
     {
       "id": 723381,
@@ -21,7 +28,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723381_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723381/digimon-card-game-ignition-of-x-lordknightmon-x-antibody-ultimate-thrusting-sword-gran-rozerio-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 75,
+          "low": 74.99,
+          "mid": 75
+        }
+      ]
     },
     {
       "id": 724452,
@@ -35,9 +49,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 14.99,
-          "low": 14.99,
-          "mid": 14.99
+          "usd": 10,
+          "low": 8.47,
+          "mid": 9.99
         }
       ]
     },
@@ -52,9 +66,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 19.99,
-          "low": 19.99,
-          "mid": 19.99
+          "usd": 12,
+          "low": 10.47,
+          "mid": 12
         }
       ]
     },
@@ -69,9 +83,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 49.99,
-          "low": 49.99,
-          "mid": 49.99
+          "usd": 38.48,
+          "low": 36.97,
+          "mid": 40
         }
       ]
     },
@@ -84,7 +98,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724465_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724465/digimon-card-game-ignition-of-x-craniamon-x-antibody-ultimate-crossblade-dainsleif-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 60,
+          "low": 58.49,
+          "mid": 60
+        }
+      ]
     },
     {
       "id": 724466,
@@ -94,7 +115,14 @@
       "type": "Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724466_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724466/digimon-card-game-ignition-of-x-hjaoningar-waltz",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 724467,
@@ -105,7 +133,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724467_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724467/digimon-card-game-ignition-of-x-miragegaogamon-burst-mode-full-moon-meteor-impact-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 45,
+          "low": 44.99,
+          "mid": 45
+        }
+      ]
     },
     {
       "id": 724469,
@@ -116,7 +151,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724469_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724469/digimon-card-game-ignition-of-x-alphamon-ouryuken-ultimate-ouryuken-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 95,
+          "low": 94.99,
+          "mid": 95
+        }
+      ]
     },
     {
       "id": 724628,
@@ -126,7 +168,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724628_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724628/digimon-card-game-ignition-of-x-shaujinmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 724629,
@@ -136,7 +185,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724629_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724629/digimon-card-game-ignition-of-x-jumbogamemon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.5,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 724630,
@@ -146,7 +202,14 @@
       "type": "Digi-Egg",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724630_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724630/digimon-card-game-ignition-of-x-chapmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.5,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 724631,
@@ -156,7 +219,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724631_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724631/digimon-card-game-ignition-of-x-kamemon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 724632,
@@ -166,7 +236,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724632_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724632/digimon-card-game-ignition-of-x-gawappamon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 724633,
@@ -176,7 +253,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724633_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724633/digimon-card-game-ignition-of-x-homer-yushima",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 724634,
@@ -186,7 +270,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724634_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724634/digimon-card-game-ignition-of-x-chiropmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.5,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 724636,
@@ -196,7 +287,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724636_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724636/digimon-card-game-ignition-of-x-nightchiropmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 724637,
@@ -206,7 +304,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724637_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724637/digimon-card-game-ignition-of-x-scourgechiropmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 724639,
@@ -216,7 +321,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724639_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724639/digimon-card-game-ignition-of-x-nosferamon-rampage-bullet",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 10,
+          "low": 8.48,
+          "mid": 10
+        }
+      ]
     },
     {
       "id": 724640,
@@ -227,7 +339,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724640_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724640/digimon-card-game-ignition-of-x-nosferamon-rampage-bullet-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 50,
+          "low": 49.99,
+          "mid": 50
+        }
+      ]
     },
     {
       "id": 724668,
@@ -237,7 +356,14 @@
       "type": "Digi-Egg",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724668_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724668/digimon-card-game-ignition-of-x-frimon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 724669,
@@ -247,7 +373,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724669_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724669/digimon-card-game-ignition-of-x-liollmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 724670,
@@ -257,7 +390,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724670_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724670/digimon-card-game-ignition-of-x-liamon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 724671,
@@ -267,7 +407,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724671_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724671/digimon-card-game-ignition-of-x-loaderleomon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 724672,
@@ -277,7 +424,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724672_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724672/digimon-card-game-ignition-of-x-protogizmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 724673,
@@ -287,7 +441,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724673_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724673/digimon-card-game-ignition-of-x-gizmon-at",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 724674,
@@ -297,7 +458,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724674_200w.jpg",
       "url": "https://www.tcgplayer.com/product/724674/digimon-card-game-ignition-of-x-gizmon-xt",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 725243,
@@ -307,7 +475,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725243_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725243/digimon-card-game-ignition-of-x-akihiro-kurata",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.5,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 725246,
@@ -321,9 +496,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 14.99,
-          "low": 14.99,
-          "mid": 14.99
+          "usd": 10,
+          "low": 6.97,
+          "mid": 9.49
         }
       ]
     },
@@ -336,7 +511,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725251_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725251/digimon-card-game-ignition-of-x-kentaurosmon-x-antibody-ultimate-crossbow-einherjar-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 60,
+          "low": 59.98,
+          "mid": 60
+        }
+      ]
     },
     {
       "id": 725252,
@@ -346,7 +528,14 @@
       "type": "Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725252_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725252/digimon-card-game-ignition-of-x-surtr-brander",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 725253,
@@ -356,7 +545,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725253_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725253/digimon-card-game-ignition-of-x-etemon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 725870,
@@ -366,7 +562,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725870_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725870/digimon-card-game-ignition-of-x-pristimon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 725871,
@@ -376,7 +579,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725871_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725871/digimon-card-game-ignition-of-x-wolvermon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 725872,
@@ -386,7 +596,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725872_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725872/digimon-card-game-ignition-of-x-bearcatmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.5,
+          "low": 1.5,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 725873,
@@ -399,9 +616,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 14.99,
-          "low": 14.99,
-          "mid": 14.99
+          "usd": 9.99,
+          "low": 8.47,
+          "mid": 9.99
         }
       ]
     },
@@ -417,9 +634,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 29.99,
-          "low": 29.99,
-          "mid": 29.99
+          "usd": 19.99,
+          "low": 16.98,
+          "mid": 19.99
         }
       ]
     },
@@ -431,7 +648,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725875_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725875/digimon-card-game-ignition-of-x-ryudamon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 725876,
@@ -441,7 +665,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725876_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725876/digimon-card-game-ignition-of-x-ginryumon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 725877,
@@ -451,7 +682,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725877_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725877/digimon-card-game-ignition-of-x-hisyaryumon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 725878,
@@ -461,7 +699,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725878_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725878/digimon-card-game-ignition-of-x-ouryumon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 14.5,
+          "low": 14.49,
+          "mid": 14.75
+        }
+      ]
     },
     {
       "id": 725891,
@@ -471,7 +716,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725891_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725891/digimon-card-game-ignition-of-x-yuji-musya",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.5,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 725895,
@@ -481,7 +733,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725895_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725895/digimon-card-game-ignition-of-x-keenan-crier",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.5,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 725896,
@@ -491,7 +750,14 @@
       "type": "Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725896_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725896/digimon-card-game-ignition-of-x-silver-winged-yaksha",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 725897,
@@ -501,7 +767,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725897_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725897/digimon-card-game-ignition-of-x-falcomon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.5,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 725898,
@@ -511,7 +784,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725898_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725898/digimon-card-game-ignition-of-x-peckmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 725901,
@@ -521,7 +801,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725901_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725901/digimon-card-game-ignition-of-x-crowmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.5,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 725902,
@@ -531,7 +818,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725902_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725902/digimon-card-game-ignition-of-x-ravemon-ame-no-ohabari",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.5,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 725903,
@@ -541,7 +835,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725903_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725903/digimon-card-game-ignition-of-x-ravemon-burst-mode-mourning-dance",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 10,
+          "low": 8.48,
+          "mid": 10
+        }
+      ]
     },
     {
       "id": 725904,
@@ -552,7 +853,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725904_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725904/digimon-card-game-ignition-of-x-ravemon-burst-mode-mourning-dance-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 50,
+          "low": 49.98,
+          "mid": 50
+        }
+      ]
     },
     {
       "id": 725905,
@@ -562,7 +870,14 @@
       "type": "Digi-Egg",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725905_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725905/digimon-card-game-ignition-of-x-kapurimon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 725906,
@@ -572,7 +887,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725906_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725906/digimon-card-game-ignition-of-x-pawnchessmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 725907,
@@ -582,7 +904,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725907_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725907/digimon-card-game-ignition-of-x-knightchessmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 725908,
@@ -592,7 +921,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725908_200w.jpg",
       "url": "https://www.tcgplayer.com/product/725908/digimon-card-game-ignition-of-x-bishopchessmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 2.25,
+          "low": 3.5,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 726151,
@@ -602,7 +938,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/726151_200w.jpg",
       "url": "https://www.tcgplayer.com/product/726151/digimon-card-game-ignition-of-x-tomoro-tenma",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 726153,
@@ -612,7 +955,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/726153_200w.jpg",
       "url": "https://www.tcgplayer.com/product/726153/digimon-card-game-ignition-of-x-gekkomon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 726154,
@@ -622,7 +972,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/726154_200w.jpg",
       "url": "https://www.tcgplayer.com/product/726154/digimon-card-game-ignition-of-x-armalizamon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.5,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 726156,
@@ -632,7 +989,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/726156_200w.jpg",
       "url": "https://www.tcgplayer.com/product/726156/digimon-card-game-ignition-of-x-monarchlizamon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.5,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 726157,
@@ -645,9 +1009,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 19.99,
-          "low": 19.99,
-          "mid": 19.99
+          "usd": 13.47,
+          "low": 11.97,
+          "mid": 14.49
         }
       ]
     },
@@ -660,7 +1024,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/726789_200w.jpg",
       "url": "https://www.tcgplayer.com/product/726789/digimon-card-game-ignition-of-x-atratusmon-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 58.5,
+          "low": 58.49,
+          "mid": 58.5
+        }
+      ]
     },
     {
       "id": 726815,
@@ -670,7 +1041,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/726815_200w.jpg",
       "url": "https://www.tcgplayer.com/product/726815/digimon-card-game-ignition-of-x-kausgammamon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 726817,
@@ -680,7 +1058,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/726817_200w.jpg",
       "url": "https://www.tcgplayer.com/product/726817/digimon-card-game-ignition-of-x-wezengammamon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 726818,
@@ -690,7 +1075,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/726818_200w.jpg",
       "url": "https://www.tcgplayer.com/product/726818/digimon-card-game-ignition-of-x-reina-sakuya",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 726819,
@@ -700,7 +1092,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/726819_200w.jpg",
       "url": "https://www.tcgplayer.com/product/726819/digimon-card-game-ignition-of-x-makoto-kuonji",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 728459,
@@ -711,7 +1110,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/728459_200w.jpg",
       "url": "https://www.tcgplayer.com/product/728459/digimon-card-game-ignition-of-x-dracomon-x-antibody",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.5,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 728464,
@@ -722,7 +1128,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/728464_200w.jpg",
       "url": "https://www.tcgplayer.com/product/728464/digimon-card-game-ignition-of-x-examon-x-antibody-ultimate-battle-dragonlance-ambrose",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 14.51,
+          "low": 14.5,
+          "mid": 15
+        }
+      ]
     },
     {
       "id": 728465,
@@ -733,7 +1146,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/728465_200w.jpg",
       "url": "https://www.tcgplayer.com/product/728465/digimon-card-game-ignition-of-x-examon-x-antibody-ultimate-battle-dragonlance-ambrose-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 95,
+          "low": 94.99,
+          "mid": 95
+        }
+      ]
     },
     {
       "id": 728466,
@@ -743,7 +1163,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/728466_200w.jpg",
       "url": "https://www.tcgplayer.com/product/728466/digimon-card-game-ignition-of-x-miki-kurosaki-and-megumi-shirakawa",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 728472,
@@ -754,7 +1181,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/728472_200w.jpg",
       "url": "https://www.tcgplayer.com/product/728472/digimon-card-game-ignition-of-x-pawnchessmon-bt27-057",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 728474,
@@ -765,7 +1199,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/728474_200w.jpg",
       "url": "https://www.tcgplayer.com/product/728474/digimon-card-game-ignition-of-x-knightchessmon-bt27-061",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 728475,
@@ -775,7 +1216,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/728475_200w.jpg",
       "url": "https://www.tcgplayer.com/product/728475/digimon-card-game-ignition-of-x-rookchessmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 728477,
@@ -785,7 +1233,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/728477_200w.jpg",
       "url": "https://www.tcgplayer.com/product/728477/digimon-card-game-ignition-of-x-kingchessmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 2,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 728479,
@@ -795,7 +1250,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/728479_200w.jpg",
       "url": "https://www.tcgplayer.com/product/728479/digimon-card-game-ignition-of-x-queenchessmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 2,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 729892,
@@ -806,7 +1268,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729892_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729892/digimon-card-game-ignition-of-x-thundermon-x-antibody",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 729894,
@@ -817,7 +1286,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729894_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729894/digimon-card-game-ignition-of-x-mamemon-x-antibody",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 729895,
@@ -828,7 +1304,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729895_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729895/digimon-card-game-ignition-of-x-princemamemon-x-antibody",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.51,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 729896,
@@ -838,7 +1321,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729896_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729896/digimon-card-game-ignition-of-x-solarmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 729897,
@@ -848,7 +1338,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729897_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729897/digimon-card-game-ignition-of-x-meramon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 729898,
@@ -858,7 +1355,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729898_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729898/digimon-card-game-ignition-of-x-skullmeramon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 729899,
@@ -871,9 +1375,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 14.99,
-          "low": 14.99,
-          "mid": 14.99
+          "usd": 13.49,
+          "low": 12.47,
+          "mid": 13.49
         }
       ]
     },
@@ -886,7 +1390,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729900_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729900/digimon-card-game-ignition-of-x-bancholeomon-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 75.98,
+          "low": 75.98,
+          "mid": 75.98
+        }
+      ]
     },
     {
       "id": 729901,
@@ -896,7 +1407,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729901_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729901/digimon-card-game-ignition-of-x-spencer-damon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 729936,
@@ -906,7 +1424,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729936_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729936/digimon-card-game-ignition-of-x-nanami-kouki-and-ivan",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.5,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 729937,
@@ -916,7 +1441,14 @@
       "type": "Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729937_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729937/digimon-card-game-ignition-of-x-bio-hybrid-digivolution",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.5,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 729939,
@@ -926,7 +1458,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729939_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729939/digimon-card-game-ignition-of-x-stegomon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 729940,
@@ -936,7 +1475,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729940_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729940/digimon-card-game-ignition-of-x-spinomon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.5,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 729941,
@@ -946,7 +1492,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729941_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729941/digimon-card-game-ignition-of-x-quetzalmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 729942,
@@ -957,7 +1510,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729942_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729942/digimon-card-game-ignition-of-x-lotosmon-bt27-055",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.5,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 729943,
@@ -967,7 +1527,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729943_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729943/digimon-card-game-ignition-of-x-thunderbirdmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 729944,
@@ -977,7 +1544,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/729944_200w.jpg",
       "url": "https://www.tcgplayer.com/product/729944/digimon-card-game-ignition-of-x-darkdramon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.5,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 730441,
@@ -987,7 +1561,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/730441_200w.jpg",
       "url": "https://www.tcgplayer.com/product/730441/digimon-card-game-ignition-of-x-maildramon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 730442,
@@ -997,7 +1578,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/730442_200w.jpg",
       "url": "https://www.tcgplayer.com/product/730442/digimon-card-game-ignition-of-x-king-drasil",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 50.75,
+          "low": 49.99,
+          "mid": 50.75
+        }
+      ]
     },
     {
       "id": 731163,
@@ -1008,7 +1596,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/731163_200w.jpg",
       "url": "https://www.tcgplayer.com/product/731163/digimon-card-game-ignition-of-x-king-drasil-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 124.26,
+          "low": 123.5,
+          "mid": 124.26
+        }
+      ]
     },
     {
       "id": 731165,
@@ -1018,7 +1613,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/731165_200w.jpg",
       "url": "https://www.tcgplayer.com/product/731165/digimon-card-game-ignition-of-x-guardromon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 731166,
@@ -1029,7 +1631,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/731166_200w.jpg",
       "url": "https://www.tcgplayer.com/product/731166/digimon-card-game-ignition-of-x-lotosmon-bt27-054",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 731797,
@@ -1039,7 +1648,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/731797_200w.jpg",
       "url": "https://www.tcgplayer.com/product/731797/digimon-card-game-ignition-of-x-gaomon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 731798,
@@ -1049,7 +1665,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/731798_200w.jpg",
       "url": "https://www.tcgplayer.com/product/731798/digimon-card-game-ignition-of-x-gaogamon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 731800,
@@ -1059,7 +1682,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/731800_200w.jpg",
       "url": "https://www.tcgplayer.com/product/731800/digimon-card-game-ignition-of-x-machgaogamon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 731801,
@@ -1069,7 +1699,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/731801_200w.jpg",
       "url": "https://www.tcgplayer.com/product/731801/digimon-card-game-ignition-of-x-thomas-h-norstein",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.5,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 731802,
@@ -1079,7 +1716,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/731802_200w.jpg",
       "url": "https://www.tcgplayer.com/product/731802/digimon-card-game-ignition-of-x-miragegaogamon-full-moon-blaster",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.5,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 731803,
@@ -1090,7 +1734,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/731803_200w.jpg",
       "url": "https://www.tcgplayer.com/product/731803/digimon-card-game-ignition-of-x-gekkomon-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 58.51,
+          "low": 58.5,
+          "mid": 58.51
+        }
+      ]
     },
     {
       "id": 731804,
@@ -1101,7 +1752,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/731804_200w.jpg",
       "url": "https://www.tcgplayer.com/product/731804/digimon-card-game-ignition-of-x-pristimon-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 39.99,
+          "low": 38.49,
+          "mid": 39.99
+        }
+      ]
     },
     {
       "id": 731805,
@@ -1112,7 +1770,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/731805_200w.jpg",
       "url": "https://www.tcgplayer.com/product/731805/digimon-card-game-ignition-of-x-chiropmon-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 40,
+          "low": 39.99,
+          "mid": 40
+        }
+      ]
     },
     {
       "id": 732932,
@@ -1126,9 +1791,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 14.99,
-          "low": 14.99,
-          "mid": 14.99
+          "usd": 9.99,
+          "low": 8.47,
+          "mid": 9.99
         }
       ]
     },
@@ -1141,7 +1806,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/732935_200w.jpg",
       "url": "https://www.tcgplayer.com/product/732935/digimon-card-game-ignition-of-x-jesmon-x-antibody-ultimate-seibaken-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 73.51,
+          "low": 73.5,
+          "mid": 73.51
+        }
+      ]
     },
     {
       "id": 732942,
@@ -1151,7 +1823,14 @@
       "type": "Digi-Egg",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/732942_200w.jpg",
       "url": "https://www.tcgplayer.com/product/732942/digimon-card-game-ignition-of-x-gurimon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 732949,
@@ -1162,7 +1841,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/732949_200w.jpg",
       "url": "https://www.tcgplayer.com/product/732949/digimon-card-game-ignition-of-x-gankoomon-x-antibody-ultimate-sengi-tengyouken-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 50,
+          "low": 49.99,
+          "mid": 50
+        }
+      ]
     },
     {
       "id": 733279,
@@ -1176,9 +1862,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 14.99,
-          "low": 14.99,
-          "mid": 14.99
+          "usd": 10,
+          "low": 8.47,
+          "mid": 10
         }
       ]
     },
@@ -1190,7 +1876,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/733284_200w.jpg",
       "url": "https://www.tcgplayer.com/product/733284/digimon-card-game-ignition-of-x-clockmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.5,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 733286,
@@ -1200,7 +1893,14 @@
       "type": "Digi-Egg",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/733286_200w.jpg",
       "url": "https://www.tcgplayer.com/product/733286/digimon-card-game-ignition-of-x-motimon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 733288,
@@ -1210,7 +1910,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/733288_200w.jpg",
       "url": "https://www.tcgplayer.com/product/733288/digimon-card-game-ignition-of-x-andromon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.5,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 734290,
@@ -1242,7 +1949,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/734589_200w.jpg",
       "url": "https://www.tcgplayer.com/product/734589/digimon-card-game-ignition-of-x-yukinamon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 11.67,
+          "low": 8.48,
+          "mid": 9.99
+        }
+      ]
     },
     {
       "id": 734590,
@@ -1253,7 +1967,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/734590_200w.jpg",
       "url": "https://www.tcgplayer.com/product/734590/digimon-card-game-ignition-of-x-yukinamon-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 77.49,
+          "low": 77.48,
+          "mid": 77.49
+        }
+      ]
     },
     {
       "id": 734591,
@@ -1263,7 +1984,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/734591_200w.jpg",
       "url": "https://www.tcgplayer.com/product/734591/digimon-card-game-ignition-of-x-valner-dragnogh",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.51,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 734592,
@@ -1273,7 +2001,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/734592_200w.jpg",
       "url": "https://www.tcgplayer.com/product/734592/digimon-card-game-ignition-of-x-gemmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 2,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 734593,
@@ -1283,7 +2018,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/734593_200w.jpg",
       "url": "https://www.tcgplayer.com/product/734593/digimon-card-game-ignition-of-x-liskmon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 734594,
@@ -1293,7 +2035,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/734594_200w.jpg",
       "url": "https://www.tcgplayer.com/product/734594/digimon-card-game-ignition-of-x-reptilimon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 2,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 734595,
@@ -1303,7 +2052,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/734595_200w.jpg",
       "url": "https://www.tcgplayer.com/product/734595/digimon-card-game-ignition-of-x-kanata-hondo",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 2,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 734596,
@@ -1316,9 +2072,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 14.99,
-          "low": 14.99,
-          "mid": 14.99
+          "usd": 10,
+          "low": 8.48,
+          "mid": 10
         }
       ]
     },
@@ -1331,7 +2087,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/734597_200w.jpg",
       "url": "https://www.tcgplayer.com/product/734597/digimon-card-game-ignition-of-x-rubeusdramon-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 40,
+          "low": 39.99,
+          "mid": 40
+        }
+      ]
     },
     {
       "id": 734598,
@@ -1341,7 +2104,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/734598_200w.jpg",
       "url": "https://www.tcgplayer.com/product/734598/digimon-card-game-ignition-of-x-renamon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.51,
+          "low": 3.51,
+          "mid": 3.51
+        }
+      ]
     },
     {
       "id": 734599,
@@ -1351,7 +2121,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/734599_200w.jpg",
       "url": "https://www.tcgplayer.com/product/734599/digimon-card-game-ignition-of-x-tenkomon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.51,
+          "low": 1.51,
+          "mid": 1.51
+        }
+      ]
     },
     {
       "id": 734600,
@@ -1361,7 +2138,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/734600_200w.jpg",
       "url": "https://www.tcgplayer.com/product/734600/digimon-card-game-ignition-of-x-sekkamon",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 5.26,
+          "low": 8.49,
+          "mid": 8.5
+        }
+      ]
     },
     {
       "id": 735280,
@@ -1393,9 +2177,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 900,
-          "low": 900,
-          "mid": 900
+          "usd": 849.99,
+          "low": 848.5,
+          "mid": 849.99
         }
       ]
     },
@@ -1419,7 +2203,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/735285_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735285/digimon-card-game-ignition-of-x-atratusmon-sp",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 1998.51,
+          "low": 1998.51,
+          "mid": 1998.51
+        }
+      ]
     },
     {
       "id": 735321,
@@ -1430,7 +2221,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/735321_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735321/digimon-card-game-ignition-of-x-kanata-hondo-ignition-of-x-box-promotion-pack",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 20.5,
+          "low": 19.51,
+          "mid": 20.5
+        }
+      ]
     },
     {
       "id": 735322,
@@ -1441,7 +2239,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/735322_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735322/digimon-card-game-ignition-of-x-valner-dragnogh-ignition-of-x-box-promotion-pack",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 19.73,
+          "low": 19.71,
+          "mid": 19.73
+        }
+      ]
     },
     {
       "id": 735323,
@@ -1452,7 +2257,14 @@
       "type": "Digimon/Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/735323_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735323/digimon-card-game-ignition-of-x-miragegaogamon-full-moon-blaster-ignition-of-x-box-promotion-pack",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 10,
+          "low": 9.98,
+          "mid": 10
+        }
+      ]
     },
     {
       "id": 735324,
@@ -1466,9 +2278,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 9.99,
-          "low": 9.99,
-          "mid": 9.99
+          "usd": 5,
+          "low": 4.69,
+          "mid": 5
         }
       ]
     },
@@ -1481,7 +2293,14 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/735325_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735325/digimon-card-game-ignition-of-x-ryudamon-ignition-of-x-box-promotion-pack",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 5,
+          "low": 4.98,
+          "mid": 5
+        }
+      ]
     },
     {
       "id": 735326,
@@ -1494,9 +2313,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 9.99,
-          "low": 9.99,
-          "mid": 9.99
+          "usd": 5,
+          "low": 4.7,
+          "mid": 5
         }
       ]
     },
@@ -1509,8 +2328,36 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/735338_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735338/digimon-card-game-ignition-of-x-ouryumon-alternate-art",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 51,
+          "low": 50,
+          "mid": 51
+        }
+      ]
+    },
+    {
+      "id": 736735,
+      "name": "MirageGaogamon",
+      "number": "BT25-029 SR",
+      "rarity": "Super Rare",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736735_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/736735/digimon-card-game-ignition-of-x-miragegaogamon",
+      "prices": []
+    },
+    {
+      "id": 736736,
+      "name": "MirageGaogamon",
+      "label": "Alternate Art",
+      "number": "BT25-029 SR",
+      "rarity": "Super Rare",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736736_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/736736/digimon-card-game-ignition-of-x-miragegaogamon-alternate-art",
       "prices": []
     }
   ],
-  "pricesAt": "2026-12-04"
+  "pricesAt": "2026-12-05"
 }

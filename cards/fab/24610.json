@@ -12,7 +12,7 @@
       "prices": [
         {
           "sub": "Rainbow Foil",
-          "usd": 1.58,
+          "usd": 1.42,
           "low": 0.9,
           "mid": 1.09
         }
@@ -29,7 +29,7 @@
       "prices": [
         {
           "sub": "Rainbow Foil",
-          "usd": 1.19,
+          "usd": 1.12,
           "low": 0.9,
           "mid": 1.14
         }
@@ -47,7 +47,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 3.17,
+          "usd": 3.62,
           "low": 2,
           "mid": 3.16
         }
@@ -75,7 +75,7 @@
         {
           "sub": "Rainbow Foil",
           "usd": 1.56,
-          "low": 0.74,
+          "low": 0.72,
           "mid": 1.01
         }
       ]
@@ -91,9 +91,9 @@
       "prices": [
         {
           "sub": "Rainbow Foil",
-          "usd": 4.31,
+          "usd": 4.36,
           "low": 3.19,
-          "mid": 3.9
+          "mid": 3.84
         }
       ]
     },
@@ -108,9 +108,9 @@
       "prices": [
         {
           "sub": "Rainbow Foil",
-          "usd": 2.72,
+          "usd": 2.69,
           "low": 1.95,
-          "mid": 2.75
+          "mid": 2.79
         }
       ]
     },
@@ -269,7 +269,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 4.7,
+          "usd": 6.04,
           "low": 0.92,
           "mid": 1.52
         }
@@ -305,7 +305,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.74,
+          "usd": 0.84,
           "low": 0.63,
           "mid": 0.69
         }
@@ -341,7 +341,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 3.17,
+          "usd": 3.28,
           "low": 1,
           "mid": 1.57
         }
@@ -395,7 +395,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.94,
+          "usd": 0.93,
           "low": 0.9,
           "mid": 0.95
         }
@@ -433,7 +433,7 @@
           "sub": "Normal",
           "usd": 1.28,
           "low": 1.09,
-          "mid": 1.18
+          "mid": 1.2
         }
       ]
     },
@@ -474,5 +474,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-04"
+  "pricesAt": "2026-12-05"
 }

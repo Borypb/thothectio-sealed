@@ -1,6 +1,6 @@
 {
-  "version": 84,
-  "updatedAt": "2026-12-04",
+  "version": 85,
+  "updatedAt": "2026-12-05",
   "kinds": {
     "etb": "Coffret Dresseur d'Élite",
     "booster_box": "Display",
@@ -25,13 +25,13 @@
       "files": {
         "fr": {
           "file": "pokemon-fr.json",
-          "version": 13,
-          "count": 1235
+          "version": 14,
+          "count": 1236
         },
         "en": {
           "file": "pokemon-en.json",
-          "version": 22,
-          "count": 2360
+          "version": 23,
+          "count": 2361
         },
         "ja": {
           "file": "pokemon-ja.json",
@@ -161,8 +161,8 @@
   "prices": {
     "pokemon": {
       "file": "prices-pokemon.json",
-      "date": "2026-12-04",
-      "count": 3257
+      "date": "2026-12-05",
+      "count": 3262
     },
     "onepiece": {
       "file": "prices-onepiece.json",

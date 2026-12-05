@@ -12,9 +12,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.15,
+          "usd": 0.16,
           "low": 0.1,
-          "mid": 0.15
+          "mid": 0.16
         }
       ]
     },
@@ -29,9 +29,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.75,
+          "usd": 0.85,
           "low": 0.74,
-          "mid": 0.75
+          "mid": 0.85
         }
       ]
     },
@@ -118,7 +118,7 @@
           "sub": "Normal",
           "usd": 0.5,
           "low": 0.45,
-          "mid": 0.5
+          "mid": 0.48
         }
       ]
     },
@@ -169,7 +169,7 @@
           "sub": "Normal",
           "usd": 0.83,
           "low": 0.5,
-          "mid": 0.67
+          "mid": 0.54
         }
       ]
     },
@@ -221,7 +221,7 @@
           "sub": "Normal",
           "usd": 2,
           "low": 2,
-          "mid": 3.23
+          "mid": 3.31
         }
       ]
     },
@@ -328,7 +328,7 @@
           "sub": "Normal",
           "usd": 2,
           "low": 2,
-          "mid": 2
+          "mid": 2.16
         }
       ]
     },
@@ -539,7 +539,7 @@
           "sub": "Normal",
           "usd": 0.5,
           "low": 0.45,
-          "mid": 0.5
+          "mid": 0.54
         }
       ]
     },
@@ -640,8 +640,8 @@
         {
           "sub": "Normal",
           "usd": 2.92,
-          "low": 3,
-          "mid": 3.5
+          "low": 4,
+          "mid": 4.16
         }
       ]
     },
@@ -676,7 +676,7 @@
           "sub": "Normal",
           "usd": 1,
           "low": 1,
-          "mid": 1.48
+          "mid": 1.55
         }
       ]
     },
@@ -709,8 +709,8 @@
         {
           "sub": "Normal",
           "usd": 1,
-          "low": 1,
-          "mid": 1.95
+          "low": 1.95,
+          "mid": 2
         }
       ]
     },
@@ -722,14 +722,7 @@
       "type": "Equipment",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/715743_200w.jpg",
       "url": "https://www.tcgplayer.com/product/715743/flesh-and-blood-tcg-silver-age-usurp-the-shadow-throne-olde-leather-boots",
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 0.32,
-          "low": 0.15,
-          "mid": 0.15
-        }
-      ]
+      "prices": []
     },
     {
       "id": 715744,
@@ -841,9 +834,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.25,
+          "usd": 0.27,
           "low": 0.25,
-          "mid": 0.25
+          "mid": 0.27
         }
       ]
     },
@@ -858,9 +851,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.28,
+          "usd": 0.3,
           "low": 0.25,
-          "mid": 0.28
+          "mid": 0.3
         }
       ]
     },
@@ -912,7 +905,7 @@
           "sub": "Normal",
           "usd": 2.03,
           "low": 2.03,
-          "mid": 2.12
+          "mid": 2.2
         }
       ]
     },
@@ -947,7 +940,7 @@
           "sub": "Normal",
           "usd": 0.5,
           "low": 0.5,
-          "mid": 0.7
+          "mid": 0.74
         }
       ]
     },
@@ -1045,7 +1038,7 @@
           "sub": "Normal",
           "usd": 1,
           "low": 0.95,
-          "mid": 0.99
+          "mid": 1
         }
       ]
     },
@@ -1063,7 +1056,7 @@
           "sub": "Normal",
           "usd": 0.25,
           "low": 0.25,
-          "mid": 0.58
+          "mid": 0.6
         }
       ]
     },
@@ -1081,7 +1074,7 @@
           "sub": "Normal",
           "usd": 0.95,
           "low": 0.25,
-          "mid": 0.58
+          "mid": 0.6
         }
       ]
     },
@@ -1114,9 +1107,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.28,
+          "usd": 0.3,
           "low": 0.25,
-          "mid": 0.28
+          "mid": 0.3
         }
       ]
     },
@@ -1151,7 +1144,7 @@
           "sub": "Normal",
           "usd": 0.74,
           "low": 5,
-          "mid": 5
+          "mid": 5.4
         }
       ]
     },
@@ -1173,5 +1166,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-04"
+  "pricesAt": "2026-12-05"
 }

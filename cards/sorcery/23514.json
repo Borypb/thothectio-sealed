@@ -78,7 +78,7 @@
           "sub": "Normal",
           "usd": 42.83,
           "low": 42.85,
-          "mid": 48.98
+          "mid": 48.49
         }
       ]
     },
@@ -90,14 +90,7 @@
       "type": "Site",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/708056_200w.jpg",
       "url": "https://www.tcgplayer.com/product/708056/sorcery-contested-realm-dust-reward-promos-court-of-equity-foil",
-      "prices": [
-        {
-          "sub": "Foil",
-          "usd": 176,
-          "low": 230,
-          "mid": 230
-        }
-      ]
+      "prices": []
     },
     {
       "id": 678663,
@@ -111,7 +104,7 @@
           "sub": "Normal",
           "usd": 30.69,
           "low": 24.65,
-          "mid": 30.39
+          "mid": 29.63
         }
       ]
     },
@@ -256,7 +249,7 @@
           "sub": "Normal",
           "usd": 49.51,
           "low": 20.32,
-          "mid": 35.24
+          "mid": 24.25
         }
       ]
     },
@@ -301,9 +294,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 45.55,
-          "low": 42.99,
-          "mid": 48.07
+          "usd": 45.41,
+          "low": 46.25,
+          "mid": 60.64
         }
       ]
     },
@@ -318,9 +311,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 195.55,
-          "low": 262.49,
-          "mid": 281.25
+          "usd": 173.23,
+          "low": 300,
+          "mid": 300
         }
       ]
     },
@@ -384,8 +377,8 @@
         {
           "sub": "Normal",
           "usd": 47.02,
-          "low": 46,
-          "mid": 47.19
+          "low": 45,
+          "mid": 47.35
         }
       ]
     },
@@ -416,7 +409,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 158.8,
+          "usd": 159.38,
           "low": 175,
           "mid": 198.45
         }
@@ -510,7 +503,7 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 37.64,
+          "usd": 37.5,
           "low": 40.21,
           "mid": 45.95
         }
@@ -526,7 +519,7 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 47.18,
+          "usd": 48.19,
           "low": 88,
           "mid": 134
         }
@@ -660,5 +653,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-04"
+  "pricesAt": "2026-12-05"
 }

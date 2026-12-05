@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 23,
   "game": "pokemon",
   "lang": "en",
   "products": [
@@ -155,6 +155,17 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/735069_200w.jpg",
       "source": {
         "tcgplayer": 735069
+      }
+    },
+    {
+      "id": "pkm-en-tcp736404",
+      "kind": "collection",
+      "name": "Pokemon Day 2027 Collection",
+      "lang": "en",
+      "releasedAt": "2027-01-29",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736404_200w.jpg",
+      "source": {
+        "tcgplayer": 736404
       }
     },
     {
@@ -20630,6 +20641,17 @@
       }
     },
     {
+      "id": "pkm-en-tcp148226",
+      "kind": "collection",
+      "name": "Premium Trainer's XY Collection",
+      "lang": "en",
+      "releasedAt": "2017-03-19",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/148226_200w.jpg",
+      "source": {
+        "tcgplayer": 148226
+      }
+    },
+    {
       "id": "pkm-en-tcp126048",
       "kind": "booster_box",
       "name": "Sun & Moon Booster Box",
@@ -29144,6 +29166,39 @@
       }
     },
     {
+      "id": "pkm-en-tcp161757",
+      "kind": "collection",
+      "name": "Pikachu World Collection Promo Set",
+      "lang": "en",
+      "releasedAt": "2000-09-12",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/161757_200w.jpg",
+      "source": {
+        "tcgplayer": 161757
+      }
+    },
+    {
+      "id": "pkm-en-tcp215162",
+      "kind": "collection",
+      "name": "Pikachu World Collection Promo Set (2010)",
+      "lang": "en",
+      "releasedAt": "2000-09-12",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215162_200w.jpg",
+      "source": {
+        "tcgplayer": 215162
+      }
+    },
+    {
+      "id": "pkm-en-tcp215164",
+      "kind": "collection",
+      "name": "Pikachu World Collection Promo Set (2010) (Green)",
+      "lang": "en",
+      "releasedAt": "2000-09-12",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215164_200w.jpg",
+      "source": {
+        "tcgplayer": 215164
+      }
+    },
+    {
       "id": "pkm-en-tcp138135",
       "kind": "booster",
       "name": "Team Rocket Booster Pack [Unlimited Edition]",
@@ -29824,26 +29879,6 @@
       }
     },
     {
-      "id": "pkm-en-tcp148226",
-      "kind": "collection",
-      "name": "Premium Trainer's XY Collection",
-      "lang": "en",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/148226_200w.jpg",
-      "source": {
-        "tcgplayer": 148226
-      }
-    },
-    {
-      "id": "pkm-en-tcp161757",
-      "kind": "collection",
-      "name": "Pikachu World Collection Promo Set",
-      "lang": "en",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/161757_200w.jpg",
-      "source": {
-        "tcgplayer": 161757
-      }
-    },
-    {
       "id": "pkm-en-tcp179376",
       "kind": "collection",
       "name": "Pikachu & Eevee Poke Ball Collection",
@@ -30449,26 +30484,6 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/214360_200w.jpg",
       "source": {
         "tcgplayer": 214360
-      }
-    },
-    {
-      "id": "pkm-en-tcp215162",
-      "kind": "collection",
-      "name": "Pikachu World Collection Promo Set (2010)",
-      "lang": "en",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215162_200w.jpg",
-      "source": {
-        "tcgplayer": 215162
-      }
-    },
-    {
-      "id": "pkm-en-tcp215164",
-      "kind": "collection",
-      "name": "Pikachu World Collection Promo Set (2010) (Green)",
-      "lang": "en",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/215164_200w.jpg",
-      "source": {
-        "tcgplayer": 215164
       }
     },
     {

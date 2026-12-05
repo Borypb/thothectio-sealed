@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "game": "magic",
   "lang": "en",
   "products": [
@@ -2200,306 +2200,6 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/692971_200w.jpg",
       "source": {
         "tcgplayer": 692971
-      }
-    },
-    {
-      "id": "mtg-en-tcp713500",
-      "game": "magic",
-      "kind": "bundle",
-      "name": "Secret Lair: A Perfectly Normal Superdrop: A Perfectly Normal Everything Bundle",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713500_200w.jpg",
-      "source": {
-        "tcgplayer": 713500
-      }
-    },
-    {
-      "id": "mtg-en-tcp713502",
-      "game": "magic",
-      "kind": "bundle",
-      "name": "Secret Lair: A Perfectly Normal Superdrop: A Perfectly Normal Marvel Bundle",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713502_200w.jpg",
-      "source": {
-        "tcgplayer": 713502
-      }
-    },
-    {
-      "id": "mtg-en-tcp713503",
-      "game": "magic",
-      "kind": "bundle",
-      "name": "Secret Lair: A Perfectly Normal Superdrop: A Very Regular Foil Bundle",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713503_200w.jpg",
-      "source": {
-        "tcgplayer": 713503
-      }
-    },
-    {
-      "id": "mtg-en-tcp713504",
-      "game": "magic",
-      "kind": "bundle",
-      "name": "Secret Lair: A Perfectly Normal Superdrop: A Completely Ordinary Non-Foil Bundle",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713504_200w.jpg",
-      "source": {
-        "tcgplayer": 713504
-      }
-    },
-    {
-      "id": "mtg-en-tcp713505",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Artist Series: Ian Miller - Non-Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713505_200w.jpg",
-      "source": {
-        "tcgplayer": 713505
-      }
-    },
-    {
-      "id": "mtg-en-tcp713506",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Artist Series: Ian Miller - Traditional Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713506_200w.jpg",
-      "source": {
-        "tcgplayer": 713506
-      }
-    },
-    {
-      "id": "mtg-en-tcp713507",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Featuring: Gene Luen Yang - Non-Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713507_200w.jpg",
-      "source": {
-        "tcgplayer": 713507
-      }
-    },
-    {
-      "id": "mtg-en-tcp713508",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Featuring: Gene Luen Yang - Traditional Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713508_200w.jpg",
-      "source": {
-        "tcgplayer": 713508
-      }
-    },
-    {
-      "id": "mtg-en-tcp713514",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Cosmic Chill by Robin Eisenberg - Non-Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713514_200w.jpg",
-      "source": {
-        "tcgplayer": 713514
-      }
-    },
-    {
-      "id": "mtg-en-tcp713515",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Cosmic Chill by Robin Eisenberg - Traditional Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713515_200w.jpg",
-      "source": {
-        "tcgplayer": 713515
-      }
-    },
-    {
-      "id": "mtg-en-tcp713517",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Secret Lair x Lofi Girl: Beats to Cast To - Non-Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713517_200w.jpg",
-      "source": {
-        "tcgplayer": 713517
-      }
-    },
-    {
-      "id": "mtg-en-tcp713519",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Secret Lair x Lofi Girl: Beats to Cast To - Traditional Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713519_200w.jpg",
-      "source": {
-        "tcgplayer": 713519
-      }
-    },
-    {
-      "id": "mtg-en-tcp713523",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Secret Lair x Marvel: Earth's Mightiest Pets - Non-Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713523_200w.jpg",
-      "source": {
-        "tcgplayer": 713523
-      }
-    },
-    {
-      "id": "mtg-en-tcp713524",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Secret Lair x Marvel: Earth's Mightiest Pets - Traditional Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713524_200w.jpg",
-      "source": {
-        "tcgplayer": 713524
-      }
-    },
-    {
-      "id": "mtg-en-tcp713525",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Secret Lair x Marvel: Hulk SMASH! - Non-Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713525_200w.jpg",
-      "source": {
-        "tcgplayer": 713525
-      }
-    },
-    {
-      "id": "mtg-en-tcp713526",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Secret Lair x Marvel: Hulk SMASH! - Traditional Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713526_200w.jpg",
-      "source": {
-        "tcgplayer": 713526
-      }
-    },
-    {
-      "id": "mtg-en-tcp713527",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Secret Lair x Marvel: Dan Hipp - Non-Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713527_200w.jpg",
-      "source": {
-        "tcgplayer": 713527
-      }
-    },
-    {
-      "id": "mtg-en-tcp713528",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Secret Lair x Marvel: Dan Hipp - Traditional Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713528_200w.jpg",
-      "source": {
-        "tcgplayer": 713528
-      }
-    },
-    {
-      "id": "mtg-en-tcp713529",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Secret Lair x Marvel: True Believers in Love - Non-Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713529_200w.jpg",
-      "source": {
-        "tcgplayer": 713529
-      }
-    },
-    {
-      "id": "mtg-en-tcp713530",
-      "game": "magic",
-      "kind": "collection",
-      "name": "Secret Lair Drop: Secret Lair x Marvel: True Believers in Love - Traditional Foil Edition",
-      "lang": "en",
-      "setIds": [
-        "mtg-sld"
-      ],
-      "releasedAt": "2026-09-04",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713530_200w.jpg",
-      "source": {
-        "tcgplayer": 713530
       }
     },
     {
@@ -48274,6 +47974,286 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/710751_200w.jpg",
       "source": {
         "tcgplayer": 710751
+      }
+    },
+    {
+      "id": "mtg-en-tcp713500",
+      "game": "magic",
+      "kind": "bundle",
+      "name": "Secret Lair: A Perfectly Normal Superdrop: A Perfectly Normal Everything Bundle",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713500_200w.jpg",
+      "source": {
+        "tcgplayer": 713500
+      }
+    },
+    {
+      "id": "mtg-en-tcp713502",
+      "game": "magic",
+      "kind": "bundle",
+      "name": "Secret Lair: A Perfectly Normal Superdrop: A Perfectly Normal Marvel Bundle",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713502_200w.jpg",
+      "source": {
+        "tcgplayer": 713502
+      }
+    },
+    {
+      "id": "mtg-en-tcp713503",
+      "game": "magic",
+      "kind": "bundle",
+      "name": "Secret Lair: A Perfectly Normal Superdrop: A Very Regular Foil Bundle",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713503_200w.jpg",
+      "source": {
+        "tcgplayer": 713503
+      }
+    },
+    {
+      "id": "mtg-en-tcp713504",
+      "game": "magic",
+      "kind": "bundle",
+      "name": "Secret Lair: A Perfectly Normal Superdrop: A Completely Ordinary Non-Foil Bundle",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713504_200w.jpg",
+      "source": {
+        "tcgplayer": 713504
+      }
+    },
+    {
+      "id": "mtg-en-tcp713505",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Artist Series: Ian Miller - Non-Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713505_200w.jpg",
+      "source": {
+        "tcgplayer": 713505
+      }
+    },
+    {
+      "id": "mtg-en-tcp713506",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Artist Series: Ian Miller - Traditional Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713506_200w.jpg",
+      "source": {
+        "tcgplayer": 713506
+      }
+    },
+    {
+      "id": "mtg-en-tcp713507",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Featuring: Gene Luen Yang - Non-Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713507_200w.jpg",
+      "source": {
+        "tcgplayer": 713507
+      }
+    },
+    {
+      "id": "mtg-en-tcp713508",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Featuring: Gene Luen Yang - Traditional Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713508_200w.jpg",
+      "source": {
+        "tcgplayer": 713508
+      }
+    },
+    {
+      "id": "mtg-en-tcp713514",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Cosmic Chill by Robin Eisenberg - Non-Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713514_200w.jpg",
+      "source": {
+        "tcgplayer": 713514
+      }
+    },
+    {
+      "id": "mtg-en-tcp713515",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Cosmic Chill by Robin Eisenberg - Traditional Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713515_200w.jpg",
+      "source": {
+        "tcgplayer": 713515
+      }
+    },
+    {
+      "id": "mtg-en-tcp713517",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Lofi Girl: Beats to Cast To - Non-Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713517_200w.jpg",
+      "source": {
+        "tcgplayer": 713517
+      }
+    },
+    {
+      "id": "mtg-en-tcp713519",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Lofi Girl: Beats to Cast To - Traditional Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713519_200w.jpg",
+      "source": {
+        "tcgplayer": 713519
+      }
+    },
+    {
+      "id": "mtg-en-tcp713523",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Marvel: Earth's Mightiest Pets - Non-Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713523_200w.jpg",
+      "source": {
+        "tcgplayer": 713523
+      }
+    },
+    {
+      "id": "mtg-en-tcp713524",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Marvel: Earth's Mightiest Pets - Traditional Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713524_200w.jpg",
+      "source": {
+        "tcgplayer": 713524
+      }
+    },
+    {
+      "id": "mtg-en-tcp713525",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Marvel: Hulk SMASH! - Non-Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713525_200w.jpg",
+      "source": {
+        "tcgplayer": 713525
+      }
+    },
+    {
+      "id": "mtg-en-tcp713526",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Marvel: Hulk SMASH! - Traditional Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713526_200w.jpg",
+      "source": {
+        "tcgplayer": 713526
+      }
+    },
+    {
+      "id": "mtg-en-tcp713527",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Marvel: Dan Hipp - Non-Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713527_200w.jpg",
+      "source": {
+        "tcgplayer": 713527
+      }
+    },
+    {
+      "id": "mtg-en-tcp713528",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Marvel: Dan Hipp - Traditional Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713528_200w.jpg",
+      "source": {
+        "tcgplayer": 713528
+      }
+    },
+    {
+      "id": "mtg-en-tcp713529",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Marvel: True Believers in Love - Non-Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713529_200w.jpg",
+      "source": {
+        "tcgplayer": 713529
+      }
+    },
+    {
+      "id": "mtg-en-tcp713530",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Marvel: True Believers in Love - Traditional Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/713530_200w.jpg",
+      "source": {
+        "tcgplayer": 713530
       }
     },
     {

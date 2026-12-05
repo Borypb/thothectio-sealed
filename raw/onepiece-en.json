@@ -2,7 +2,7 @@
   "game": "onepiece",
   "lang": "en",
   "categoryId": 68,
-  "harvestedAt": "2026-12-04T05:19:34.280Z",
+  "harvestedAt": "2026-12-05T13:28:18.204Z",
   "groups": {
     "3188": {
       "name": "OP01: Romance Dawn",
@@ -4366,6 +4366,62 @@
           "url": "https://www.tcgplayer.com/product/735365/one-piece-card-game-st-38-starter-deck-38-baroque-works-starter-deck-38-baroque-works-display"
         }
       ]
+    },
+    "24966": {
+      "name": "OP19: Come In, World",
+      "abbreviation": "OP19",
+      "modifiedOn": "2026-12-04T15:45:26.14",
+      "publishedOn": "2027-03-05",
+      "setId": "op-op19",
+      "products": [
+        {
+          "tcgplayerId": 736729,
+          "name": "Come In, World Booster Pack",
+          "kind": "booster",
+          "releasedOn": "2027-03-05",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/736729_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/736729/one-piece-card-game-op19-come-in-world-come-in-world-booster-pack"
+        },
+        {
+          "tcgplayerId": 736730,
+          "name": "Come In, World Booster Box",
+          "kind": "booster_box",
+          "releasedOn": "2027-03-05",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/736730_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/736730/one-piece-card-game-op19-come-in-world-come-in-world-booster-box"
+        },
+        {
+          "tcgplayerId": 736731,
+          "name": "Come In, World Booster Box Case",
+          "kind": "case",
+          "releasedOn": "2027-03-05",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/736731_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/736731/one-piece-card-game-op19-come-in-world-come-in-world-booster-box-case"
+        },
+        {
+          "tcgplayerId": 736733,
+          "name": "Double Pack Set Vol. 14 Display",
+          "kind": "case",
+          "releasedOn": "2027-03-05",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/736733_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/736733/one-piece-card-game-op19-come-in-world-double-pack-set-vol-14-display"
+        },
+        {
+          "tcgplayerId": 736734,
+          "name": "Double Pack Set Vol. 14",
+          "kind": "blister",
+          "releasedOn": "2027-03-05",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/736734_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/736734/one-piece-card-game-op19-come-in-world-double-pack-set-vol-14"
+        }
+      ]
+    },
+    "24967": {
+      "name": "OP19: Come In, World Release Event Cards",
+      "abbreviation": "OP19 RE",
+      "modifiedOn": "2026-12-04T15:29:49.7",
+      "publishedOn": "2027-03-05",
+      "products": []
     }
   }
 }

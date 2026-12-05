@@ -1,8 +1,53 @@
 {
-  "version": 9,
+  "version": 10,
   "game": "onepiece",
   "lang": "en",
   "products": [
+    {
+      "id": "op-en-tcp736729",
+      "game": "onepiece",
+      "kind": "booster",
+      "name": "Come In, World Booster Pack",
+      "lang": "en",
+      "setIds": [
+        "op-op19"
+      ],
+      "releasedAt": "2027-03-05",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736729_200w.jpg",
+      "source": {
+        "tcgplayer": 736729
+      }
+    },
+    {
+      "id": "op-en-tcp736730",
+      "game": "onepiece",
+      "kind": "booster_box",
+      "name": "Come In, World Booster Box",
+      "lang": "en",
+      "setIds": [
+        "op-op19"
+      ],
+      "releasedAt": "2027-03-05",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736730_200w.jpg",
+      "source": {
+        "tcgplayer": 736730
+      }
+    },
+    {
+      "id": "op-en-tcp736734",
+      "game": "onepiece",
+      "kind": "blister",
+      "name": "Double Pack Set Vol. 14",
+      "lang": "en",
+      "setIds": [
+        "op-op19"
+      ],
+      "releasedAt": "2027-03-05",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/736734_200w.jpg",
+      "source": {
+        "tcgplayer": 736734
+      }
+    },
     {
       "id": "op-en-tcp733408",
       "game": "onepiece",

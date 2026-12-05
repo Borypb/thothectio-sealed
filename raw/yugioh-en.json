@@ -2,7 +2,7 @@
   "game": "yugioh",
   "lang": "en",
   "categoryId": 2,
-  "harvestedAt": "2026-12-04T05:20:14.666Z",
+  "harvestedAt": "2026-12-05T13:28:56.429Z",
   "groups": {
     "126": {
       "name": "2003 Collectors Tin",
@@ -5017,7 +5017,7 @@
     "332": {
       "name": "The Shining Darkness",
       "abbreviation": "TSHD",
-      "modifiedOn": "2026-12-03T16:39:54.057",
+      "modifiedOn": "2026-12-04T19:30:17.57",
       "publishedOn": "2010-05-11",
       "setId": "ygo-tshd",
       "products": [
@@ -15303,17 +15303,25 @@
     "24944": {
       "name": "Immortal Phoenix",
       "abbreviation": "IMPH",
-      "modifiedOn": "2026-12-03T16:05:00.54",
+      "modifiedOn": "2026-12-03T20:08:55.31",
       "publishedOn": "2027-01-29",
       "setId": "ygo-imph",
       "products": [
         {
           "tcgplayerId": 736402,
-          "name": "Immortal Phoenix  Booster Box  [1st Edition]",
+          "name": "Immortal Phoenix Booster Box  [1st Edition]",
           "kind": "booster_box",
           "releasedOn": "2027-01-29",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/736402_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/736402/yugioh-immortal-phoenix-immortal-phoenix -booster-box-1st-edition"
+          "url": "https://www.tcgplayer.com/product/736402/yugioh-immortal-phoenix-immortal-phoenix-booster-box-1st-edition"
+        },
+        {
+          "tcgplayerId": 736403,
+          "name": "Immortal Phoenix Booster Pack  [1st Edition]",
+          "kind": "booster",
+          "releasedOn": "2027-01-29",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/736403_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/736403/yugioh-immortal-phoenix-immortal-phoenix booster-pack-1st-edition"
         }
       ]
     },
@@ -15323,6 +15331,31 @@
       "modifiedOn": "2026-11-25T18:29:38.53",
       "publishedOn": "2027-02-26",
       "products": []
+    },
+    "24965": {
+      "name": "Maze of Machines",
+      "abbreviation": "MZMC",
+      "modifiedOn": "2026-12-04T15:32:55.617",
+      "publishedOn": "2027-03-19",
+      "setId": "ygo-mzmc",
+      "products": [
+        {
+          "tcgplayerId": 736727,
+          "name": "Maze of Machines Booster Box [1st Edition]",
+          "kind": "booster_box",
+          "releasedOn": "2027-03-19",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/736727_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/736727/yugioh-maze-of-machines-maze-of-machines-booster-box-1st-edition"
+        },
+        {
+          "tcgplayerId": 736728,
+          "name": "Maze of Machines Booster Pack [1st Edition]",
+          "kind": "booster",
+          "releasedOn": "2027-03-19",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/736728_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/736728/yugioh-maze-of-machines-maze-of-machines-booster-pack-1st-edition"
+        }
+      ]
     }
   }
 }

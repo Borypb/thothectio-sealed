@@ -194,7 +194,7 @@
           "sub": "Foil",
           "usd": 2.91,
           "low": 2.8,
-          "mid": 4.43
+          "mid": 3.72
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/450385_200w.jpg"
@@ -266,7 +266,7 @@
           "sub": "Foil",
           "usd": 1.2,
           "low": 0.75,
-          "mid": 1.36
+          "mid": 1.33
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/450389_200w.jpg"
@@ -320,7 +320,7 @@
           "sub": "Foil",
           "usd": 2.77,
           "low": 2.75,
-          "mid": 4.12
+          "mid": 3.56
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/450392_200w.jpg"
@@ -338,7 +338,7 @@
           "sub": "Foil",
           "usd": 1.95,
           "low": 1.77,
-          "mid": 2.1
+          "mid": 2.2
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/450393_200w.jpg"
@@ -428,7 +428,7 @@
           "sub": "Foil",
           "usd": 0.95,
           "low": 0.6,
-          "mid": 2.24
+          "mid": 2.39
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/450399_200w.jpg"
@@ -464,7 +464,7 @@
           "sub": "Foil",
           "usd": 0.17,
           "low": 0.09,
-          "mid": 1.26
+          "mid": 1.53
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/450401_200w.jpg"
@@ -518,7 +518,7 @@
           "sub": "Foil",
           "usd": 2.08,
           "low": 2.08,
-          "mid": 5.96
+          "mid": 5.75
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/450404_200w.jpg"
@@ -608,7 +608,7 @@
           "sub": "Foil",
           "usd": 0.46,
           "low": 0.35,
-          "mid": 0.52
+          "mid": 0.53
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/450409_200w.jpg"
@@ -626,7 +626,7 @@
           "sub": "Foil",
           "usd": 0.2,
           "low": 0.14,
-          "mid": 0.37
+          "mid": 0.43
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/450410_200w.jpg"
@@ -806,7 +806,7 @@
           "sub": "Foil",
           "usd": 4.44,
           "low": 4,
-          "mid": 4.93
+          "mid": 4.88
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/450423_200w.jpg"
@@ -819,7 +819,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/285692_200w.jpg",
       "url": "https://www.tcgplayer.com/product/450425/digimon-card-game-xros-encounter-pre-release-cards-taiki-kudo",
-      "prices": [],
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 3.47,
+          "low": 4,
+          "mid": 4
+        }
+      ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/450425_200w.jpg"
     },
     {
@@ -978,7 +985,7 @@
         {
           "sub": "Foil",
           "usd": 2.87,
-          "low": 2.88,
+          "low": 2.9,
           "mid": 3.24
         }
       ],
@@ -1003,5 +1010,5 @@
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/450485_200w.jpg"
     }
   ],
-  "pricesAt": "2026-12-05"
+  "pricesAt": "2026-12-06"
 }

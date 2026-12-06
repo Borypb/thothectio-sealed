@@ -12,9 +12,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 2,
-          "low": 0.99,
-          "mid": 2
+          "usd": 0.98,
+          "low": 0.97,
+          "mid": 0.98
         }
       ]
     },
@@ -131,9 +131,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 3,
-          "low": 0.99,
-          "mid": 3
+          "usd": 0.99,
+          "low": 0.97,
+          "mid": 0.98
         }
       ]
     },
@@ -148,9 +148,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 3.5,
-          "low": 1.99,
-          "mid": 3.5
+          "usd": 1.98,
+          "low": 1.97,
+          "mid": 1.98
         }
       ]
     },
@@ -183,8 +183,8 @@
         {
           "sub": "Foil",
           "usd": 0.99,
-          "low": 0.99,
-          "mid": 2
+          "low": 0.97,
+          "mid": 0.98
         }
       ]
     },
@@ -234,8 +234,8 @@
         {
           "sub": "Foil",
           "usd": 1.49,
-          "low": 1.49,
-          "mid": 3.25
+          "low": 1.47,
+          "mid": 1.48
         }
       ]
     },
@@ -250,9 +250,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 4.99,
-          "low": 4.99,
-          "mid": 7.5
+          "usd": 6.1,
+          "low": 6.97,
+          "mid": 6.98
         }
       ]
     },
@@ -265,7 +265,14 @@
       "type": "Option",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/735282_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735282/digimon-card-game-starter-deck-25-rubeusdramon-bond-of-rubies-alternate-art",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 300,
+          "low": 300,
+          "mid": 300
+        }
+      ]
     },
     {
       "id": 735358,
@@ -279,9 +286,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 3.5,
-          "low": 1.99,
-          "mid": 3.5
+          "usd": 1.98,
+          "low": 1.97,
+          "mid": 1.98
         }
       ]
     },
@@ -297,12 +304,12 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 3.5,
-          "low": 1.99,
-          "mid": 3.5
+          "usd": 1.98,
+          "low": 1.97,
+          "mid": 1.98
         }
       ]
     }
   ],
-  "pricesAt": "2026-12-05"
+  "pricesAt": "2026-12-06"
 }

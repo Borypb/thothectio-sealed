@@ -189,7 +189,14 @@
       "type": "Legend",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/718556_200w.jpg",
       "url": "https://www.tcgplayer.com/product/718556/cyberpunk-tcg-edgerunner-open-season-1-evelyn-parker-beautiful-enigma",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 75,
+          "low": 75,
+          "mid": 75
+        }
+      ]
     },
     {
       "id": 718557,
@@ -212,5 +219,5 @@
       "prices": []
     }
   ],
-  "pricesAt": "2026-12-05"
+  "pricesAt": "2026-12-06"
 }

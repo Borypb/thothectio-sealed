@@ -1032,7 +1032,7 @@
           "sub": "Normal",
           "usd": 0.3,
           "low": 0.2,
-          "mid": 0.39
+          "mid": 0.4
         }
       ],
       "tr": {
@@ -2952,14 +2952,7 @@
       "altImages": [
         "https://www.wowcards.info/scans/legion/en/281.jpg"
       ],
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 1.75,
-          "low": 5,
-          "mid": 5
-        }
-      ],
+      "prices": [],
       "tr": {
         "fr": {
           "name": "Tueur de démons",
@@ -3330,7 +3323,7 @@
           "sub": "Normal",
           "usd": 0.39,
           "low": 0.5,
-          "mid": 0.88
+          "mid": 0.89
         }
       ],
       "tr": {
@@ -4092,9 +4085,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 1.66,
+          "usd": 1.67,
           "low": 0.55,
-          "mid": 1.66
+          "mid": 1.67
         }
       ],
       "tr": {
@@ -4501,7 +4494,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.25,
+          "usd": 0.51,
           "low": 0.25,
           "mid": 0.76
         }
@@ -4735,7 +4728,7 @@
           "sub": "Normal",
           "usd": 0.67,
           "low": 0.34,
-          "mid": 0.65
+          "mid": 0.69
         }
       ],
       "tr": {
@@ -5447,9 +5440,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.27,
+          "usd": 0.25,
           "low": 0.25,
-          "mid": 0.27
+          "mid": 0.29
         }
       ],
       "tr": {
@@ -5534,9 +5527,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.3,
+          "usd": 0.25,
           "low": 0.23,
-          "mid": 0.3
+          "mid": 0.37
         }
       ],
       "tr": {
@@ -8887,7 +8880,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.79,
+          "usd": 0.5,
           "low": 0.5,
           "mid": 5.25
         }
@@ -9128,5 +9121,5 @@
       }
     }
   ],
-  "pricesAt": "2026-12-05"
+  "pricesAt": "2026-12-06"
 }

@@ -2,12 +2,12 @@
   "game": "pokemon",
   "lang": "en",
   "categoryId": 3,
-  "harvestedAt": "2026-12-05T12:39:46.624Z",
+  "harvestedAt": "2026-12-06T12:40:21.005Z",
   "groups": {
     "604": {
       "name": "Base Set",
       "abbreviation": "BS",
-      "modifiedOn": "2026-10-19T18:50:49.3",
+      "modifiedOn": "2026-12-05T07:56:56.617",
       "publishedOn": "1999-01-09",
       "setCode": "base1",
       "products": [
@@ -14392,7 +14392,7 @@
     "2686": {
       "name": "Battle Academy",
       "abbreviation": "BTA",
-      "modifiedOn": "2026-11-30T16:08:59.353",
+      "modifiedOn": "2026-12-05T01:21:45.517",
       "publishedOn": "2020-07-31",
       "products": [
         {
@@ -16575,7 +16575,7 @@
     "3051": {
       "name": "Battle Academy 2022",
       "abbreviation": "BA22",
-      "modifiedOn": "2026-05-02T00:16:34.76",
+      "modifiedOn": "2026-12-05T01:23:56.467",
       "publishedOn": "2022-04-01",
       "products": [
         {
@@ -16589,7 +16589,7 @@
         {
           "tcgplayerId": 688727,
           "name": "Pokemon TCG: Battle Academy 2022 Case",
-          "kind": "other",
+          "kind": "case",
           "releasedOn": "2022-04-01",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/688727_200w.jpg",
           "url": "https://www.tcgplayer.com/product/688727/pokemon-battle-academy-2022-pokemon-tcg-battle-academy-2022-case"

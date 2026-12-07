@@ -46,9 +46,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.3,
+          "usd": 0.25,
           "low": 0.24,
-          "mid": 0.3
+          "mid": 0.25
         }
       ]
     },
@@ -64,7 +64,7 @@
         {
           "sub": "Normal",
           "usd": 0.25,
-          "low": 0.24,
+          "low": 0.15,
           "mid": 0.25
         }
       ]
@@ -117,7 +117,7 @@
           "sub": "Normal",
           "usd": 0.33,
           "low": 0.24,
-          "mid": 0.24
+          "mid": 0.37
         }
       ]
     },
@@ -169,9 +169,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.23,
+          "usd": 0.15,
           "low": 0.1,
-          "mid": 0.23
+          "mid": 0.15
         }
       ]
     },
@@ -189,7 +189,7 @@
           "sub": "Normal",
           "usd": 1.54,
           "low": 1.62,
-          "mid": 2
+          "mid": 1.88
         }
       ]
     },
@@ -206,8 +206,8 @@
         {
           "sub": "Normal",
           "usd": 1.27,
-          "low": 1.65,
-          "mid": 1.76
+          "low": 1.44,
+          "mid": 1.75
         }
       ]
     },
@@ -241,8 +241,8 @@
         {
           "sub": "Normal",
           "usd": 0.19,
-          "low": 0.26,
-          "mid": 0.26
+          "low": 0.25,
+          "mid": 0.25
         }
       ]
     },
@@ -296,7 +296,7 @@
           "sub": "Normal",
           "usd": 0.2,
           "low": 0.1,
-          "mid": 0.18
+          "mid": 0.15
         }
       ]
     },
@@ -366,9 +366,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.25,
+          "usd": 0.15,
           "low": 0.1,
-          "mid": 0.25
+          "mid": 0.15
         }
       ]
     },
@@ -381,7 +381,14 @@
       "type": "Action",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/577223_200w.jpg",
       "url": "https://www.tcgplayer.com/product/577223/flesh-and-blood-tcg-blitz-deck-rosetta-florian-fruits-of-the-forest-blue",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 0.25,
+          "low": 0.5,
+          "mid": 0.5
+        }
+      ]
     },
     {
       "id": 577224,
@@ -397,7 +404,7 @@
           "sub": "Normal",
           "usd": 0.15,
           "low": 0.1,
-          "mid": 0.2
+          "mid": 0.15
         }
       ]
     },
@@ -431,9 +438,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.28,
+          "usd": 0.25,
           "low": 0.24,
-          "mid": 0.28
+          "mid": 0.25
         }
       ]
     },
@@ -448,9 +455,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.2,
+          "usd": 0.15,
           "low": 0.1,
-          "mid": 0.2
+          "mid": 0.15
         }
       ]
     },
@@ -465,9 +472,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.15,
+          "usd": 0.25,
           "low": 0.1,
-          "mid": 0.15
+          "mid": 0.25
         }
       ]
     },
@@ -482,9 +489,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 2.38,
+          "usd": 2.5,
           "low": 2.2,
-          "mid": 2.38
+          "mid": 2.5
         }
       ]
     },
@@ -499,12 +506,12 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.28,
+          "usd": 0.25,
           "low": 0.15,
-          "mid": 0.28
+          "mid": 0.25
         }
       ]
     }
   ],
-  "pricesAt": "2026-12-06"
+  "pricesAt": "2026-12-07"
 }

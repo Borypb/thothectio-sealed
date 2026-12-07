@@ -12,9 +12,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 3.1,
+          "usd": 3,
           "low": 3,
-          "mid": 3.1
+          "mid": 3
         }
       ]
     },
@@ -29,9 +29,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 3.21,
+          "usd": 3.08,
           "low": 1.85,
-          "mid": 3.21
+          "mid": 3.08
         }
       ]
     },
@@ -63,9 +63,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 6.1,
-          "low": 5.95,
-          "mid": 6.1
+          "usd": 3.15,
+          "low": 3,
+          "mid": 3.15
         }
       ]
     },
@@ -80,9 +80,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 2.5,
+          "usd": 2.75,
           "low": 2.5,
-          "mid": 2.5
+          "mid": 2.75
         }
       ]
     },
@@ -151,9 +151,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 3.03,
+          "usd": 3.02,
           "low": 3,
-          "mid": 3.03
+          "mid": 3.02
         }
       ]
     },
@@ -306,9 +306,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 3.1,
+          "usd": 3,
           "low": 2.5,
-          "mid": 3.1
+          "mid": 3
         }
       ]
     },
@@ -342,9 +342,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 3.9,
+          "usd": 4,
           "low": 3.75,
-          "mid": 3.9
+          "mid": 4
         }
       ]
     },
@@ -375,7 +375,14 @@
       "type": "Attack Reaction",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/586532_200w.jpg",
       "url": "https://www.tcgplayer.com/product/586532/flesh-and-blood-tcg-historic-pack-1-blitz-deck-bravo-pummel-blue",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3,
+          "low": 3,
+          "mid": 3
+        }
+      ]
     },
     {
       "id": 586533,
@@ -418,9 +425,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.63,
+          "usd": 1,
           "low": 0.26,
-          "mid": 0.63
+          "mid": 1
         }
       ]
     },
@@ -460,5 +467,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-06"
+  "pricesAt": "2026-12-07"
 }

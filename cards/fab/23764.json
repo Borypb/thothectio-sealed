@@ -12,9 +12,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 3.1,
+          "usd": 3,
           "low": 3,
-          "mid": 3.1
+          "mid": 3
         }
       ]
     },
@@ -80,9 +80,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 3,
-          "low": 3,
-          "mid": 3
+          "usd": 2.5,
+          "low": 2,
+          "mid": 2.5
         }
       ]
     },
@@ -216,9 +216,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.63,
+          "usd": 0.5,
           "low": 0.5,
-          "mid": 0.63
+          "mid": 0.5
         }
       ]
     },
@@ -420,7 +420,7 @@
           "sub": "Normal",
           "usd": 1,
           "low": 1,
-          "mid": 1.67
+          "mid": 1
         }
       ]
     },
@@ -436,12 +436,12 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.63,
+          "usd": 0.5,
           "low": 0.5,
-          "mid": 0.63
+          "mid": 0.5
         }
       ]
     }
   ],
-  "pricesAt": "2026-12-06"
+  "pricesAt": "2026-12-07"
 }

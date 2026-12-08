@@ -602,10 +602,10 @@
           "name": "Malevolent VII",
           "code": "EX-14",
           "releasedAt": "2027-01-22",
-          "modifiedOn": "2026-12-02T17:00:40.83",
-          "count": 1,
+          "modifiedOn": "2026-12-07T17:29:25.21",
+          "count": 2,
           "file": "cards/digimon/24931.json",
-          "version": "cc997cd81646"
+          "version": "eae70c6aa958"
         },
         {
           "groupId": 24865,
@@ -616,6 +616,16 @@
           "count": 138,
           "file": "cards/digimon/24865.json",
           "version": "45e71a06ebfb"
+        },
+        {
+          "groupId": 24866,
+          "name": "Ignition of X Release Event Cards",
+          "code": "BT27_RE",
+          "releasedAt": "2026-12-11",
+          "modifiedOn": "2026-12-07T19:32:40.253",
+          "count": 11,
+          "file": "cards/digimon/24866.json",
+          "version": "de973bebd18d"
         },
         {
           "groupId": 24932,
@@ -1757,10 +1767,10 @@
           "name": "Riftbound Promotional Cards",
           "code": "PR",
           "releasedAt": "2025-10-31",
-          "modifiedOn": "2026-11-20T13:52:39.693",
-          "count": 14,
+          "modifiedOn": "2026-12-07T16:25:11.183",
+          "count": 15,
           "file": "cards/riftbound/24343.json",
-          "version": "5b7d2d7820c9"
+          "version": "d11961694a46"
         },
         {
           "groupId": 24502,
@@ -1810,7 +1820,7 @@
           "groupId": 24860,
           "name": "Set 1 Promos",
           "releasedAt": "2026-11-06",
-          "modifiedOn": "2026-11-17T21:24:10.843",
+          "modifiedOn": "2026-12-07T16:16:59.54",
           "count": 8,
           "file": "cards/cyberpunk/24860.json",
           "version": "e37178c1666e"
@@ -4585,5 +4595,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-07"
+  "updatedAt": "2026-12-08"
 }

@@ -2,7 +2,7 @@
   "game": "pokemon",
   "lang": "ja",
   "categoryId": 85,
-  "harvestedAt": "2026-12-07T14:16:43.160Z",
+  "harvestedAt": "2026-12-08T14:56:27.945Z",
   "groups": {
     "23598": {
       "name": "SV1a: Triplet Beat",
@@ -4131,7 +4131,7 @@
     "24021": {
       "name": "L2: Revival Legends",
       "abbreviation": "L2",
-      "modifiedOn": "2026-10-07T19:26:35.29",
+      "modifiedOn": "2026-12-07T18:58:41.943",
       "publishedOn": "2010-02-11",
       "setCode": "L2",
       "products": []
@@ -6479,6 +6479,30 @@
           "releasedOn": "2026-11-27",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/735157_200w.jpg",
           "url": "https://www.tcgplayer.com/product/735157/pokemon-japan-m7-aura-seeker-aura-seeker-booster-pack"
+        }
+      ]
+    },
+    "24972": {
+      "name": "MA: Premium Trainer Box MEGA",
+      "abbreviation": "mA",
+      "modifiedOn": "2026-12-07T18:50:10.19",
+      "publishedOn": "2025-08-01",
+      "products": [
+        {
+          "tcgplayerId": 648589,
+          "name": "Premium Trainer Box MEGA",
+          "kind": "collection",
+          "releasedOn": "2025-08-01",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/648589_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/648589/pokemon-japan-ma-premium-trainer-box-mega-premium-trainer-box-mega"
+        },
+        {
+          "tcgplayerId": 737238,
+          "name": "Shaymin",
+          "kind": "other",
+          "releasedOn": "2025-08-01",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737238_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/737238/pokemon-japan-ma-premium-trainer-box-mega-shaymin"
         }
       ]
     }

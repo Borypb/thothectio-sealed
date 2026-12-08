@@ -14,7 +14,7 @@
           "sub": "Foil",
           "usd": 1.86,
           "low": 2.05,
-          "mid": 5
+          "mid": 4.97
         }
       ]
     },
@@ -46,7 +46,7 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 0.18,
+          "usd": 0.17,
           "low": 0.07,
           "mid": 0.2
         }
@@ -65,7 +65,7 @@
           "sub": "Normal",
           "usd": 0.1,
           "low": 0.09,
-          "mid": 0.2
+          "mid": 0.18
         }
       ]
     },
@@ -99,7 +99,7 @@
           "sub": "Normal",
           "usd": 0.12,
           "low": 0.05,
-          "mid": 0.18
+          "mid": 0.15
         }
       ]
     },
@@ -148,9 +148,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 0.39,
+          "usd": 0.19,
           "low": 0.03,
-          "mid": 0.49
+          "mid": 0.47
         }
       ]
     },
@@ -167,7 +167,7 @@
           "sub": "Normal",
           "usd": 0.11,
           "low": 0.05,
-          "mid": 0.15
+          "mid": 0.14
         }
       ]
     },
@@ -250,7 +250,7 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 3.47,
+          "usd": 3.43,
           "low": 2.95,
           "mid": 4.11
         }
@@ -288,7 +288,7 @@
           "sub": "Foil",
           "usd": 0.39,
           "low": 0.34,
-          "mid": 0.94
+          "mid": 0.95
         }
       ]
     },
@@ -304,9 +304,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 0.88,
+          "usd": 0.95,
           "low": 0.5,
-          "mid": 1.67
+          "mid": 1.68
         }
       ]
     },
@@ -322,7 +322,7 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 0.54,
+          "usd": 0.53,
           "low": 0.25,
           "mid": 1
         }
@@ -340,9 +340,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 0.64,
+          "usd": 0.62,
           "low": 0.25,
-          "mid": 1.1
+          "mid": 1.07
         }
       ]
     },
@@ -378,7 +378,7 @@
           "sub": "Foil",
           "usd": 0.31,
           "low": 0.15,
-          "mid": 0.58
+          "mid": 0.66
         }
       ]
     },
@@ -413,8 +413,8 @@
         {
           "sub": "Foil",
           "usd": 39,
-          "low": 10,
-          "mid": 35
+          "low": 8.01,
+          "mid": 24.76
         }
       ]
     },
@@ -427,8 +427,15 @@
       "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/701631_200w.jpg",
       "url": "https://www.tcgplayer.com/product/701631/digimon-card-game-starter-deck-23-beatbreak-armalizamon-regionals-26-27-season-2-champion",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 200,
+          "low": 200,
+          "mid": 200
+        }
+      ]
     }
   ],
-  "pricesAt": "2026-12-07"
+  "pricesAt": "2026-12-08"
 }

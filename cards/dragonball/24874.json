@@ -85,8 +85,8 @@
         {
           "sub": "Normal",
           "usd": 4.9,
-          "low": 10,
-          "mid": 10.05
+          "low": 4.9,
+          "mid": 10
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716238_200w.jpg"
@@ -158,7 +158,7 @@
           "sub": "Normal",
           "usd": 2.5,
           "low": 2,
-          "mid": 2.5
+          "mid": 2.75
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716242_200w.jpg"
@@ -171,7 +171,14 @@
       "type": "Battle",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/709954_200w.jpg",
       "url": "https://www.tcgplayer.com/product/716243/dragon-ball-super-fusion-world-brightness-of-hope-release-event-cards-son-gohan-adolescence-fb11-015",
-      "prices": [],
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.71,
+          "low": 3.71,
+          "mid": 3.71
+        }
+      ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716243_200w.jpg"
     },
     {
@@ -223,7 +230,7 @@
           "sub": "Normal",
           "usd": 3.25,
           "low": 3.01,
-          "mid": 3.5
+          "mid": 3.51
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716246_200w.jpg"
@@ -241,7 +248,7 @@
           "sub": "Normal",
           "usd": 1.3,
           "low": 1,
-          "mid": 2.49
+          "mid": 2.5
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716247_200w.jpg"
@@ -312,7 +319,7 @@
         {
           "sub": "Normal",
           "usd": 2.51,
-          "low": 3.01,
+          "low": 2.51,
           "mid": 3.49
         }
       ],
@@ -385,7 +392,7 @@
           "sub": "Normal",
           "usd": 1.67,
           "low": 1,
-          "mid": 2.75
+          "mid": 2.98
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716255_200w.jpg"
@@ -421,7 +428,7 @@
           "sub": "Normal",
           "usd": 2.69,
           "low": 2,
-          "mid": 4.29
+          "mid": 3.86
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716257_200w.jpg"
@@ -439,7 +446,7 @@
           "sub": "Normal",
           "usd": 0.83,
           "low": 0.75,
-          "mid": 1.25
+          "mid": 1.38
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716258_200w.jpg"
@@ -547,7 +554,7 @@
           "sub": "Normal",
           "usd": 5,
           "low": 5.5,
-          "mid": 7.52
+          "mid": 7.99
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716264_200w.jpg"
@@ -637,7 +644,7 @@
           "sub": "Normal",
           "usd": 1.95,
           "low": 0.8,
-          "mid": 2.5
+          "mid": 2.51
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716269_200w.jpg"
@@ -655,7 +662,7 @@
           "sub": "Normal",
           "usd": 3.46,
           "low": 3.01,
-          "mid": 3.75
+          "mid": 4.37
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716270_200w.jpg"
@@ -673,7 +680,7 @@
           "sub": "Normal",
           "usd": 1.25,
           "low": 1,
-          "mid": 2.4
+          "mid": 1.95
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716271_200w.jpg"
@@ -691,7 +698,7 @@
           "sub": "Normal",
           "usd": 4.5,
           "low": 4.5,
-          "mid": 5.49
+          "mid": 5.98
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716272_200w.jpg"
@@ -817,7 +824,7 @@
           "sub": "Normal",
           "usd": 2.88,
           "low": 2.75,
-          "mid": 3.84
+          "mid": 4
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716279_200w.jpg"
@@ -853,7 +860,7 @@
           "sub": "Normal",
           "usd": 2.5,
           "low": 2,
-          "mid": 2.75
+          "mid": 3
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716281_200w.jpg"
@@ -907,7 +914,7 @@
           "sub": "Normal",
           "usd": 1,
           "low": 1,
-          "mid": 2.51
+          "mid": 2.5
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716284_200w.jpg"
@@ -997,7 +1004,7 @@
           "sub": "Normal",
           "usd": 4.17,
           "low": 2,
-          "mid": 3.25
+          "mid": 3.01
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716289_200w.jpg"
@@ -1069,7 +1076,7 @@
           "sub": "Normal",
           "usd": 0.5,
           "low": 0.5,
-          "mid": 1.99
+          "mid": 1.49
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716293_200w.jpg"
@@ -1087,7 +1094,7 @@
           "sub": "Normal",
           "usd": 1,
           "low": 1.5,
-          "mid": 2.25
+          "mid": 2.01
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716294_200w.jpg"
@@ -1105,7 +1112,7 @@
           "sub": "Normal",
           "usd": 2.49,
           "low": 1.99,
-          "mid": 2.74
+          "mid": 2.86
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716295_200w.jpg"
@@ -1283,9 +1290,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 3,
+          "usd": 3.26,
           "low": 2,
-          "mid": 3
+          "mid": 3.26
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716305_200w.jpg"
@@ -1321,7 +1328,7 @@
           "sub": "Normal",
           "usd": 1.26,
           "low": 1,
-          "mid": 1.99
+          "mid": 1.74
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716307_200w.jpg"
@@ -1345,5 +1352,5 @@
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/716308_200w.jpg"
     }
   ],
-  "pricesAt": "2026-12-07"
+  "pricesAt": "2026-12-08"
 }

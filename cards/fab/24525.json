@@ -530,7 +530,7 @@
           "sub": "Normal",
           "usd": 2.75,
           "low": 1.75,
-          "mid": 1.95
+          "mid": 1.9
         }
       ]
     },
@@ -1380,7 +1380,7 @@
           "sub": "Normal",
           "usd": 0.36,
           "low": 0.79,
-          "mid": 0.79
+          "mid": 0.85
         }
       ]
     },
@@ -1742,8 +1742,8 @@
         {
           "sub": "Normal",
           "usd": 2.97,
-          "low": 7,
-          "mid": 7.28
+          "low": 8.32,
+          "mid": 8.66
         }
       ]
     },
@@ -1832,7 +1832,7 @@
           "sub": "Normal",
           "usd": 3.16,
           "low": 3.3,
-          "mid": 3.43
+          "mid": 3.3
         }
       ]
     },
@@ -1897,14 +1897,7 @@
       "type": "Defense Reaction",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/676618_200w.jpg",
       "url": "https://www.tcgplayer.com/product/676618/flesh-and-blood-tcg-silver-age-chapter-2-unmovable-red",
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 0.34,
-          "low": 0.15,
-          "mid": 0.15
-        }
-      ]
+      "prices": []
     },
     {
       "id": 676619,
@@ -2349,9 +2342,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 2.61,
+          "usd": 2.82,
           "low": 2.61,
-          "mid": 2.75
+          "mid": 2.61
         }
       ]
     },
@@ -2402,7 +2395,7 @@
           "sub": "Normal",
           "usd": 3.23,
           "low": 2.9,
-          "mid": 3.12
+          "mid": 3
         }
       ]
     },
@@ -2736,7 +2729,7 @@
         {
           "sub": "Normal",
           "usd": 1.32,
-          "low": 0.26,
+          "low": 0.25,
           "mid": 1.32
         }
       ]
@@ -2899,5 +2892,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-07"
+  "pricesAt": "2026-12-08"
 }

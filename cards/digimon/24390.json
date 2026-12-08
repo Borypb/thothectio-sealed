@@ -69,7 +69,7 @@
           "sub": "Normal",
           "usd": 0.61,
           "low": 0.3,
-          "mid": 0.8
+          "mid": 0.79
         }
       ]
     },
@@ -121,7 +121,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.31,
+          "usd": 0.3,
           "low": 0.18,
           "mid": 0.44
         }
@@ -285,7 +285,7 @@
           "sub": "Normal",
           "usd": 0.12,
           "low": 0.01,
-          "mid": 0.25
+          "mid": 0.23
         }
       ]
     },
@@ -357,7 +357,7 @@
           "sub": "Normal",
           "usd": 2,
           "low": 0.5,
-          "mid": 0.5
+          "mid": 1.24
         }
       ]
     },
@@ -373,9 +373,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.25,
+          "usd": 0.27,
           "low": 0.09,
-          "mid": 0.28
+          "mid": 0.29
         }
       ]
     },
@@ -388,14 +388,7 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/549394_200w.jpg",
       "url": "https://www.tcgplayer.com/product/549394/digimon-card-game-digimon-demo-deck-exclusive-cards-tai-kamiya-demo-deck-exclusive",
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 0.59,
-          "low": 0.59,
-          "mid": 0.59
-        }
-      ]
+      "prices": []
     },
     {
       "id": 549395,
@@ -409,7 +402,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.27,
+          "usd": 0.28,
           "low": 0.22,
           "mid": 0.29
         }
@@ -494,7 +487,7 @@
           "sub": "Normal",
           "usd": 0.25,
           "low": 0.21,
-          "mid": 0.25
+          "mid": 0.26
         }
       ]
     },
@@ -618,9 +611,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.43,
+          "usd": 0.38,
           "low": 0.2,
-          "mid": 0.39
+          "mid": 0.35
         }
       ]
     },
@@ -656,7 +649,7 @@
           "sub": "Normal",
           "usd": 0.25,
           "low": 0.2,
-          "mid": 0.34
+          "mid": 0.26
         }
       ]
     },
@@ -710,7 +703,7 @@
           "sub": "Normal",
           "usd": 0.4,
           "low": 0.2,
-          "mid": 0.4
+          "mid": 0.38
         }
       ]
     },
@@ -746,7 +739,7 @@
           "sub": "Normal",
           "usd": 0.25,
           "low": 0.2,
-          "mid": 0.28
+          "mid": 0.25
         }
       ]
     },
@@ -764,7 +757,7 @@
           "sub": "Normal",
           "usd": 0.65,
           "low": 0.2,
-          "mid": 0.69
+          "mid": 0.68
         }
       ]
     },
@@ -782,7 +775,7 @@
           "sub": "Normal",
           "usd": 0.25,
           "low": 0.25,
-          "mid": 0.98
+          "mid": 0.77
         }
       ]
     },
@@ -800,7 +793,7 @@
           "sub": "Normal",
           "usd": 0.59,
           "low": 0.3,
-          "mid": 0.63
+          "mid": 0.6
         }
       ]
     },
@@ -835,8 +828,8 @@
         {
           "sub": "Normal",
           "usd": 2.72,
-          "low": 0.3,
-          "mid": 3.42
+          "low": 0.29,
+          "mid": 3.36
         }
       ]
     },
@@ -852,7 +845,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.36,
+          "usd": 0.37,
           "low": 0.07,
           "mid": 0.62
         }
@@ -890,7 +883,7 @@
           "sub": "Normal",
           "usd": 2.85,
           "low": 2.37,
-          "mid": 4.33
+          "mid": 3.67
         }
       ]
     },
@@ -923,5 +916,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-07"
+  "pricesAt": "2026-12-08"
 }

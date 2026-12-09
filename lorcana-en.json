@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "game": "lorcana",
   "lang": "en",
   "products": [
@@ -1645,6 +1645,18 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/721004_200w.jpg",
       "source": {
         "tcgplayer": 721004
+      }
+    },
+    {
+      "id": "lor-en-tcp732634",
+      "game": "lorcana",
+      "kind": "other",
+      "name": "Moana - Kakamora Leader",
+      "lang": "en",
+      "releasedAt": "2023-07-01",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/732634_200w.jpg",
+      "source": {
+        "tcgplayer": 732634
       }
     },
     {

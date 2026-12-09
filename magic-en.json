@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "game": "magic",
   "lang": "en",
   "products": [
@@ -1519,6 +1519,21 @@
       }
     },
     {
+      "id": "mtg-en-tcp706227",
+      "game": "magic",
+      "kind": "build_battle",
+      "name": "Star Trek - Prerelease Pack",
+      "lang": "en",
+      "setIds": [
+        "mtg-trk"
+      ],
+      "releasedAt": "2026-11-13",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/706227_200w.jpg",
+      "source": {
+        "tcgplayer": 706227
+      }
+    },
+    {
       "id": "mtg-en-tcp709720",
       "game": "magic",
       "kind": "booster",
@@ -1591,21 +1606,6 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/714891_200w.jpg",
       "source": {
         "tcgplayer": 714891
-      }
-    },
-    {
-      "id": "mtg-en-tcp706227",
-      "game": "magic",
-      "kind": "build_battle",
-      "name": "Star Trek - Prerelease Pack",
-      "lang": "en",
-      "setIds": [
-        "mtg-trk"
-      ],
-      "releasedAt": "2026-11-06",
-      "image": "https://tcgplayer-cdn.tcgplayer.com/product/706227_200w.jpg",
-      "source": {
-        "tcgplayer": 706227
       }
     },
     {

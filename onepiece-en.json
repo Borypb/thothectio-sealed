@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "game": "onepiece",
   "lang": "en",
   "products": [
@@ -355,6 +355,21 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/704757_200w.jpg",
       "source": {
         "tcgplayer": 704757
+      }
+    },
+    {
+      "id": "op-en-tcp737871",
+      "game": "onepiece",
+      "kind": "booster",
+      "name": "Special DON!! Card Pack DP-12",
+      "lang": "en",
+      "setIds": [
+        "op-op17"
+      ],
+      "releasedAt": "2026-08-28",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/737871_200w.jpg",
+      "source": {
+        "tcgplayer": 737871
       }
     },
     {

@@ -2,7 +2,7 @@
   "game": "digimon",
   "lang": "en",
   "categoryId": 63,
-  "harvestedAt": "2026-12-08T15:40:53.649Z",
+  "harvestedAt": "2026-12-09T18:02:04.275Z",
   "groups": {
     "2733": {
       "name": "Release Special Booster 1.0",
@@ -3437,7 +3437,7 @@
     "24865": {
       "name": "Ignition of X",
       "abbreviation": "BT27",
-      "modifiedOn": "2026-12-04T15:53:33.853",
+      "modifiedOn": "2026-12-08T14:42:19.253",
       "publishedOn": "2026-12-11",
       "setId": "dgm-g24865",
       "products": [
@@ -3470,185 +3470,17 @@
     "24866": {
       "name": "Ignition of X Release Event Cards",
       "abbreviation": "BT27_RE",
-      "modifiedOn": "2026-12-07T19:32:40.253",
+      "modifiedOn": "2026-12-08T14:41:10.1",
       "publishedOn": "2026-12-11",
       "setId": "dgm-g24866",
       "products": [
         {
-          "tcgplayerId": 735367,
-          "name": "JumboGamemon",
-          "kind": "other",
+          "tcgplayerId": 737878,
+          "name": "Ignition of X Release Event Pack",
+          "kind": "booster",
           "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735367_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735367/digimon-card-game-ignition-of-x-release-event-cards-jumbogamemon"
-        },
-        {
-          "tcgplayerId": 735370,
-          "name": "Liollmon",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735370_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735370/digimon-card-game-ignition-of-x-release-event-cards-liollmon"
-        },
-        {
-          "tcgplayerId": 735371,
-          "name": "LoaderLeomon",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735371_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735371/digimon-card-game-ignition-of-x-release-event-cards-loaderleomon"
-        },
-        {
-          "tcgplayerId": 735372,
-          "name": "ProtoGizmon",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735372_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735372/digimon-card-game-ignition-of-x-release-event-cards-protogizmon"
-        },
-        {
-          "tcgplayerId": 735373,
-          "name": "Gizmon: XT",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735373_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735373/digimon-card-game-ignition-of-x-release-event-cards-gizmon-xt"
-        },
-        {
-          "tcgplayerId": 735376,
-          "name": "Pristimon",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735376_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735376/digimon-card-game-ignition-of-x-release-event-cards-pristimon"
-        },
-        {
-          "tcgplayerId": 735378,
-          "name": "Hisyaryumon",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735378_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735378/digimon-card-game-ignition-of-x-release-event-cards-hisyaryumon"
-        },
-        {
-          "tcgplayerId": 735380,
-          "name": "Keenan Crier",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735380_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735380/digimon-card-game-ignition-of-x-release-event-cards-keenan-crier"
-        },
-        {
-          "tcgplayerId": 735383,
-          "name": "Ravemon // Ame-no-Ohabari",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735383_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735383/digimon-card-game-ignition-of-x-release-event-cards-ravemon-ame-no-ohabari"
-        },
-        {
-          "tcgplayerId": 735387,
-          "name": "Monarchlizamon",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735387_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735387/digimon-card-game-ignition-of-x-release-event-cards-monarchlizamon"
-        },
-        {
-          "tcgplayerId": 735389,
-          "name": "Makoto Kuonji",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735389_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735389/digimon-card-game-ignition-of-x-release-event-cards-makoto-kuonji"
-        },
-        {
-          "tcgplayerId": 735392,
-          "name": "KingChessmon",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735392_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735392/digimon-card-game-ignition-of-x-release-event-cards-kingchessmon"
-        },
-        {
-          "tcgplayerId": 735393,
-          "name": "QueenChessmon",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735393_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735393/digimon-card-game-ignition-of-x-release-event-cards-queenchessmon"
-        },
-        {
-          "tcgplayerId": 735394,
-          "name": "Mamemon (X Antibody)",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735394_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735394/digimon-card-game-ignition-of-x-release-event-cards-mamemon-x-antibody"
-        },
-        {
-          "tcgplayerId": 735395,
-          "name": "PrinceMamemon (X Antibody)",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735395_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735395/digimon-card-game-ignition-of-x-release-event-cards-princemamemon-x-antibody"
-        },
-        {
-          "tcgplayerId": 735397,
-          "name": "Nanami, Kouki, & Ivan",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735397_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735397/digimon-card-game-ignition-of-x-release-event-cards-nanami-kouki-and-ivan"
-        },
-        {
-          "tcgplayerId": 735400,
-          "name": "Quetzalmon",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735400_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735400/digimon-card-game-ignition-of-x-release-event-cards-quetzalmon"
-        },
-        {
-          "tcgplayerId": 735401,
-          "name": "Lotosmon (BT27-055)",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735401_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735401/digimon-card-game-ignition-of-x-release-event-cards-lotosmon-bt27-055"
-        },
-        {
-          "tcgplayerId": 735405,
-          "name": "MachGaogamon",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735405_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735405/digimon-card-game-ignition-of-x-release-event-cards-machgaogamon"
-        },
-        {
-          "tcgplayerId": 735407,
-          "name": "MirageGaogamon // Full Moon Blaster",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735407_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735407/digimon-card-game-ignition-of-x-release-event-cards-miragegaogamon-full-moon-blaster"
-        },
-        {
-          "tcgplayerId": 735410,
-          "name": "Gemmon",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735410_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735410/digimon-card-game-ignition-of-x-release-event-cards-gemmon"
-        },
-        {
-          "tcgplayerId": 735412,
-          "name": "Kanata Hondo",
-          "kind": "other",
-          "releasedOn": "2026-12-11",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/735412_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/735412/digimon-card-game-ignition-of-x-release-event-cards-kanata-hondo"
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737878_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/737878/digimon-card-game-ignition-of-x-release-event-cards-ignition-of-x-release-event-pack"
         }
       ]
     },

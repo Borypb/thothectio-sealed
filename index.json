@@ -1,6 +1,6 @@
 {
-  "version": 89,
-  "updatedAt": "2026-12-08",
+  "version": 90,
+  "updatedAt": "2026-12-09",
   "kinds": {
     "etb": "Coffret Dresseur d'Élite",
     "booster_box": "Display",
@@ -44,8 +44,8 @@
       "files": {
         "en": {
           "file": "onepiece-en.json",
-          "version": 10,
-          "count": 324
+          "version": 11,
+          "count": 325
         }
       }
     },
@@ -53,7 +53,7 @@
       "files": {
         "en": {
           "file": "magic-en.json",
-          "version": 20,
+          "version": 21,
           "count": 3331
         }
       }
@@ -71,8 +71,8 @@
       "files": {
         "en": {
           "file": "lorcana-en.json",
-          "version": 6,
-          "count": 115
+          "version": 7,
+          "count": 116
         }
       }
     },
@@ -80,8 +80,8 @@
       "files": {
         "en": {
           "file": "digimon-en.json",
-          "version": 8,
-          "count": 289
+          "version": 9,
+          "count": 268
         }
       }
     },
@@ -166,67 +166,67 @@
     },
     "onepiece": {
       "file": "prices-onepiece.json",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 411
     },
     "magic": {
       "file": "prices-magic.json",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 3213
     },
     "yugioh": {
       "file": "prices-yugioh.json",
-      "date": "2026-12-08",
-      "count": 955
+      "date": "2026-12-09",
+      "count": 956
     },
     "lorcana": {
       "file": "prices-lorcana.json",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 159
     },
     "digimon": {
       "file": "prices-digimon.json",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 301
     },
     "dragonball": {
       "file": "prices-dragonball.json",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 151
     },
     "riftbound": {
       "file": "prices-riftbound.json",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 78
     },
     "palworld": {
       "file": "prices-palworld.json",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 20
     },
     "cyberpunk": {
       "file": "prices-cyberpunk.json",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 35
     },
     "gundam": {
       "file": "prices-gundam.json",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 107
     },
     "wow": {
       "file": "prices-wow.json",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 24
     },
     "fab": {
       "file": "prices-fab.json",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 217
     },
     "sorcery": {
       "file": "prices-sorcery.json",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 24
     }
   }

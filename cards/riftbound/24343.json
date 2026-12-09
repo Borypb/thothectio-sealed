@@ -13,9 +13,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 72.83,
-          "low": 75.85,
-          "mid": 128.2
+          "usd": 72.52,
+          "low": 76.79,
+          "mid": 139.1
         }
       ]
     },
@@ -30,9 +30,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 3.54,
+          "usd": 3.41,
           "low": 2,
-          "mid": 5
+          "mid": 4.83
         }
       ]
     },
@@ -48,8 +48,8 @@
         {
           "sub": "Foil",
           "usd": 141.17,
-          "low": 52.5,
-          "mid": 152.49
+          "low": 124.89,
+          "mid": 172.45
         }
       ]
     },
@@ -82,8 +82,8 @@
         {
           "sub": "Foil",
           "usd": 105.18,
-          "low": 99.46,
-          "mid": 105.85
+          "low": 99,
+          "mid": 105.68
         }
       ]
     },
@@ -99,8 +99,8 @@
         {
           "sub": "Foil",
           "usd": 58.45,
-          "low": 44.46,
-          "mid": 64.35
+          "low": 45.95,
+          "mid": 64.3
         }
       ]
     },
@@ -116,7 +116,7 @@
         {
           "sub": "Foil",
           "usd": 183.71,
-          "low": 131.99,
+          "low": 131.98,
           "mid": 192.78
         }
       ]
@@ -134,7 +134,7 @@
           "sub": "Foil",
           "usd": 83.28,
           "low": 68.51,
-          "mid": 91.99
+          "mid": 91.25
         }
       ]
     },
@@ -151,7 +151,7 @@
           "sub": "Foil",
           "usd": 103.81,
           "low": 100,
-          "mid": 107.9
+          "mid": 107.71
         }
       ]
     },
@@ -166,9 +166,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 1.74,
+          "usd": 1.75,
           "low": 0.73,
-          "mid": 1.74
+          "mid": 1.75
         }
       ]
     },
@@ -183,9 +183,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 126.52,
-          "low": 70,
-          "mid": 125.52
+          "usd": 123.53,
+          "low": 68.6,
+          "mid": 125
         }
       ]
     },
@@ -202,7 +202,7 @@
           "sub": "Foil",
           "usd": 0.29,
           "low": 0.1,
-          "mid": 0.41
+          "mid": 0.4
         }
       ]
     },
@@ -219,7 +219,7 @@
           "sub": "Foil",
           "usd": 134.52,
           "low": 130,
-          "mid": 196.99
+          "mid": 193.99
         }
       ]
     },
@@ -235,9 +235,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 0.84,
-          "low": 0.7,
-          "mid": 1.11
+          "usd": 0.82,
+          "low": 0.61,
+          "mid": 1
         }
       ]
     },
@@ -249,8 +249,15 @@
       "type": "Legend",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/737234_200w.jpg",
       "url": "https://www.tcgplayer.com/product/737234/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-akali-rogue-assassin",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 35.12,
+          "low": 28,
+          "mid": 36.73
+        }
+      ]
     }
   ],
-  "pricesAt": "2026-12-08"
+  "pricesAt": "2026-12-09"
 }

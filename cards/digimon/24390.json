@@ -123,7 +123,7 @@
           "sub": "Normal",
           "usd": 0.3,
           "low": 0.18,
-          "mid": 0.44
+          "mid": 0.4
         }
       ]
     },
@@ -229,7 +229,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.1,
+          "usd": 0.09,
           "low": 0.05,
           "mid": 0.25
         }
@@ -265,7 +265,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.14,
+          "usd": 0.13,
           "low": 0.06,
           "mid": 0.25
         }
@@ -283,7 +283,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.12,
+          "usd": 0.11,
           "low": 0.01,
           "mid": 0.23
         }
@@ -357,7 +357,7 @@
           "sub": "Normal",
           "usd": 2,
           "low": 0.5,
-          "mid": 1.24
+          "mid": 1.81
         }
       ]
     },
@@ -373,7 +373,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.27,
+          "usd": 0.25,
           "low": 0.09,
           "mid": 0.29
         }
@@ -388,7 +388,14 @@
       "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/549394_200w.jpg",
       "url": "https://www.tcgplayer.com/product/549394/digimon-card-game-digimon-demo-deck-exclusive-cards-tai-kamiya-demo-deck-exclusive",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 2.07,
+          "low": 2.07,
+          "mid": 2.07
+        }
+      ]
     },
     {
       "id": 549395,
@@ -593,8 +600,8 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.8,
-          "low": 0.78,
+          "usd": 0.81,
+          "low": 0.73,
           "mid": 0.83
         }
       ]
@@ -719,9 +726,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.28,
+          "usd": 0.4,
           "low": 0.24,
-          "mid": 0.35
+          "mid": 0.39
         }
       ]
     },
@@ -845,7 +852,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.37,
+          "usd": 0.39,
           "low": 0.07,
           "mid": 0.62
         }
@@ -916,5 +923,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-08"
+  "pricesAt": "2026-12-09"
 }

@@ -13,8 +13,8 @@
       "prices": [
         {
           "sub": "Holofoil",
-          "usd": 8.9,
-          "low": 7.4,
+          "usd": 8.94,
+          "low": 7,
           "mid": 10
         }
       ]
@@ -68,8 +68,8 @@
         {
           "sub": "Holofoil",
           "usd": 6.01,
-          "low": 6.01,
-          "mid": 8.95
+          "low": 4,
+          "mid": 8.9
         }
       ]
     },
@@ -103,12 +103,12 @@
       "prices": [
         {
           "sub": "Holofoil",
-          "usd": 46.65,
+          "usd": 46.64,
           "low": 45,
           "mid": 57
         }
       ]
     }
   ],
-  "pricesAt": "2026-12-08"
+  "pricesAt": "2026-12-09"
 }

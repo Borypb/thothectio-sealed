@@ -14,7 +14,7 @@
           "sub": "Rainbow Foil",
           "usd": 2.73,
           "low": 2.62,
-          "mid": 2.79
+          "mid": 2.82
         }
       ]
     },
@@ -115,9 +115,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.3,
+          "usd": 0.28,
           "low": 0.2,
-          "mid": 0.3
+          "mid": 0.28
         }
       ]
     },
@@ -284,14 +284,7 @@
       "type": "Action",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/577246_200w.jpg",
       "url": "https://www.tcgplayer.com/product/577246/flesh-and-blood-tcg-blitz-deck-rosetta-oscilio-glyph-overlay-red",
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 0.23,
-          "low": 0.35,
-          "mid": 0.35
-        }
-      ]
+      "prices": []
     },
     {
       "id": 577247,
@@ -414,7 +407,7 @@
           "sub": "Normal",
           "usd": 0.3,
           "low": 0.15,
-          "mid": 30.17
+          "mid": 0.15
         }
       ]
     },
@@ -504,5 +497,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-08"
+  "pricesAt": "2026-12-09"
 }

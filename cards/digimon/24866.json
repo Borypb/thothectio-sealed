@@ -2,23 +2,133 @@
   "groupId": 24866,
   "cards": [
     {
+      "id": 735367,
+      "name": "JumboGamemon",
+      "number": "BT27-031 R",
+      "rarity": "Rare",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/724629_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735367/digimon-card-game-ignition-of-x-release-event-cards-jumbogamemon",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735367_200w.jpg"
+    },
+    {
       "id": 735368,
       "name": "Chiropmon",
       "number": "BT27-073 U",
       "rarity": "Uncommon",
+      "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/724634_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735368/digimon-card-game-ignition-of-x-release-event-cards-chiropmon",
-      "prices": [],
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 4.99,
+          "low": 3.73,
+          "mid": 4.99
+        }
+      ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735368_200w.jpg"
+    },
+    {
+      "id": 735369,
+      "name": "ScourgeChiropmon",
+      "number": "BT27-080 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/724637_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735369/digimon-card-game-ignition-of-x-release-event-cards-scourgechiropmon",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 4.99,
+          "low": 3.73,
+          "mid": 4.99
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735369_200w.jpg"
+    },
+    {
+      "id": 735370,
+      "name": "Liollmon",
+      "number": "BT27-045 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/724669_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735370/digimon-card-game-ignition-of-x-release-event-cards-liollmon",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 4.99,
+          "low": 3.73,
+          "mid": 4.99
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735370_200w.jpg"
+    },
+    {
+      "id": 735371,
+      "name": "LoaderLeomon",
+      "number": "BT27-051 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/724671_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735371/digimon-card-game-ignition-of-x-release-event-cards-loaderleomon",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 5,
+          "low": 4.99,
+          "mid": 5
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735371_200w.jpg"
+    },
+    {
+      "id": 735372,
+      "name": "ProtoGizmon",
+      "number": "BT27-075 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/724672_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735372/digimon-card-game-ignition-of-x-release-event-cards-protogizmon",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735372_200w.jpg"
+    },
+    {
+      "id": 735373,
+      "name": "Gizmon: XT",
+      "number": "BT27-079 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/724674_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735373/digimon-card-game-ignition-of-x-release-event-cards-gizmon-xt",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 4.37,
+          "low": 3.73,
+          "mid": 4.37
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735373_200w.jpg"
     },
     {
       "id": 735374,
       "name": "Akihiro Kurata",
       "number": "BT27-098 U",
       "rarity": "Uncommon",
+      "type": "Tamer",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725243_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735374/digimon-card-game-ignition-of-x-release-event-cards-akihiro-kurata",
-      "prices": [],
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 5,
+          "low": 4.99,
+          "mid": 5
+        }
+      ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735374_200w.jpg"
     },
     {
@@ -26,10 +136,93 @@
       "name": "Etemon",
       "number": "BT27-040 U",
       "rarity": "Uncommon",
+      "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725253_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735375/digimon-card-game-ignition-of-x-release-event-cards-etemon",
-      "prices": [],
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 10.11,
+          "low": 10,
+          "mid": 10.11
+        }
+      ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735375_200w.jpg"
+    },
+    {
+      "id": 735376,
+      "name": "Pristimon",
+      "number": "BT27-056 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/725870_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735376/digimon-card-game-ignition-of-x-release-event-cards-pristimon",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 4.99,
+          "low": 3.73,
+          "mid": 4.99
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735376_200w.jpg"
+    },
+    {
+      "id": 735377,
+      "name": "Ryudamon",
+      "number": "BT27-008 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/725875_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735377/digimon-card-game-ignition-of-x-release-event-cards-ryudamon",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 7.99,
+          "low": 6.73,
+          "mid": 7.99
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735377_200w.jpg"
+    },
+    {
+      "id": 735378,
+      "name": "Hisyaryumon",
+      "number": "BT27-013 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/725877_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735378/digimon-card-game-ignition-of-x-release-event-cards-hisyaryumon",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 8.11,
+          "low": 8,
+          "mid": 8.11
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735378_200w.jpg"
+    },
+    {
+      "id": 735379,
+      "name": "Yuji Musya",
+      "number": "BT27-087 R",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/725891_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735379/digimon-card-game-ignition-of-x-release-event-cards-yuji-musya",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735379_200w.jpg"
+    },
+    {
+      "id": 735380,
+      "name": "Keenan Crier",
+      "number": "BT27-096 R",
+      "rarity": "Rare",
+      "type": "Tamer",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/725895_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735380/digimon-card-game-ignition-of-x-release-event-cards-keenan-crier",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735380_200w.jpg"
     },
     {
       "id": 735381,
@@ -46,30 +239,130 @@
       "name": "Crowmon",
       "number": "BT27-081 U",
       "rarity": "Uncommon",
+      "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725901_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735382/digimon-card-game-ignition-of-x-release-event-cards-crowmon",
-      "prices": [],
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 10.11,
+          "low": 10,
+          "mid": 10.11
+        }
+      ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735382_200w.jpg"
+    },
+    {
+      "id": 735383,
+      "name": "Ravemon // Ame-no-Ohabari",
+      "number": "BT27-083 R",
+      "rarity": "Rare",
+      "type": "Digimon/Option",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/725902_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735383/digimon-card-game-ignition-of-x-release-event-cards-ravemon-ame-no-ohabari",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735383_200w.jpg"
     },
     {
       "id": 735384,
       "name": "BishopChessmon",
       "number": "BT27-041 U",
       "rarity": "Uncommon",
+      "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/725908_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735384/digimon-card-game-ignition-of-x-release-event-cards-bishopchessmon",
-      "prices": [],
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 10.11,
+          "low": 10,
+          "mid": 10.11
+        }
+      ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735384_200w.jpg"
+    },
+    {
+      "id": 735385,
+      "name": "Tomoro Tenma",
+      "number": "BT27-091 U",
+      "rarity": "Uncommon",
+      "type": "Tamer",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/726151_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735385/digimon-card-game-ignition-of-x-release-event-cards-tomoro-tenma",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 20,
+          "low": 20,
+          "mid": 20
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735385_200w.jpg"
     },
     {
       "id": 735386,
       "name": "Gekkomon",
       "number": "BT27-044 U",
       "rarity": "Uncommon",
+      "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/726153_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735386/digimon-card-game-ignition-of-x-release-event-cards-gekkomon",
-      "prices": [],
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 20.11,
+          "low": 20,
+          "mid": 20.11
+        }
+      ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735386_200w.jpg"
+    },
+    {
+      "id": 735387,
+      "name": "Monarchlizamon",
+      "number": "BT27-050 R",
+      "rarity": "Rare",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/726156_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735387/digimon-card-game-ignition-of-x-release-event-cards-monarchlizamon",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735387_200w.jpg"
+    },
+    {
+      "id": 735388,
+      "name": "Reina Sakuya",
+      "number": "BT27-094 U",
+      "rarity": "Uncommon",
+      "type": "Tamer",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/726818_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735388/digimon-card-game-ignition-of-x-release-event-cards-reina-sakuya",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 5,
+          "low": 4.99,
+          "mid": 5
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735388_200w.jpg"
+    },
+    {
+      "id": 735389,
+      "name": "Makoto Kuonji",
+      "number": "BT27-097 U",
+      "rarity": "Uncommon",
+      "type": "Tamer",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/726819_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735389/digimon-card-game-ignition-of-x-release-event-cards-makoto-kuonji",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 5,
+          "low": 4.99,
+          "mid": 5
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735389_200w.jpg"
     },
     {
       "id": 735390,
@@ -80,6 +373,179 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/735390_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735390/digimon-card-game-ignition-of-x-release-event-cards-dracomon-x-antibody",
       "prices": []
+    },
+    {
+      "id": 735391,
+      "name": "RookChessmon",
+      "number": "BT27-066 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/728475_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735391/digimon-card-game-ignition-of-x-release-event-cards-rookchessmon",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 10,
+          "low": 10,
+          "mid": 10
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735391_200w.jpg"
+    },
+    {
+      "id": 735392,
+      "name": "KingChessmon",
+      "number": "BT27-042 R",
+      "rarity": "Rare",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/728477_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735392/digimon-card-game-ignition-of-x-release-event-cards-kingchessmon",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735392_200w.jpg"
+    },
+    {
+      "id": 735393,
+      "name": "QueenChessmon",
+      "number": "BT27-069 R",
+      "rarity": "Rare",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/728479_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735393/digimon-card-game-ignition-of-x-release-event-cards-queenchessmon",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735393_200w.jpg"
+    },
+    {
+      "id": 735394,
+      "name": "Mamemon",
+      "label": "X Antibody",
+      "number": "BT27-065 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735394_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735394/digimon-card-game-ignition-of-x-release-event-cards-mamemon-x-antibody",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 6,
+          "low": 7.49,
+          "mid": 7.49
+        }
+      ]
+    },
+    {
+      "id": 735395,
+      "name": "PrinceMamemon",
+      "label": "X Antibody",
+      "number": "BT27-072 R",
+      "rarity": "Rare",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735395_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735395/digimon-card-game-ignition-of-x-release-event-cards-princemamemon-x-antibody",
+      "prices": []
+    },
+    {
+      "id": 735396,
+      "name": "Spencer Damon",
+      "number": "BT27-090 U",
+      "rarity": "Uncommon",
+      "type": "Tamer",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/729901_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735396/digimon-card-game-ignition-of-x-release-event-cards-spencer-damon",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 20,
+          "low": 20,
+          "mid": 20
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735396_200w.jpg"
+    },
+    {
+      "id": 735397,
+      "name": "Nanami, Kouki, & Ivan",
+      "number": "BT27-092 R",
+      "rarity": "Rare",
+      "type": "Tamer",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/729936_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735397/digimon-card-game-ignition-of-x-release-event-cards-nanami-kouki-and-ivan",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735397_200w.jpg"
+    },
+    {
+      "id": 735398,
+      "name": "Stegomon",
+      "number": "BT27-048 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/729939_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735398/digimon-card-game-ignition-of-x-release-event-cards-stegomon",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 3.73,
+          "low": 3,
+          "mid": 3.73
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735398_200w.jpg"
+    },
+    {
+      "id": 735399,
+      "name": "Spinomon",
+      "number": "BT27-017 R",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/729940_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735399/digimon-card-game-ignition-of-x-release-event-cards-spinomon",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735399_200w.jpg"
+    },
+    {
+      "id": 735400,
+      "name": "Quetzalmon",
+      "number": "BT27-038 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/729941_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735400/digimon-card-game-ignition-of-x-release-event-cards-quetzalmon",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 4.99,
+          "low": 3.73,
+          "mid": 4.99
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735400_200w.jpg"
+    },
+    {
+      "id": 735401,
+      "name": "Lotosmon",
+      "label": "BT27-055",
+      "number": "BT27-055 R",
+      "rarity": "Rare",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/735401_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735401/digimon-card-game-ignition-of-x-release-event-cards-lotosmon-bt27-055",
+      "prices": []
+    },
+    {
+      "id": 735402,
+      "name": "Thunderbirdmon",
+      "number": "BT27-026 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/729943_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735402/digimon-card-game-ignition-of-x-release-event-cards-thunderbirdmon",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 4.36,
+          "low": 3.65,
+          "mid": 4.36
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735402_200w.jpg"
     },
     {
       "id": 735403,
@@ -96,21 +562,154 @@
       "name": "Gaomon",
       "number": "BT27-019 U",
       "rarity": "Uncommon",
+      "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/731797_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735404/digimon-card-game-ignition-of-x-release-event-cards-gaomon",
-      "prices": [],
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 10.11,
+          "low": 10,
+          "mid": 10.11
+        }
+      ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735404_200w.jpg"
+    },
+    {
+      "id": 735405,
+      "name": "MachGaogamon",
+      "number": "BT27-030 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/731800_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735405/digimon-card-game-ignition-of-x-release-event-cards-machgaogamon",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 10,
+          "low": 10,
+          "mid": 10
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735405_200w.jpg"
+    },
+    {
+      "id": 735406,
+      "name": "Thomas H. Norstein",
+      "number": "BT27-089 R",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/731801_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735406/digimon-card-game-ignition-of-x-release-event-cards-thomas-h-norstein",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735406_200w.jpg"
+    },
+    {
+      "id": 735407,
+      "name": "MirageGaogamon // Full Moon Blaster",
+      "number": "BT27-032 R",
+      "rarity": "Rare",
+      "type": "Digimon/Option",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/731802_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735407/digimon-card-game-ignition-of-x-release-event-cards-miragegaogamon-full-moon-blaster",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735407_200w.jpg"
     },
     {
       "id": 735408,
       "name": "Andromon",
       "number": "BT27-063 U",
       "rarity": "Uncommon",
+      "type": "Digimon",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/733288_200w.jpg",
       "url": "https://www.tcgplayer.com/product/735408/digimon-card-game-ignition-of-x-release-event-cards-andromon",
-      "prices": [],
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 4.36,
+          "low": 3,
+          "mid": 4.36
+        }
+      ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735408_200w.jpg"
+    },
+    {
+      "id": 735409,
+      "name": "Valner Dragnogh",
+      "number": "BT27-088 R",
+      "rarity": "Rare",
+      "type": "Tamer",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/734591_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735409/digimon-card-game-ignition-of-x-release-event-cards-valner-dragnogh",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 19.99,
+          "low": 19.99,
+          "mid": 19.99
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735409_200w.jpg"
+    },
+    {
+      "id": 735410,
+      "name": "Gemmon",
+      "number": "BT27-006 R",
+      "rarity": "Rare",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/734592_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735410/digimon-card-game-ignition-of-x-release-event-cards-gemmon",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735410_200w.jpg"
+    },
+    {
+      "id": 735411,
+      "name": "Reptilimon",
+      "number": "BT27-014 R",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/734594_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735411/digimon-card-game-ignition-of-x-release-event-cards-reptilimon",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735411_200w.jpg"
+    },
+    {
+      "id": 735412,
+      "name": "Kanata Hondo",
+      "number": "BT27-086 R",
+      "rarity": "Rare",
+      "type": "Tamer",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/734595_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735412/digimon-card-game-ignition-of-x-release-event-cards-kanata-hondo",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735412_200w.jpg"
+    },
+    {
+      "id": 735413,
+      "name": "Renamon",
+      "number": "BT27-022 U",
+      "rarity": "Uncommon",
+      "type": "Digimon",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/734598_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735413/digimon-card-game-ignition-of-x-release-event-cards-renamon",
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 20,
+          "low": 18.73,
+          "mid": 20
+        }
+      ],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735413_200w.jpg"
+    },
+    {
+      "id": 735414,
+      "name": "Sekkamon",
+      "number": "BT27-029 R",
+      "rarity": "Rare",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/734600_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/735414/digimon-card-game-ignition-of-x-release-event-cards-sekkamon",
+      "prices": [],
+      "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/735414_200w.jpg"
     }
   ],
-  "pricesAt": "2026-12-08"
+  "pricesAt": "2026-12-09"
 }

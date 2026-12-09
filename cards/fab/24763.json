@@ -31,7 +31,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.59,
           "low": 0.34,
-          "mid": 1.82
+          "mid": 2.06
         }
       ]
     },
@@ -290,7 +290,7 @@
           "sub": "Normal",
           "usd": 0.5,
           "low": 0.24,
-          "mid": 0.25
+          "mid": 0.28
         }
       ]
     },
@@ -391,8 +391,8 @@
         {
           "sub": "Normal",
           "usd": 0.67,
-          "low": 1,
-          "mid": 1.1
+          "low": 1.2,
+          "mid": 1.2
         }
       ]
     },
@@ -508,8 +508,15 @@
       "type": "Token",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/716151_200w.jpg",
       "url": "https://www.tcgplayer.com/product/716151/flesh-and-blood-tcg-armory-deck-malice-gate-to-iarathael",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 1.3,
+          "low": 1.36,
+          "mid": 1.36
+        }
+      ]
     }
   ],
-  "pricesAt": "2026-12-08"
+  "pricesAt": "2026-12-09"
 }

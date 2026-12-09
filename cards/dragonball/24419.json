@@ -391,8 +391,8 @@
         {
           "sub": "Normal",
           "usd": 1.42,
-          "low": 0.9,
-          "mid": 1.46
+          "low": 1.1,
+          "mid": 1.56
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/651227_200w.jpg"
@@ -716,7 +716,7 @@
           "sub": "Normal",
           "usd": 0.63,
           "low": 0.5,
-          "mid": 0.84
+          "mid": 0.68
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/651245_200w.jpg"
@@ -1092,7 +1092,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.56,
+          "usd": 0.6,
           "low": 0.2,
           "mid": 1.2
         }
@@ -1111,7 +1111,7 @@
         {
           "sub": "Normal",
           "usd": 0.26,
-          "low": 0.22,
+          "low": 0.21,
           "mid": 0.5
         }
       ],
@@ -1130,7 +1130,7 @@
           "sub": "Normal",
           "usd": 0.71,
           "low": 0.25,
-          "mid": 0.76
+          "mid": 0.73
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/651268_200w.jpg"
@@ -1165,8 +1165,8 @@
         {
           "sub": "Normal",
           "usd": 19.22,
-          "low": 16.99,
-          "mid": 25
+          "low": 16.78,
+          "mid": 22.76
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/651270_200w.jpg"
@@ -1202,7 +1202,7 @@
           "sub": "Normal",
           "usd": 0.37,
           "low": 0.19,
-          "mid": 1
+          "mid": 0.5
         }
       ],
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/651272_200w.jpg"
@@ -1262,5 +1262,5 @@
       "sourceImage": "https://tcgplayer-cdn.tcgplayer.com/product/651275_200w.jpg"
     }
   ],
-  "pricesAt": "2026-12-08"
+  "pricesAt": "2026-12-09"
 }

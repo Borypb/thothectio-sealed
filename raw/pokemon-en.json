@@ -2,7 +2,7 @@
   "game": "pokemon",
   "lang": "en",
   "categoryId": 3,
-  "harvestedAt": "2026-12-08T14:56:27.312Z",
+  "harvestedAt": "2026-12-09T17:24:52.870Z",
   "groups": {
     "604": {
       "name": "Base Set",
@@ -2037,7 +2037,7 @@
     "1407": {
       "name": "Black and White Promos",
       "abbreviation": "PR",
-      "modifiedOn": "2026-11-13T21:30:09.257",
+      "modifiedOn": "2026-12-08T17:25:03.11",
       "publishedOn": "2011-04-25",
       "setCode": "bwp",
       "products": []
@@ -8131,7 +8131,7 @@
     "2374": {
       "name": "Miscellaneous Cards & Products",
       "abbreviation": "MCAP",
-      "modifiedOn": "2026-12-03T20:20:33.163",
+      "modifiedOn": "2026-12-07T21:09:06.327",
       "products": [
         {
           "tcgplayerId": 179376,
@@ -15603,7 +15603,7 @@
     "2867": {
       "name": "Celebrations",
       "abbreviation": "CEL",
-      "modifiedOn": "2026-12-04T17:50:46.533",
+      "modifiedOn": "2026-12-08T16:47:29.54",
       "publishedOn": "2021-10-08",
       "setCode": "cel25",
       "products": [
@@ -18491,7 +18491,7 @@
     "23237": {
       "name": "SV: Scarlet & Violet 151",
       "abbreviation": "MEW",
-      "modifiedOn": "2026-11-23T18:42:11.897",
+      "modifiedOn": "2026-12-08T16:06:29.97",
       "publishedOn": "2023-09-22",
       "setCode": "sv03.5",
       "products": [
@@ -19776,7 +19776,7 @@
     "23529": {
       "name": "SV: Shrouded Fable",
       "abbreviation": "SFA",
-      "modifiedOn": "2026-09-23T01:00:48.55",
+      "modifiedOn": "2026-12-08T13:59:38.003",
       "publishedOn": "2024-08-02",
       "setCode": "sv06.5",
       "products": [
@@ -19839,18 +19839,10 @@
         {
           "tcgplayerId": 553008,
           "name": "Shrouded Fable Mini Tin Display",
-          "kind": "mini_tin",
+          "kind": "case",
           "releasedOn": "2024-08-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/553008_200w.jpg",
           "url": "https://www.tcgplayer.com/product/553008/pokemon-sv-shrouded-fable-shrouded-fable-mini-tin-display"
-        },
-        {
-          "tcgplayerId": 553009,
-          "name": "Shrouded Fable Mini Tin [Set of 5]",
-          "kind": "mini_tin",
-          "releasedOn": "2024-08-02",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/553009_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/553009/pokemon-sv-shrouded-fable-shrouded-fable-mini-tin-set-of-5"
         },
         {
           "tcgplayerId": 553010,
@@ -19903,7 +19895,7 @@
         {
           "tcgplayerId": 553075,
           "name": "Shrouded Fable Special Illustration Collection Case",
-          "kind": "collection",
+          "kind": "case",
           "releasedOn": "2024-08-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/553075_200w.jpg",
           "url": "https://www.tcgplayer.com/product/553075/pokemon-sv-shrouded-fable-shrouded-fable-special-illustration-collection-case"
@@ -19911,7 +19903,7 @@
         {
           "tcgplayerId": 553094,
           "name": "Kingambit Illustration Collection Case",
-          "kind": "collection",
+          "kind": "case",
           "releasedOn": "2024-08-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/553094_200w.jpg",
           "url": "https://www.tcgplayer.com/product/553094/pokemon-sv-shrouded-fable-kingambit-illustration-collection-case"
@@ -19935,7 +19927,7 @@
         {
           "tcgplayerId": 618355,
           "name": "Shrouded Fable Booster Bundle Display",
-          "kind": "bundle",
+          "kind": "case",
           "releasedOn": "2024-08-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/618355_200w.jpg",
           "url": "https://www.tcgplayer.com/product/618355/pokemon-sv-shrouded-fable-shrouded-fable-booster-bundle-display"
@@ -19959,7 +19951,7 @@
         {
           "tcgplayerId": 665643,
           "name": "Shrouded Fable 3 Pack Blister Case",
-          "kind": "blister",
+          "kind": "case",
           "releasedOn": "2024-08-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/665643_200w.jpg",
           "url": "https://www.tcgplayer.com/product/665643/pokemon-sv-shrouded-fable-shrouded-fable-3-pack-blister-case"
@@ -20748,7 +20740,7 @@
     "24073": {
       "name": "SV09: Journey Together",
       "abbreviation": "JTG",
-      "modifiedOn": "2026-12-03T16:12:00.733",
+      "modifiedOn": "2026-12-07T21:37:46.967",
       "publishedOn": "2025-03-28",
       "setCode": "sv09",
       "products": [

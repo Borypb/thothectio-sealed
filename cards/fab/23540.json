@@ -31,8 +31,8 @@
         {
           "sub": "Cold Foil",
           "usd": 41.78,
-          "low": 33.9,
-          "mid": 40.89
+          "low": 33,
+          "mid": 40
         }
       ]
     },
@@ -55,7 +55,7 @@
           "sub": "Normal",
           "usd": 0.86,
           "low": 0.46,
-          "mid": 1.88
+          "mid": 1.97
         }
       ]
     },
@@ -78,7 +78,7 @@
           "sub": "Rainbow Foil",
           "usd": 1.09,
           "low": 0.47,
-          "mid": 1.25
+          "mid": 1.29
         }
       ]
     },
@@ -95,7 +95,7 @@
           "sub": "Normal",
           "usd": 0.26,
           "low": 0.1,
-          "mid": 0.48
+          "mid": 0.49
         }
       ]
     },
@@ -151,14 +151,14 @@
         {
           "sub": "Rainbow Foil",
           "usd": 3.34,
-          "low": 1.1,
+          "low": 1.05,
           "mid": 3.78
         },
         {
           "sub": "Normal",
           "usd": 1.05,
           "low": 0.31,
-          "mid": 1.59
+          "mid": 2.39
         }
       ]
     },
@@ -214,8 +214,8 @@
         {
           "sub": "Normal",
           "usd": 3.03,
-          "low": 0.53,
-          "mid": 3.08
+          "low": 0.51,
+          "mid": 3.03
         },
         {
           "sub": "Rainbow Foil",
@@ -236,15 +236,15 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.27,
+          "usd": 0.25,
           "low": 0.08,
           "mid": 0.28
         },
         {
           "sub": "Rainbow Foil",
-          "usd": 0.62,
+          "usd": 0.65,
           "low": 0.2,
-          "mid": 0.64
+          "mid": 0.65
         }
       ]
     },
@@ -314,7 +314,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.23,
           "low": 0.2,
-          "mid": 0.37
+          "mid": 0.4
         }
       ]
     },
@@ -332,7 +332,7 @@
           "sub": "Normal",
           "usd": 0.1,
           "low": 0.05,
-          "mid": 0.24
+          "mid": 0.25
         },
         {
           "sub": "Rainbow Foil",
@@ -385,7 +385,7 @@
           "sub": "Normal",
           "usd": 4.48,
           "low": 4.03,
-          "mid": 7.4
+          "mid": 7.59
         }
       ]
     },
@@ -403,7 +403,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.36,
           "low": 0.1,
-          "mid": 0.37
+          "mid": 0.38
         },
         {
           "sub": "Normal",
@@ -451,7 +451,7 @@
           "sub": "Normal",
           "usd": 0.15,
           "low": 0.02,
-          "mid": 0.21
+          "mid": 0.22
         },
         {
           "sub": "Rainbow Foil",
@@ -542,7 +542,7 @@
       "prices": [
         {
           "sub": "Cold Foil",
-          "usd": 100.67,
+          "usd": 101.73,
           "low": 48.68,
           "mid": 62
         }
@@ -665,7 +665,7 @@
           "sub": "Normal",
           "usd": 0.13,
           "low": 0.03,
-          "mid": 0.2
+          "mid": 0.21
         }
       ]
     },
@@ -714,13 +714,13 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 7.96,
-          "low": 7.35,
+          "usd": 8.09,
+          "low": 7.42,
           "mid": 10
         },
         {
           "sub": "Rainbow Foil",
-          "usd": 11.07,
+          "usd": 11.02,
           "low": 9,
           "mid": 11.98
         }
@@ -737,15 +737,15 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 32.24,
-          "low": 32.31,
+          "usd": 32.42,
+          "low": 32.55,
           "mid": 37.18
         },
         {
           "sub": "Cold Foil",
           "usd": 48.99,
-          "low": 41.68,
-          "mid": 48.71
+          "low": 41.99,
+          "mid": 48.85
         }
       ]
     },
@@ -837,9 +837,9 @@
         },
         {
           "sub": "Rainbow Foil",
-          "usd": 0.24,
+          "usd": 0.25,
           "low": 0.05,
-          "mid": 0.24
+          "mid": 0.25
         }
       ]
     },
@@ -915,7 +915,7 @@
           "sub": "Normal",
           "usd": 0.18,
           "low": 0.03,
-          "mid": 0.21
+          "mid": 0.2
         }
       ]
     },
@@ -951,7 +951,7 @@
           "sub": "Cold Foil",
           "usd": 89.24,
           "low": 154,
-          "mid": 154.92
+          "mid": 154.9
         }
       ]
     },
@@ -968,7 +968,7 @@
           "sub": "Normal",
           "usd": 0.19,
           "low": 0.03,
-          "mid": 0.2
+          "mid": 0.22
         }
       ]
     },
@@ -1093,7 +1093,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.21,
+          "usd": 0.22,
           "low": 0.05,
           "mid": 0.21
         }
@@ -1112,7 +1112,7 @@
           "sub": "Normal",
           "usd": 0.15,
           "low": 0.05,
-          "mid": 0.22
+          "mid": 0.25
         }
       ]
     },
@@ -1130,7 +1130,7 @@
           "sub": "Normal",
           "usd": 0.11,
           "low": 0.03,
-          "mid": 0.22
+          "mid": 0.23
         },
         {
           "sub": "Rainbow Foil",
@@ -1202,7 +1202,7 @@
           "sub": "Rainbow Foil",
           "usd": 2.88,
           "low": 2.3,
-          "mid": 2.89
+          "mid": 2.88
         },
         {
           "sub": "Normal",
@@ -1280,7 +1280,7 @@
           "sub": "Normal",
           "usd": 0.37,
           "low": 0.05,
-          "mid": 0.36
+          "mid": 0.35
         }
       ]
     },
@@ -1352,7 +1352,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.2,
           "low": 0.04,
-          "mid": 0.2
+          "mid": 0.21
         }
       ]
     },
@@ -1376,7 +1376,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.45,
           "low": 0.06,
-          "mid": 0.3
+          "mid": 0.31
         }
       ]
     },
@@ -1394,13 +1394,13 @@
           "sub": "Normal",
           "usd": 0.21,
           "low": 0.02,
-          "mid": 0.2
+          "mid": 0.21
         },
         {
           "sub": "Rainbow Foil",
           "usd": 0.34,
           "low": 0.05,
-          "mid": 0.26
+          "mid": 0.27
         }
       ]
     },
@@ -1472,7 +1472,7 @@
           "sub": "Normal",
           "usd": 0.1,
           "low": 0.02,
-          "mid": 0.15
+          "mid": 0.19
         }
       ]
     },
@@ -1507,13 +1507,13 @@
           "sub": "Normal",
           "usd": 2.2,
           "low": 2,
-          "mid": 2.47
+          "mid": 2.42
         },
         {
           "sub": "Rainbow Foil",
           "usd": 3.4,
           "low": 2.79,
-          "mid": 4.09
+          "mid": 4.05
         }
       ]
     },
@@ -1530,8 +1530,8 @@
         {
           "sub": "Rainbow Foil",
           "usd": 5.21,
-          "low": 4.15,
-          "mid": 7.76
+          "low": 7.51,
+          "mid": 8.01
         },
         {
           "sub": "Normal",
@@ -1577,7 +1577,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.13,
+          "usd": 0.12,
           "low": 0.03,
           "mid": 0.2
         },
@@ -1585,7 +1585,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.38,
           "low": 0.05,
-          "mid": 0.33
+          "mid": 0.35
         }
       ]
     },
@@ -1603,13 +1603,13 @@
           "sub": "Rainbow Foil",
           "usd": 0.45,
           "low": 0.05,
-          "mid": 0.26
+          "mid": 0.33
         },
         {
           "sub": "Normal",
           "usd": 0.05,
           "low": 0.02,
-          "mid": 0.18
+          "mid": 0.2
         }
       ]
     },
@@ -1650,13 +1650,13 @@
           "sub": "Rainbow Foil",
           "usd": 10.89,
           "low": 13.74,
-          "mid": 13.95
+          "mid": 14.37
         },
         {
           "sub": "Normal",
           "usd": 8.74,
           "low": 8.5,
-          "mid": 13.99
+          "mid": 12.03
         }
       ]
     },
@@ -1742,7 +1742,7 @@
           "sub": "Rainbow Foil",
           "usd": 2.06,
           "low": 1.69,
-          "mid": 1.88
+          "mid": 1.91
         }
       ]
     },
@@ -1827,9 +1827,9 @@
       "prices": [
         {
           "sub": "Rainbow Foil",
-          "usd": 1.62,
+          "usd": 1.65,
           "low": 1.4,
-          "mid": 1.99
+          "mid": 2
         },
         {
           "sub": "Normal",
@@ -1853,13 +1853,13 @@
           "sub": "Rainbow Foil",
           "usd": 0.5,
           "low": 0.25,
-          "mid": 0.45
+          "mid": 0.41
         },
         {
           "sub": "Normal",
           "usd": 0.3,
           "low": 0.24,
-          "mid": 0.4
+          "mid": 0.45
         }
       ]
     },
@@ -1949,7 +1949,7 @@
           "sub": "Normal",
           "usd": 0.14,
           "low": 0.03,
-          "mid": 0.2
+          "mid": 0.21
         },
         {
           "sub": "Rainbow Foil",
@@ -2044,13 +2044,13 @@
           "sub": "Cold Foil",
           "usd": 4.49,
           "low": 1.92,
-          "mid": 4.37
+          "mid": 4.25
         },
         {
           "sub": "Normal",
           "usd": 0.11,
           "low": 0.02,
-          "mid": 0.21
+          "mid": 0.22
         }
       ]
     },
@@ -2092,7 +2092,7 @@
           "sub": "Normal",
           "usd": 0.05,
           "low": 0.02,
-          "mid": 0.18
+          "mid": 0.2
         },
         {
           "sub": "Rainbow Foil",
@@ -2145,7 +2145,7 @@
           "sub": "Normal",
           "usd": 0.14,
           "low": 0.02,
-          "mid": 0.15
+          "mid": 0.18
         }
       ]
     },
@@ -2162,13 +2162,13 @@
           "sub": "Normal",
           "usd": 0.18,
           "low": 0.02,
-          "mid": 0.21
+          "mid": 0.22
         },
         {
           "sub": "Cold Foil",
           "usd": 2.49,
           "low": 0.52,
-          "mid": 2.46
+          "mid": 2.49
         }
       ]
     },
@@ -2354,7 +2354,7 @@
           "sub": "Normal",
           "usd": 0.16,
           "low": 0.05,
-          "mid": 0.24
+          "mid": 0.25
         },
         {
           "sub": "Rainbow Foil",
@@ -2384,7 +2384,7 @@
           "sub": "Rainbow Foil",
           "usd": 1.71,
           "low": 1,
-          "mid": 1.7
+          "mid": 1.69
         }
       ]
     },
@@ -2402,7 +2402,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.39,
           "low": 0.19,
-          "mid": 0.29
+          "mid": 0.31
         },
         {
           "sub": "Normal",
@@ -2432,7 +2432,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.4,
           "low": 0.05,
-          "mid": 0.27
+          "mid": 0.28
         }
       ]
     },
@@ -2450,7 +2450,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.34,
           "low": 0.05,
-          "mid": 0.3
+          "mid": 0.31
         },
         {
           "sub": "Normal",
@@ -2474,7 +2474,7 @@
           "sub": "Normal",
           "usd": 0.13,
           "low": 0.05,
-          "mid": 0.2
+          "mid": 0.22
         },
         {
           "sub": "Rainbow Foil",
@@ -2522,7 +2522,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.36,
           "low": 0.12,
-          "mid": 0.25
+          "mid": 0.26
         },
         {
           "sub": "Normal",
@@ -2546,7 +2546,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.51,
           "low": 0.09,
-          "mid": 0.34
+          "mid": 0.4
         },
         {
           "sub": "Normal",
@@ -2576,7 +2576,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.69,
           "low": 0.04,
-          "mid": 0.44
+          "mid": 0.48
         }
       ]
     },
@@ -2616,7 +2616,7 @@
       "prices": [
         {
           "sub": "Rainbow Foil",
-          "usd": 0.47,
+          "usd": 0.48,
           "low": 0.3,
           "mid": 0.47
         },
@@ -2648,7 +2648,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.4,
           "low": 0.1,
-          "mid": 0.25
+          "mid": 0.28
         }
       ]
     },
@@ -2713,7 +2713,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.89,
           "low": 0.65,
-          "mid": 1.2
+          "mid": 1.15
         }
       ]
     },
@@ -2737,7 +2737,7 @@
           "sub": "Normal",
           "usd": 0.09,
           "low": 0.03,
-          "mid": 0.24
+          "mid": 0.25
         }
       ]
     },
@@ -2833,7 +2833,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.28,
           "low": 0.05,
-          "mid": 0.25
+          "mid": 0.27
         },
         {
           "sub": "Normal",
@@ -2905,7 +2905,7 @@
           "sub": "Normal",
           "usd": 0.15,
           "low": 0.05,
-          "mid": 0.21
+          "mid": 0.22
         },
         {
           "sub": "Rainbow Foil",
@@ -3048,13 +3048,13 @@
           "sub": "Normal",
           "usd": 0.12,
           "low": 0.01,
-          "mid": 0.16
+          "mid": 0.19
         },
         {
           "sub": "Cold Foil",
           "usd": 1.03,
           "low": 0.5,
-          "mid": 1.04
+          "mid": 1.03
         }
       ]
     },
@@ -3293,7 +3293,7 @@
           "sub": "Cold Foil",
           "usd": 1.31,
           "low": 0.69,
-          "mid": 1.33
+          "mid": 1.34
         }
       ]
     },
@@ -3311,7 +3311,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.46,
           "low": 0.14,
-          "mid": 0.42
+          "mid": 0.4
         },
         {
           "sub": "Normal",
@@ -3381,7 +3381,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.12,
+          "usd": 0.1,
           "low": 0.05,
           "mid": 0.25
         },
@@ -3389,7 +3389,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.19,
           "low": 0.15,
-          "mid": 0.25
+          "mid": 0.27
         }
       ]
     },
@@ -3455,7 +3455,7 @@
           "sub": "Normal",
           "usd": 0.17,
           "low": 0.05,
-          "mid": 0.21
+          "mid": 0.22
         }
       ]
     },
@@ -3581,13 +3581,13 @@
           "sub": "Normal",
           "usd": 0.18,
           "low": 0.02,
-          "mid": 0.2
+          "mid": 0.21
         },
         {
           "sub": "Rainbow Foil",
           "usd": 0.36,
           "low": 0.3,
-          "mid": 0.43
+          "mid": 0.45
         }
       ]
     },
@@ -3659,7 +3659,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.25,
           "low": 0.23,
-          "mid": 0.29
+          "mid": 0.3
         }
       ]
     },
@@ -3701,7 +3701,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.34,
           "low": 0.16,
-          "mid": 0.3
+          "mid": 0.32
         },
         {
           "sub": "Normal",
@@ -3779,7 +3779,7 @@
           "sub": "Normal",
           "usd": 0.1,
           "low": 0.02,
-          "mid": 0.18
+          "mid": 0.2
         }
       ]
     },
@@ -3819,7 +3819,7 @@
           "sub": "Normal",
           "usd": 0.02,
           "low": 0.02,
-          "mid": 0.2
+          "mid": 0.22
         }
       ]
     },
@@ -3837,7 +3837,7 @@
           "sub": "Normal",
           "usd": 0.23,
           "low": 0.1,
-          "mid": 0.29
+          "mid": 0.28
         }
       ]
     },
@@ -3889,7 +3889,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.12,
+          "usd": 0.11,
           "low": 0.02,
           "mid": 0.2
         }
@@ -3907,9 +3907,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.18,
+          "usd": 0.2,
           "low": 0.02,
-          "mid": 0.18
+          "mid": 0.2
         }
       ]
     },
@@ -3944,13 +3944,13 @@
           "sub": "Normal",
           "usd": 0.08,
           "low": 0.02,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "Cold Foil",
           "usd": 0.35,
           "low": 0.3,
-          "mid": 0.74
+          "mid": 0.73
         }
       ]
     },
@@ -3968,7 +3968,7 @@
           "sub": "Rainbow Foil",
           "usd": 1.86,
           "low": 1.25,
-          "mid": 2.59
+          "mid": 2.39
         },
         {
           "sub": "Normal",
@@ -3992,13 +3992,13 @@
           "sub": "Normal",
           "usd": 0.17,
           "low": 0.05,
-          "mid": 0.21
+          "mid": 0.22
         },
         {
           "sub": "Rainbow Foil",
           "usd": 0.11,
           "low": 0.09,
-          "mid": 0.34
+          "mid": 0.3
         }
       ]
     },
@@ -4112,7 +4112,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.58,
           "low": 0.2,
-          "mid": 0.53
+          "mid": 0.54
         },
         {
           "sub": "Normal",
@@ -4142,7 +4142,7 @@
           "sub": "Normal",
           "usd": 0.08,
           "low": 0.01,
-          "mid": 0.17
+          "mid": 0.19
         }
       ]
     },
@@ -4166,7 +4166,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.4,
           "low": 0.33,
-          "mid": 0.41
+          "mid": 0.42
         }
       ]
     },
@@ -4208,7 +4208,7 @@
           "sub": "Normal",
           "usd": 0.15,
           "low": 0.02,
-          "mid": 0.19
+          "mid": 0.2
         },
         {
           "sub": "Rainbow Foil",
@@ -4307,7 +4307,7 @@
           "sub": "Normal",
           "usd": 0.2,
           "low": 0.1,
-          "mid": 0.35
+          "mid": 0.3
         },
         {
           "sub": "Rainbow Foil",
@@ -4337,7 +4337,7 @@
           "sub": "Normal",
           "usd": 0.2,
           "low": 0.14,
-          "mid": 0.35
+          "mid": 0.33
         }
       ]
     },
@@ -4377,9 +4377,9 @@
       "prices": [
         {
           "sub": "Cold Foil",
-          "usd": 227.83,
+          "usd": 236.4,
           "low": 216.4,
-          "mid": 231.67
+          "mid": 231.68
         }
       ]
     },
@@ -4396,11 +4396,11 @@
           "sub": "Normal",
           "usd": 2.51,
           "low": 1.79,
-          "mid": 3.5
+          "mid": 3.49
         },
         {
           "sub": "Rainbow Foil",
-          "usd": 6.6,
+          "usd": 6.34,
           "low": 3.63,
           "mid": 5.68
         }
@@ -4425,7 +4425,7 @@
           "sub": "Normal",
           "usd": 0.81,
           "low": 0.45,
-          "mid": 1.11
+          "mid": 1.21
         }
       ]
     },
@@ -4442,8 +4442,8 @@
         {
           "sub": "Cold Foil",
           "usd": 135.06,
-          "low": 123.38,
-          "mid": 134.97
+          "low": 118.99,
+          "mid": 129.95
         }
       ]
     },
@@ -4478,12 +4478,12 @@
           "sub": "Normal",
           "usd": 3.05,
           "low": 2.5,
-          "mid": 3.84
+          "mid": 3.9
         },
         {
           "sub": "Rainbow Foil",
-          "usd": 11.35,
-          "low": 11.01,
+          "usd": 10.92,
+          "low": 10.78,
           "mid": 24.99
         }
       ]
@@ -4501,13 +4501,13 @@
           "sub": "Rainbow Foil",
           "usd": 0.6,
           "low": 0.49,
-          "mid": 1.02
+          "mid": 1.04
         },
         {
           "sub": "Normal",
           "usd": 0.43,
           "low": 0.25,
-          "mid": 0.94
+          "mid": 0.92
         }
       ]
     },
@@ -4567,7 +4567,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.07,
           "low": 0.05,
-          "mid": 0.24
+          "mid": 0.25
         },
         {
           "sub": "Normal",
@@ -4615,7 +4615,7 @@
           "sub": "Cold Foil",
           "usd": 14.61,
           "low": 11.7,
-          "mid": 14.87
+          "mid": 14.99
         }
       ]
     },
@@ -4631,14 +4631,14 @@
         {
           "sub": "Cold Foil",
           "usd": 95.82,
-          "low": 67.82,
-          "mid": 80
+          "low": 67.14,
+          "mid": 77.5
         },
         {
           "sub": "Rainbow Foil",
-          "usd": 56.86,
-          "low": 40.12,
-          "mid": 60.15
+          "usd": 55.42,
+          "low": 34.99,
+          "mid": 58.19
         }
       ]
     },
@@ -4655,13 +4655,13 @@
           "sub": "Normal",
           "usd": 24.37,
           "low": 25.42,
-          "mid": 37.29
+          "mid": 35.91
         },
         {
           "sub": "Rainbow Foil",
-          "usd": 27.96,
-          "low": 25,
-          "mid": 32.73
+          "usd": 28.03,
+          "low": 27,
+          "mid": 44.5
         }
       ]
     },
@@ -4684,7 +4684,7 @@
           "sub": "Normal",
           "usd": 2.98,
           "low": 3.15,
-          "mid": 5.53
+          "mid": 5
         }
       ]
     },
@@ -4701,7 +4701,7 @@
           "sub": "Normal",
           "usd": 29.87,
           "low": 32.89,
-          "mid": 43.5
+          "mid": 45
         },
         {
           "sub": "Rainbow Foil",
@@ -4725,7 +4725,7 @@
           "sub": "Rainbow Foil",
           "usd": 218.43,
           "low": 147.99,
-          "mid": 180.48
+          "mid": 170
         }
       ]
     },
@@ -4740,9 +4740,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 2.04,
+          "usd": 1.94,
           "low": 0.92,
-          "mid": 2.2
+          "mid": 2.17
         },
         {
           "sub": "Rainbow Foil",
@@ -4766,7 +4766,7 @@
           "sub": "Rainbow Foil",
           "usd": 1.82,
           "low": 1.48,
-          "mid": 1.93
+          "mid": 1.88
         },
         {
           "sub": "Normal",
@@ -4790,7 +4790,7 @@
           "sub": "Normal",
           "usd": 0.12,
           "low": 0.03,
-          "mid": 0.2
+          "mid": 0.21
         },
         {
           "sub": "Rainbow Foil",
@@ -4814,7 +4814,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.42,
           "low": 0.1,
-          "mid": 0.38
+          "mid": 0.39
         },
         {
           "sub": "Normal",
@@ -4889,15 +4889,15 @@
       "prices": [
         {
           "sub": "Rainbow Foil",
-          "usd": 7.75,
+          "usd": 7.71,
           "low": 5.69,
-          "mid": 7.97
+          "mid": 7.79
         },
         {
           "sub": "Normal",
-          "usd": 5.56,
+          "usd": 5.32,
           "low": 1.58,
-          "mid": 4.72
+          "mid": 4.97
         }
       ]
     },
@@ -4958,15 +4958,15 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 5.51,
+          "usd": 5.45,
           "low": 4.1,
-          "mid": 6.28
+          "mid": 6.31
         },
         {
           "sub": "Rainbow Foil",
-          "usd": 10.51,
+          "usd": 10.55,
           "low": 10.01,
-          "mid": 13.44
+          "mid": 14.84
         }
       ]
     },
@@ -5002,7 +5002,7 @@
           "sub": "Normal",
           "usd": 0.14,
           "low": 0.02,
-          "mid": 0.15
+          "mid": 0.16
         },
         {
           "sub": "Rainbow Foil",
@@ -5026,7 +5026,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.45,
           "low": 0.05,
-          "mid": 0.34
+          "mid": 0.35
         },
         {
           "sub": "Normal",
@@ -5050,13 +5050,13 @@
           "sub": "Normal",
           "usd": 0.15,
           "low": 0.02,
-          "mid": 0.18
+          "mid": 0.2
         },
         {
           "sub": "Rainbow Foil",
           "usd": 0.45,
           "low": 0.1,
-          "mid": 0.38
+          "mid": 0.4
         }
       ]
     },
@@ -5128,7 +5128,7 @@
           "sub": "Cold Foil",
           "usd": 12.89,
           "low": 10.27,
-          "mid": 12.9
+          "mid": 12.89
         }
       ]
     },
@@ -5145,7 +5145,7 @@
           "sub": "Cold Foil",
           "usd": 24.07,
           "low": 15.09,
-          "mid": 27.68
+          "mid": 25.84
         },
         {
           "sub": "Rainbow Foil",
@@ -5166,15 +5166,15 @@
       "prices": [
         {
           "sub": "Rainbow Foil",
-          "usd": 4.32,
+          "usd": 4.14,
           "low": 0.88,
-          "mid": 5.32
+          "mid": 5.39
         },
         {
           "sub": "Normal",
           "usd": 3.58,
-          "low": 2.24,
-          "mid": 3.99
+          "low": 2.2,
+          "mid": 4
         }
       ]
     },
@@ -5191,7 +5191,7 @@
           "sub": "Rainbow Foil",
           "usd": 1.91,
           "low": 1.5,
-          "mid": 2.62
+          "mid": 2.99
         },
         {
           "sub": "Normal",
@@ -5230,9 +5230,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 17.19,
-          "low": 12.99,
-          "mid": 18.55
+          "usd": 16.7,
+          "low": 15.29,
+          "mid": 18.61
         }
       ]
     },
@@ -5267,13 +5267,13 @@
           "sub": "Rainbow Foil",
           "usd": 14.85,
           "low": 10.7,
-          "mid": 14.88
+          "mid": 14.9
         },
         {
           "sub": "Normal",
-          "usd": 9.37,
-          "low": 8.85,
-          "mid": 11.74
+          "usd": 9.63,
+          "low": 9.08,
+          "mid": 12
         }
       ]
     },
@@ -5289,9 +5289,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.29,
+          "usd": 0.3,
           "low": 0.1,
-          "mid": 0.31
+          "mid": 0.33
         },
         {
           "sub": "Rainbow Foil",
@@ -5321,7 +5321,7 @@
           "sub": "Normal",
           "usd": 0.12,
           "low": 0.05,
-          "mid": 0.21
+          "mid": 0.22
         }
       ]
     },
@@ -5381,7 +5381,7 @@
           "sub": "Rainbow Foil",
           "usd": 0.32,
           "low": 0.18,
-          "mid": 0.3
+          "mid": 0.31
         },
         {
           "sub": "Normal",
@@ -5429,7 +5429,7 @@
           "sub": "Normal",
           "usd": 0.14,
           "low": 0.05,
-          "mid": 0.2
+          "mid": 0.21
         },
         {
           "sub": "Rainbow Foil",
@@ -5471,7 +5471,7 @@
           "sub": "Cold Foil",
           "usd": 68.75,
           "low": 56.99,
-          "mid": 70.63
+          "mid": 70
         }
       ]
     },
@@ -5534,7 +5534,7 @@
           "sub": "Rainbow Foil",
           "usd": 3.9,
           "low": 2.99,
-          "mid": 6.19
+          "mid": 6.12
         },
         {
           "sub": "Normal",
@@ -5596,9 +5596,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 27.8,
-          "low": 21.36,
-          "mid": 28.49
+          "usd": 27.32,
+          "low": 23.5,
+          "mid": 29.75
         },
         {
           "sub": "Rainbow Foil",
@@ -5645,7 +5645,7 @@
           "sub": "Normal",
           "usd": 6.77,
           "low": 5,
-          "mid": 9
+          "mid": 9.35
         }
       ]
     },
@@ -5681,7 +5681,7 @@
           "sub": "Cold Foil",
           "usd": 17.54,
           "low": 13.98,
-          "mid": 19.02
+          "mid": 19.05
         }
       ]
     },
@@ -5699,7 +5699,7 @@
           "sub": "Cold Foil",
           "usd": 7.29,
           "low": 7.06,
-          "mid": 9.1
+          "mid": 8.99
         }
       ]
     },
@@ -5722,7 +5722,7 @@
         {
           "sub": "Rainbow Foil",
           "usd": 5.79,
-          "low": 4.69,
+          "low": 4.74,
           "mid": 7.75
         }
       ]
@@ -5848,7 +5848,7 @@
           "sub": "Normal",
           "usd": 5.13,
           "low": 5,
-          "mid": 8.51
+          "mid": 9.09
         }
       ]
     },
@@ -5911,7 +5911,7 @@
           "sub": "Normal",
           "usd": 3.43,
           "low": 2.64,
-          "mid": 4.7
+          "mid": 4.33
         },
         {
           "sub": "Cold Foil",
@@ -5961,7 +5961,7 @@
         },
         {
           "sub": "Cold Foil",
-          "usd": 2.03,
+          "usd": 2.07,
           "low": 0.75,
           "mid": 2.49
         }
@@ -6001,9 +6001,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 4.75,
+          "usd": 4.59,
           "low": 4.46,
-          "mid": 6.12
+          "mid": 5.33
         },
         {
           "sub": "Rainbow Foil",
@@ -6079,9 +6079,9 @@
       "prices": [
         {
           "sub": "Rainbow Foil",
-          "usd": 137.53,
-          "low": 113.63,
-          "mid": 140.39
+          "usd": 134.9,
+          "low": 115,
+          "mid": 140.78
         }
       ]
     },
@@ -6098,7 +6098,7 @@
           "sub": "Rainbow Foil",
           "usd": 31.42,
           "low": 30,
-          "mid": 35.99
+          "mid": 38
         }
       ]
     },
@@ -6168,7 +6168,7 @@
           "sub": "Rainbow Foil",
           "usd": 24.5,
           "low": 20.77,
-          "mid": 28.18
+          "mid": 27.59
         }
       ]
     },
@@ -6204,9 +6204,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.18,
+          "usd": 0.2,
           "low": 0.06,
-          "mid": 0.18
+          "mid": 0.2
         }
       ]
     },
@@ -6928,5 +6928,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-08"
+  "pricesAt": "2026-12-09"
 }

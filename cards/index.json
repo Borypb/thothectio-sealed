@@ -612,20 +612,20 @@
           "name": "Ignition of X",
           "code": "BT27",
           "releasedAt": "2026-12-11",
-          "modifiedOn": "2026-12-04T15:53:33.853",
-          "count": 138,
+          "modifiedOn": "2026-12-08T14:42:19.253",
+          "count": 140,
           "file": "cards/digimon/24865.json",
-          "version": "45e71a06ebfb"
+          "version": "75bb45a9bc2d"
         },
         {
           "groupId": 24866,
           "name": "Ignition of X Release Event Cards",
           "code": "BT27_RE",
           "releasedAt": "2026-12-11",
-          "modifiedOn": "2026-12-07T19:32:40.253",
-          "count": 11,
+          "modifiedOn": "2026-12-08T14:41:10.1",
+          "count": 48,
           "file": "cards/digimon/24866.json",
-          "version": "de973bebd18d"
+          "version": "a8767705a617"
         },
         {
           "groupId": 24932,
@@ -3449,10 +3449,10 @@
           "name": "Outbreak",
           "code": "OBK",
           "releasedAt": "2027-02-12",
-          "modifiedOn": "2026-11-18T20:03:32.143",
-          "count": 65,
+          "modifiedOn": "2026-12-08T18:18:37.453",
+          "count": 81,
           "file": "cards/fab/24914.json",
-          "version": "09752c85bbb8"
+          "version": "1a880c2381cc"
         },
         {
           "groupId": 24913,
@@ -3463,6 +3463,15 @@
           "count": 7,
           "file": "cards/fab/24913.json",
           "version": "424108534697"
+        },
+        {
+          "groupId": 24916,
+          "name": "Outbreak Pre-Release Kit",
+          "releasedAt": "2027-02-05",
+          "modifiedOn": "2026-12-08T18:24:54.383",
+          "count": 16,
+          "file": "cards/fab/24916.json",
+          "version": "0692b384e79a"
         },
         {
           "groupId": 24915,
@@ -4595,5 +4604,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-08"
+  "updatedAt": "2026-12-09"
 }

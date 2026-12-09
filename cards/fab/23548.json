@@ -174,7 +174,7 @@
           "sub": "Normal",
           "usd": 0.23,
           "low": 0.09,
-          "mid": 0.26
+          "mid": 0.25
         }
       ]
     },
@@ -208,9 +208,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 1.71,
+          "usd": 1.61,
           "low": 0.75,
-          "mid": 2
+          "mid": 2.05
         }
       ]
     },
@@ -244,7 +244,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 3.01,
+          "usd": 2.94,
           "low": 1.9,
           "mid": 3.01
         }
@@ -813,7 +813,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 2.59,
+          "usd": 2.54,
           "low": 1.88,
           "mid": 2.25
         }
@@ -850,7 +850,7 @@
           "sub": "Normal",
           "usd": 0.6,
           "low": 0.28,
-          "mid": 0.63
+          "mid": 0.62
         }
       ]
     },
@@ -939,7 +939,7 @@
         {
           "sub": "Normal",
           "usd": 1.13,
-          "low": 0.84,
+          "low": 0.8,
           "mid": 1.15
         }
       ]
@@ -994,7 +994,7 @@
           "sub": "Normal",
           "usd": 8.19,
           "low": 2.39,
-          "mid": 8.31
+          "mid": 8.2
         }
       ]
     },
@@ -1060,14 +1060,7 @@
       "type": "Action",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/632113_200w.jpg",
       "url": "https://www.tcgplayer.com/product/632113/flesh-and-blood-tcg-1st-strike-cloud-city-steamboat-red",
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 3.7,
-          "low": 3.7,
-          "mid": 3.7
-        }
-      ]
+      "prices": []
     },
     {
       "id": 632114,
@@ -1105,5 +1098,5 @@
       "prices": []
     }
   ],
-  "pricesAt": "2026-12-08"
+  "pricesAt": "2026-12-09"
 }

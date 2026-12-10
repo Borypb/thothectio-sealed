@@ -2,7 +2,7 @@
   "game": "palworld",
   "lang": "en",
   "categoryId": 91,
-  "harvestedAt": "2026-12-09T18:02:24.520Z",
+  "harvestedAt": "2026-12-10T19:53:04.048Z",
   "groups": {
     "24842": {
       "name": "BP01: Dawn of Palpagos",
@@ -163,7 +163,7 @@
     "24851": {
       "name": "Palworld Promo Cards",
       "abbreviation": "PR",
-      "modifiedOn": "2026-11-10T14:11:12.733",
+      "modifiedOn": "2026-12-09T14:59:46.383",
       "publishedOn": "2026-07-30",
       "setId": "pal-g24851",
       "products": [
@@ -204,18 +204,68 @@
     "24852": {
       "name": "TD03: Eternal Ascent Red•Green",
       "abbreviation": "TD03",
-      "modifiedOn": "2026-10-26T19:22:20.97",
+      "modifiedOn": "2026-12-09T16:48:51.01",
       "publishedOn": "2026-12-18",
       "setId": "pal-g24852",
-      "products": []
+      "products": [
+        {
+          "tcgplayerId": 738001,
+          "name": "Eternal Ascent Red•Green Trial Deck",
+          "kind": "deck",
+          "releasedOn": "2026-12-18",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738001_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738001/palworld-official-card-game-td03-eternal-ascent-red•green-eternal-ascent-red•green-trial-deck"
+        },
+        {
+          "tcgplayerId": 738002,
+          "name": "Eternal Ascent Red•Green Trial Deck Display",
+          "kind": "case",
+          "releasedOn": "2026-12-18",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738002_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738002/palworld-official-card-game-td03-eternal-ascent-red•green-eternal-ascent-red•green-trial-deck-display"
+        },
+        {
+          "tcgplayerId": 738003,
+          "name": "Eternal Ascent Red•Green Trial Deck Display Case",
+          "kind": "case",
+          "releasedOn": "2026-12-18",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738003_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738003/palworld-official-card-game-td03-eternal-ascent-red•green-eternal-ascent-red•green-trial-deck-display-case"
+        }
+      ]
     },
     "24853": {
       "name": "TD04: Eternal Ascent Blue•Purple",
       "abbreviation": "TD04",
-      "modifiedOn": "2026-10-26T19:22:27.503",
+      "modifiedOn": "2026-12-09T17:00:08.117",
       "publishedOn": "2026-12-18",
       "setId": "pal-g24853",
-      "products": []
+      "products": [
+        {
+          "tcgplayerId": 738004,
+          "name": "Eternal Ascent Blue•Purple Trial Deck",
+          "kind": "deck",
+          "releasedOn": "2026-12-18",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738004_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738004/palworld-official-card-game-td04-eternal-ascent-blue•purple-eternal-ascent-blue•purple-trial-deck"
+        },
+        {
+          "tcgplayerId": 738005,
+          "name": "Eternal Ascent Blue•Purple Trial Deck Display",
+          "kind": "case",
+          "releasedOn": "2026-12-18",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738005_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738005/palworld-official-card-game-td04-eternal-ascent-blue•purple-eternal-ascent-blue•purple-trial-deck-display"
+        },
+        {
+          "tcgplayerId": 738006,
+          "name": "Eternal Ascent Blue•Purple Trial Deck Display Case",
+          "kind": "case",
+          "releasedOn": "2026-12-18",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738006_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738006/palworld-official-card-game-td04-eternal-ascent-blue•purple-eternal-ascent-blue•purple-trial-deck-display-case"
+        }
+      ]
     },
     "24876": {
       "name": "Palworld Prototype Cards",

@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "game": "palworld",
   "lang": "en",
   "products": [
@@ -31,6 +31,36 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/730050_200w.jpg",
       "source": {
         "tcgplayer": 730050
+      }
+    },
+    {
+      "id": "pal-en-tcp738001",
+      "game": "palworld",
+      "kind": "deck",
+      "name": "Eternal Ascent Red•Green Trial Deck",
+      "lang": "en",
+      "setIds": [
+        "pal-g24852"
+      ],
+      "releasedAt": "2026-12-18",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/738001_200w.jpg",
+      "source": {
+        "tcgplayer": 738001
+      }
+    },
+    {
+      "id": "pal-en-tcp738004",
+      "game": "palworld",
+      "kind": "deck",
+      "name": "Eternal Ascent Blue•Purple Trial Deck",
+      "lang": "en",
+      "setIds": [
+        "pal-g24853"
+      ],
+      "releasedAt": "2026-12-18",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/738004_200w.jpg",
+      "source": {
+        "tcgplayer": 738004
       }
     },
     {

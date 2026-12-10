@@ -2,7 +2,7 @@
   "game": "magic",
   "lang": "en",
   "categoryId": 1,
-  "harvestedAt": "2026-12-09T18:00:30.920Z",
+  "harvestedAt": "2026-12-10T19:51:14.232Z",
   "groups": {
     "1": {
       "name": "10th Edition",
@@ -8155,7 +8155,7 @@
     "1476": {
       "name": "Commander 2014",
       "abbreviation": "C14",
-      "modifiedOn": "2026-07-10T03:25:39.067",
+      "modifiedOn": "2026-12-09T19:29:06.153",
       "publishedOn": "2014-11-07",
       "setId": "mtg-c14",
       "products": [
@@ -8939,7 +8939,7 @@
     "1673": {
       "name": "Commander 2015",
       "abbreviation": "C15",
-      "modifiedOn": "2026-09-09T20:07:33.86",
+      "modifiedOn": "2026-12-09T19:27:14.587",
       "publishedOn": "2015-11-13",
       "setId": "mtg-c15",
       "products": [
@@ -9483,7 +9483,7 @@
     "1792": {
       "name": "Commander 2016",
       "abbreviation": "C16",
-      "modifiedOn": "2026-12-08T02:47:07.36",
+      "modifiedOn": "2026-12-09T19:15:01.99",
       "publishedOn": "2016-11-11",
       "setId": "mtg-c16",
       "products": [
@@ -12414,7 +12414,7 @@
     "2481": {
       "name": "Commander 2019",
       "abbreviation": "C19",
-      "modifiedOn": "2026-12-08T05:17:22.577",
+      "modifiedOn": "2026-12-09T19:14:24.137",
       "publishedOn": "2019-08-23",
       "setId": "mtg-c19",
       "products": [
@@ -12967,7 +12967,7 @@
     "2576": {
       "name": "Secret Lair Drop Series",
       "abbreviation": "SLD",
-      "modifiedOn": "2026-12-08T14:40:55.173",
+      "modifiedOn": "2026-12-09T14:42:36.06",
       "setId": "mtg-sld",
       "products": [
         {
@@ -20964,6 +20964,13 @@
           "releasedOn": "2026-12-07",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/735061_200w.jpg",
           "url": "https://www.tcgplayer.com/product/735061/magic-secret-lair-drop-series-secret-lair-drop-secret-lair-x-dune-desert-power-everything-bundle"
+        },
+        {
+          "tcgplayerId": 737985,
+          "name": "Secret Lair Drop: Secret Lair x Dune - Reliquary Tower As \"Emperor's Hutment\" - Traditional Foil Edition",
+          "kind": "collection",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737985_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/737985/magic-secret-lair-drop-series-secret-lair-drop-secret-lair-x-dune-reliquary-tower-as-emperors-hutment-traditional-foil-edition"
         }
       ]
     },
@@ -21467,7 +21474,7 @@
     "2653": {
       "name": "Core Set 2021",
       "abbreviation": "M21",
-      "modifiedOn": "2026-12-07T16:31:53.437",
+      "modifiedOn": "2026-12-08T20:18:45.92",
       "publishedOn": "2020-07-03",
       "setId": "mtg-m21",
       "products": [
@@ -21742,7 +21749,7 @@
     "2708": {
       "name": "Commander Legends",
       "abbreviation": "CMR",
-      "modifiedOn": "2026-11-23T13:21:44.197",
+      "modifiedOn": "2026-12-09T17:17:00.953",
       "publishedOn": "2020-11-20",
       "setId": "mtg-cmr",
       "products": [
@@ -21893,7 +21900,7 @@
     "2716": {
       "name": "Commander: Zendikar Rising",
       "abbreviation": "ZNC",
-      "modifiedOn": "2026-11-17T02:38:57.653",
+      "modifiedOn": "2026-12-09T19:13:39.897",
       "publishedOn": "2020-09-25",
       "setId": "mtg-znc",
       "products": [
@@ -22135,7 +22142,7 @@
     "2766": {
       "name": "Commander: Kaldheim",
       "abbreviation": "KHC",
-      "modifiedOn": "2026-06-24T18:12:52.407",
+      "modifiedOn": "2026-12-09T19:13:04.783",
       "publishedOn": "2021-02-05",
       "setId": "mtg-khc",
       "products": [
@@ -22441,7 +22448,7 @@
     "2801": {
       "name": "Commander 2021",
       "abbreviation": "C21",
-      "modifiedOn": "2026-11-12T16:52:28.42",
+      "modifiedOn": "2026-12-09T19:12:23.693",
       "publishedOn": "2021-04-23",
       "setId": "mtg-c21",
       "products": [
@@ -23376,7 +23383,7 @@
     "2893": {
       "name": "Commander: Innistrad: Midnight Hunt",
       "abbreviation": "MIC",
-      "modifiedOn": "2026-12-03T16:01:08.987",
+      "modifiedOn": "2026-12-09T19:11:30.393",
       "publishedOn": "2021-09-24",
       "setId": "mtg-mic",
       "products": [
@@ -23826,7 +23833,7 @@
     "2967": {
       "name": "Commander: Kamigawa: Neon Dynasty",
       "abbreviation": "NEC",
-      "modifiedOn": "2026-11-24T17:54:05.3",
+      "modifiedOn": "2026-12-09T19:10:50.057",
       "publishedOn": "2022-02-18",
       "setId": "mtg-nec",
       "products": [
@@ -24226,7 +24233,7 @@
     "3047": {
       "name": "Commander Legends: Battle for Baldur's Gate",
       "abbreviation": "CLB",
-      "modifiedOn": "2026-12-04T21:50:06.243",
+      "modifiedOn": "2026-12-09T17:11:37.85",
       "publishedOn": "2022-06-10",
       "setId": "mtg-clb",
       "products": [
@@ -25014,7 +25021,7 @@
     "3159": {
       "name": "Commander: The Brothers' War",
       "abbreviation": "BRC",
-      "modifiedOn": "2026-11-11T01:07:33.403",
+      "modifiedOn": "2026-12-09T19:07:59.59",
       "publishedOn": "2022-11-18",
       "setId": "mtg-brc",
       "products": [
@@ -25537,7 +25544,7 @@
     "17685": {
       "name": "Commander: Phyrexia: All Will Be One",
       "abbreviation": "ONC",
-      "modifiedOn": "2026-11-12T18:19:47.357",
+      "modifiedOn": "2026-12-09T19:07:08.293",
       "publishedOn": "2023-02-03",
       "setId": "mtg-onc",
       "products": [
@@ -25819,7 +25826,7 @@
     "22979": {
       "name": "Commander: March of the Machine",
       "abbreviation": "MOC",
-      "modifiedOn": "2026-11-23T16:27:19.8",
+      "modifiedOn": "2026-12-09T19:04:56.067",
       "publishedOn": "2023-04-21",
       "setId": "mtg-moc",
       "products": [
@@ -26237,7 +26244,7 @@
     "23020": {
       "name": "Commander Masters",
       "abbreviation": "CMM",
-      "modifiedOn": "2026-12-04T20:57:21.213",
+      "modifiedOn": "2026-12-09T19:31:59.073",
       "publishedOn": "2023-08-04",
       "setId": "mtg-cmm",
       "products": [
@@ -26373,7 +26380,7 @@
     "23071": {
       "name": "Commander: The Lord of the Rings: Tales of Middle-earth",
       "abbreviation": "LTC",
-      "modifiedOn": "2026-11-20T04:48:50.583",
+      "modifiedOn": "2026-12-09T17:26:13.553",
       "publishedOn": "2023-06-23",
       "setId": "mtg-ltc",
       "products": [
@@ -26605,7 +26612,7 @@
     "23164": {
       "name": "Commander: Wilds of Eldraine",
       "abbreviation": "WOC",
-      "modifiedOn": "2026-12-03T15:43:46.06",
+      "modifiedOn": "2026-12-09T17:21:23.6",
       "publishedOn": "2023-09-08",
       "setId": "mtg-woc",
       "products": [
@@ -26948,7 +26955,7 @@
     "23316": {
       "name": "Commander: The Lost Caverns of Ixalan",
       "abbreviation": "LCC",
-      "modifiedOn": "2026-12-02T14:59:10.06",
+      "modifiedOn": "2026-12-08T21:20:23.747",
       "publishedOn": "2023-11-17",
       "setId": "mtg-lcc",
       "products": [
@@ -27534,7 +27541,7 @@
     "23440": {
       "name": "Commander: Outlaws of Thunder Junction",
       "abbreviation": "OTC",
-      "modifiedOn": "2026-11-19T18:57:59.63",
+      "modifiedOn": "2026-12-08T20:13:04.517",
       "publishedOn": "2024-04-19",
       "setId": "mtg-otc",
       "products": [
@@ -27768,7 +27775,7 @@
     "23445": {
       "name": "Commander: Modern Horizons 3",
       "abbreviation": "M3C",
-      "modifiedOn": "2026-12-04T05:53:39.173",
+      "modifiedOn": "2026-12-09T17:20:10.127",
       "publishedOn": "2024-06-14",
       "setId": "mtg-m3c",
       "products": [
@@ -28402,7 +28409,7 @@
     "23551": {
       "name": "Commander: Duskmourn: House of Horror",
       "abbreviation": "DSC",
-      "modifiedOn": "2026-11-23T12:44:13.177",
+      "modifiedOn": "2026-12-08T20:33:05.907",
       "publishedOn": "2024-09-27",
       "setId": "mtg-dsc",
       "products": [
@@ -28642,7 +28649,7 @@
     "23580": {
       "name": "Mystery Booster 2",
       "abbreviation": "MB2",
-      "modifiedOn": "2026-12-08T02:35:21.273",
+      "modifiedOn": "2026-12-09T14:24:07.543",
       "publishedOn": "2024-10-25",
       "setId": "mtg-mb2",
       "products": [
@@ -29411,7 +29418,7 @@
     "24220": {
       "name": "Commander: FINAL FANTASY",
       "abbreviation": "FIC",
-      "modifiedOn": "2026-12-04T05:57:04.33",
+      "modifiedOn": "2026-12-09T15:22:21.34",
       "publishedOn": "2025-06-13",
       "setId": "mtg-fic",
       "products": [
@@ -31948,7 +31955,7 @@
     "24689": {
       "name": "Commander: Reality Fracture",
       "abbreviation": "FRC",
-      "modifiedOn": "2026-11-28T07:15:14.143",
+      "modifiedOn": "2026-12-08T20:49:00.677",
       "publishedOn": "2026-10-02",
       "setId": "mtg-frc",
       "products": [

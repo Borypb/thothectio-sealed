@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "game": "magic",
   "lang": "en",
   "products": [
@@ -48429,6 +48429,20 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/733451_200w.jpg",
       "source": {
         "tcgplayer": 733451
+      }
+    },
+    {
+      "id": "mtg-en-tcp737985",
+      "game": "magic",
+      "kind": "collection",
+      "name": "Secret Lair Drop: Secret Lair x Dune - Reliquary Tower As \"Emperor's Hutment\" - Traditional Foil Edition",
+      "lang": "en",
+      "setIds": [
+        "mtg-sld"
+      ],
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/737985_200w.jpg",
+      "source": {
+        "tcgplayer": 737985
       }
     },
     {

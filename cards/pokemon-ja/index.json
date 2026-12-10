@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "sets": [
     {
       "code": "M7",
       "name": "ハドウシーカー",
       "official": 78,
       "releasedAt": "2026-11-27",
-      "count": 78,
+      "count": 114,
       "file": "cards/pokemon-ja/M7.json",
-      "version": "ed14968c40a6"
+      "version": "2eb4e645468b"
     },
     {
       "code": "M6a",
       "name": "30th CELEBRATION",
       "official": 103,
       "releasedAt": "2026-09-16",
-      "count": 162,
+      "count": 165,
       "file": "cards/pokemon-ja/M6a.json",
-      "version": "76e2224bf0af"
+      "version": "f5a85f3ad7a4"
     },
     {
       "code": "M6",
@@ -96,9 +96,9 @@
       "name": "VSTARユニバース",
       "official": 172,
       "releasedAt": "2022-12-02",
-      "count": 343,
+      "count": 351,
       "file": "cards/pokemon-ja/S12a.json",
-      "version": "374d7ffe1fab"
+      "version": "1fa873c56610"
     },
     {
       "code": "S11a",
@@ -141,117 +141,133 @@
       "name": "VMAXクライマックス",
       "official": 184,
       "releasedAt": "2021-12-03",
-      "count": 271,
+      "count": 279,
       "file": "cards/pokemon-ja/S8b.json",
-      "version": "b824a18ac7ec"
+      "version": "6d119c9b164a"
     },
     {
       "code": "S8",
       "name": "フュージョンアーツ",
       "official": 100,
       "releasedAt": "2021-09-24",
-      "count": 115,
+      "count": 129,
       "file": "cards/pokemon-ja/S8.json",
-      "version": "8fb1e08b8729"
+      "version": "7748339e3c68"
     },
     {
       "code": "S6a",
       "name": "イーブイヒーローズ",
       "official": 69,
       "releasedAt": "2021-05-28",
-      "count": 87,
+      "count": 101,
       "file": "cards/pokemon-ja/S6a.json",
-      "version": "c8dae1e778aa"
+      "version": "f098780f8a8c"
     },
     {
       "code": "S5a",
       "name": "双璧のファイター",
       "official": 70,
       "releasedAt": "2021-03-19",
-      "count": 84,
+      "count": 96,
       "file": "cards/pokemon-ja/S5a.json",
-      "version": "8a07047e8e18"
+      "version": "92dd073ed4a6"
     },
     {
       "code": "S4a",
       "name": "シャイニースターV",
       "official": 190,
       "releasedAt": "2020-11-20",
-      "count": 326,
+      "count": 330,
       "file": "cards/pokemon-ja/S4a.json",
-      "version": "64c9712e979f"
+      "version": "f494d036314c"
     },
     {
       "code": "S4",
       "name": "仰天のボルテッカー",
       "official": 100,
       "releasedAt": "2020-09-18",
-      "count": 111,
+      "count": 121,
       "file": "cards/pokemon-ja/S4.json",
-      "version": "7ac33ead53ac"
+      "version": "04f39e673b5e"
     },
     {
       "code": "S3a",
       "name": "伝説の鼓動",
       "official": 76,
       "releasedAt": "2020-07-10",
-      "count": 85,
+      "count": 94,
       "file": "cards/pokemon-ja/S3a.json",
-      "version": "e6f1d93fe8fa"
+      "version": "cd434765889f"
     },
     {
       "code": "S3",
       "name": "ムゲンゾーン",
       "official": 100,
       "releasedAt": "2020-06-05",
-      "count": 110,
+      "count": 119,
       "file": "cards/pokemon-ja/S3.json",
-      "version": "ce3a9aae647c"
+      "version": "84e247a90d57"
     },
     {
       "code": "S2a",
       "name": "爆炎ウォーカー",
       "official": 70,
       "releasedAt": "2020-04-24",
-      "count": 78,
+      "count": 86,
       "file": "cards/pokemon-ja/S2a.json",
-      "version": "4859bd60ef7d"
+      "version": "a8f3b88f52a2"
     },
     {
       "code": "S2",
       "name": "反逆クラッシュ",
       "official": 96,
       "releasedAt": "2020-03-06",
-      "count": 106,
+      "count": 115,
       "file": "cards/pokemon-ja/S2.json",
-      "version": "fa8582e50fa4"
+      "version": "f77c430abc65"
     },
     {
       "code": "S1a",
       "name": "VMAXライジング",
       "official": 70,
       "releasedAt": "2020-02-07",
-      "count": 78,
+      "count": 86,
       "file": "cards/pokemon-ja/S1a.json",
-      "version": "12d5c54c26a6"
+      "version": "7bb1f8b1f685"
     },
     {
       "code": "SM12a",
       "name": "TAG TEAM GX タッグオールスターズ",
       "official": 173,
       "releasedAt": "2019-10-04",
-      "count": 210,
+      "count": 226,
       "file": "cards/pokemon-ja/SM12a.json",
-      "version": "1ff931c94106"
+      "version": "d9b9dcdaacdf"
     },
     {
       "code": "SM10a",
       "name": "ジージーエンド",
       "official": 54,
       "releasedAt": "2019-04-05",
-      "count": 62,
+      "count": 69,
       "file": "cards/pokemon-ja/SM10a.json",
-      "version": "0e27e5733101"
+      "version": "d8002bea3c31"
+    },
+    {
+      "code": "XY7",
+      "name": "ポケモンカードゲームXY 拡張パックバンデットリング",
+      "official": 81,
+      "count": 97,
+      "file": "cards/pokemon-ja/XY7.json",
+      "version": "b669f8203902"
+    },
+    {
+      "code": "XY6",
+      "name": "ポケモンカードゲームXY 拡張パックエメラルドブレイク",
+      "official": 78,
+      "count": 91,
+      "file": "cards/pokemon-ja/XY6.json",
+      "version": "49d04db11ff9"
     },
     {
       "code": "MG",
@@ -352,9 +368,9 @@
       "code": "M1L",
       "name": "メガブレイブ",
       "official": 63,
-      "count": 92,
+      "count": 93,
       "file": "cards/pokemon-ja/M1L.json",
-      "version": "ebb90ed5b2eb"
+      "version": "fede94675654"
     },
     {
       "code": "SV11W",
@@ -423,9 +439,9 @@
     {
       "code": "XY-P",
       "name": "エネルギーカード付き カードボックス メガミュウツーX・メガミュウツーY",
-      "count": 5,
+      "count": 6,
       "file": "cards/pokemon-ja/XY-P.json",
-      "version": "3ab19aaafd46"
+      "version": "19ac703a495f"
     },
     {
       "code": "SVI",
@@ -638,9 +654,9 @@
       "code": "SI",
       "name": "スタートデッキ100",
       "official": 414,
-      "count": 545,
+      "count": 548,
       "file": "cards/pokemon-ja/SI.json",
-      "version": "54f18354b21a"
+      "version": "a6522b9987f1"
     },
     {
       "code": "SJ",
@@ -654,17 +670,17 @@
       "code": "S8a",
       "name": "25th ANNIVERSARY COLLECTION",
       "official": 28,
-      "count": 26,
+      "count": 27,
       "file": "cards/pokemon-ja/S8a.json",
-      "version": "a53638fce702"
+      "version": "bbcdc645490b"
     },
     {
       "code": "SP5",
       "name": "スペシャルカードセット ミュウツーV-UNION、ゲッコウガV-UNION、ザシアンV-UNION",
       "official": 13,
-      "count": 4,
+      "count": 13,
       "file": "cards/pokemon-ja/SP5.json",
-      "version": "387a228c5c0f"
+      "version": "ea1a7ddaa230"
     },
     {
       "code": "SH",
@@ -678,17 +694,17 @@
       "code": "S7R",
       "name": "蒼空ストリーム",
       "official": 67,
-      "count": 79,
+      "count": 90,
       "file": "cards/pokemon-ja/S7R.json",
-      "version": "c63836816674"
+      "version": "4982d2e032dd"
     },
     {
       "code": "S7D",
       "name": "摩天パーフェクト",
       "official": 67,
-      "count": 79,
+      "count": 90,
       "file": "cards/pokemon-ja/S7D.json",
-      "version": "c3026ddbd62c"
+      "version": "e6937456a98b"
     },
     {
       "code": "SP4",
@@ -726,17 +742,17 @@
       "code": "S6K",
       "name": "漆黒のガイスト",
       "official": 70,
-      "count": 83,
+      "count": 95,
       "file": "cards/pokemon-ja/S6K.json",
-      "version": "8282ca233505"
+      "version": "36ee37124ca9"
     },
     {
       "code": "S6H",
       "name": "白銀のランス",
       "official": 70,
-      "count": 83,
+      "count": 95,
       "file": "cards/pokemon-ja/S6H.json",
-      "version": "6e772ed3ad8f"
+      "version": "7a3e5a421522"
     },
     {
       "code": "SF",
@@ -750,17 +766,17 @@
       "code": "S5R",
       "name": "連撃マスター",
       "official": 70,
-      "count": 81,
+      "count": 91,
       "file": "cards/pokemon-ja/S5R.json",
-      "version": "af7b141023e6"
+      "version": "6dbe9386d217"
     },
     {
       "code": "S5I",
       "name": "一撃マスター",
       "official": 70,
-      "count": 81,
+      "count": 91,
       "file": "cards/pokemon-ja/S5I.json",
-      "version": "8ab80541c83a"
+      "version": "250bb37781f6"
     },
     {
       "code": "SC2",
@@ -830,17 +846,17 @@
       "code": "S1H",
       "name": "シールド",
       "official": 60,
-      "count": 68,
+      "count": 75,
       "file": "cards/pokemon-ja/S1H.json",
-      "version": "fa876bab3fc2"
+      "version": "eb2673ab4806"
     },
     {
       "code": "S1W",
       "name": "ソード",
       "official": 60,
-      "count": 68,
+      "count": 75,
       "file": "cards/pokemon-ja/S1W.json",
-      "version": "4b60916c44c1"
+      "version": "dc3c4849cef5"
     },
     {
       "code": "S-P",
@@ -861,33 +877,33 @@
       "code": "BW",
       "name": "エクストラレギュレーションBOX",
       "official": 48,
-      "count": 15,
+      "count": 51,
       "file": "cards/pokemon-ja/BW.json",
-      "version": "2148f2928172"
+      "version": "d480328562c3"
     },
     {
       "code": "SM12",
       "name": "オルタージェネシス",
       "official": 95,
-      "count": 108,
+      "count": 117,
       "file": "cards/pokemon-ja/SM12.json",
-      "version": "cb05d67b18f9"
+      "version": "c59a41e60ddb"
     },
     {
       "code": "SM11b",
       "name": "ドリームリーグ",
       "official": 49,
-      "count": 68,
+      "count": 75,
       "file": "cards/pokemon-ja/SM11b.json",
-      "version": "4db653d57adb"
+      "version": "4849c6182864"
     },
     {
       "code": "SM11a",
       "name": "リミックスバウト",
       "official": 64,
-      "count": 73,
+      "count": 80,
       "file": "cards/pokemon-ja/SM11a.json",
-      "version": "a336a41d9562"
+      "version": "e723fcd1e039"
     },
     {
       "code": "SMM",
@@ -901,9 +917,9 @@
       "code": "SM11",
       "name": "ミラクルツイン",
       "official": 94,
-      "count": 106,
+      "count": 115,
       "file": "cards/pokemon-ja/SM11.json",
-      "version": "4ca8670f3254"
+      "version": "6e9f71e3aef4"
     },
     {
       "code": "SMP2",
@@ -917,9 +933,9 @@
       "code": "SM10b",
       "name": "スカイレジェンド",
       "official": 54,
-      "count": 62,
+      "count": 69,
       "file": "cards/pokemon-ja/SM10b.json",
-      "version": "94d7d0646496"
+      "version": "14c16e1e71b1"
     },
     {
       "code": "SMSMP",
@@ -956,17 +972,17 @@
       "code": "SM10",
       "name": "ダブルブレイズ",
       "official": 95,
-      "count": 107,
+      "count": 116,
       "file": "cards/pokemon-ja/SM10.json",
-      "version": "206d4878a980"
+      "version": "126d6361e3fa"
     },
     {
       "code": "SM9b",
       "name": "フルメタルウォール",
       "official": 54,
-      "count": 62,
+      "count": 69,
       "file": "cards/pokemon-ja/SM9b.json",
-      "version": "4e5efe3ff5c3"
+      "version": "fbc6ba0fddab"
     },
     {
       "code": "SMK",
@@ -980,17 +996,17 @@
       "code": "SM9a",
       "name": "ポケモンカードゲーム サン&ムーン 強化拡張パックナイトユニゾン",
       "official": 55,
-      "count": 63,
+      "count": 70,
       "file": "cards/pokemon-ja/SM9a.json",
-      "version": "25a01db758fe"
+      "version": "14ca195c8047"
     },
     {
       "code": "SM9",
       "name": "タッグボルト",
       "official": 95,
-      "count": 109,
+      "count": 118,
       "file": "cards/pokemon-ja/SM9.json",
-      "version": "b540c63599eb"
+      "version": "43d381a88269"
     },
     {
       "code": "SMI",
@@ -1001,60 +1017,44 @@
       "version": "0ff968739653"
     },
     {
-      "code": "XY7",
-      "name": "ポケモンカードゲームXY 拡張パックバンデットリング",
-      "official": 81,
-      "count": 11,
-      "file": "cards/pokemon-ja/XY7.json",
-      "version": "dc96bc021a8a"
-    },
-    {
-      "code": "XY6",
-      "name": "ポケモンカードゲームXY 拡張パックエメラルドブレイク",
-      "official": 78,
-      "count": 11,
-      "file": "cards/pokemon-ja/XY6.json",
-      "version": "24f202655082"
-    },
-    {
       "code": "SM8b",
       "name": "GXウルトラシャイニー",
       "official": 150,
-      "count": 243,
+      "count": 250,
       "file": "cards/pokemon-ja/SM8b.json",
-      "version": "6b6e0edf278b"
+      "version": "4dc366c4ae6f"
     },
     {
       "code": "SM8a",
       "name": "ダークオーダー",
       "official": 52,
-      "count": 58,
+      "count": 65,
       "file": "cards/pokemon-ja/SM8a.json",
-      "version": "be587401b765"
+      "version": "f36b974caa73"
     },
     {
       "code": "SM8",
       "name": "超爆インパクト",
       "official": 95,
-      "count": 103,
+      "count": 111,
       "file": "cards/pokemon-ja/SM8.json",
-      "version": "b618d7e7865f"
+      "version": "26b730876078"
     },
     {
       "code": "SM7b",
       "name": "フェアリーライズ",
       "official": 50,
-      "count": 56,
+      "count": 63,
       "file": "cards/pokemon-ja/SM7b.json",
-      "version": "5ea0b4958dcb"
+      "version": "338b6007fd63"
     },
     {
       "code": "SM7a",
       "name": "迅雷スパーク",
       "official": 60,
-      "count": 66,
+      "count": 73,
       "file": "cards/pokemon-ja/SM7a.json",
-      "version": "1414e6c45500"
+      "version": "0d0eae8be44d"
     },
     {
       "code": "SMH",
@@ -1068,41 +1068,41 @@
       "code": "SM7",
       "name": "裂空のカリスマ",
       "official": 96,
-      "count": 104,
+      "count": 112,
       "file": "cards/pokemon-ja/SM7.json",
-      "version": "d91a436be729"
+      "version": "5704ab5a58d3"
     },
     {
       "code": "SM6b",
       "name": "チャンピオンロード",
       "official": 66,
-      "count": 77,
+      "count": 86,
       "file": "cards/pokemon-ja/SM6b.json",
-      "version": "e85d7a5d7c28"
+      "version": "14c83e28df15"
     },
     {
       "code": "SM6a",
       "name": "ドラゴンストーム",
       "official": 53,
-      "count": 59,
+      "count": 66,
       "file": "cards/pokemon-ja/SM6a.json",
-      "version": "d009acf0c184"
+      "version": "ad3854354024"
     },
     {
       "code": "SM6",
       "name": "禁断の光",
       "official": 94,
-      "count": 102,
+      "count": 110,
       "file": "cards/pokemon-ja/SM6.json",
-      "version": "9c1f8c192cf5"
+      "version": "0fb246ad1a93"
     },
     {
       "code": "SMG",
       "name": "ポケモンカードゲーム サン&ムーン デッキビルドBOXウルトラムーン",
       "official": 41,
-      "count": 12,
+      "count": 41,
       "file": "cards/pokemon-ja/SMG.json",
-      "version": "4b2d7abbb6aa"
+      "version": "ed014bca6bf6"
     },
     {
       "code": "SM5p",
@@ -1116,25 +1116,25 @@
       "code": "SMF",
       "name": "ポケモンカードゲーム サン&ムーン プレミアムトレーナーボックス ウルトラサン・ウルトラムーン",
       "official": 20,
-      "count": 12,
+      "count": 20,
       "file": "cards/pokemon-ja/SMF.json",
-      "version": "03aced114aac"
+      "version": "c9e2fa3fa08d"
     },
     {
       "code": "SM5M",
       "name": "ウルトラムーン",
       "official": 66,
-      "count": 72,
+      "count": 78,
       "file": "cards/pokemon-ja/SM5M.json",
-      "version": "e5448b30946c"
+      "version": "a0a7878e9805"
     },
     {
       "code": "SM5S",
       "name": "ウルトラサン",
       "official": 66,
-      "count": 72,
+      "count": 78,
       "file": "cards/pokemon-ja/SM5S.json",
-      "version": "ff956895c016"
+      "version": "70f92b1c02dd"
     },
     {
       "code": "SME",
@@ -1156,17 +1156,17 @@
       "code": "SM4S",
       "name": "覚醒の勇者",
       "official": 50,
-      "count": 55,
+      "count": 62,
       "file": "cards/pokemon-ja/SM4S.json",
-      "version": "13c4787deeb8"
+      "version": "95c9d9ef6694"
     },
     {
       "code": "SM4A",
       "name": "超次元の暴獣",
       "official": 50,
-      "count": 55,
+      "count": 62,
       "file": "cards/pokemon-ja/SM4A.json",
-      "version": "2d702525b807"
+      "version": "859b0ae5fbd7"
     },
     {
       "code": "SM3p",
@@ -1180,25 +1180,25 @@
       "code": "SM3N",
       "name": "光を喰らう闇",
       "official": 51,
-      "count": 57,
+      "count": 64,
       "file": "cards/pokemon-ja/SM3N.json",
-      "version": "845d2dc87711"
+      "version": "314c09c8446e"
     },
     {
       "code": "SM3H",
       "name": "闘う虹を見たか",
       "official": 51,
-      "count": 57,
+      "count": 64,
       "file": "cards/pokemon-ja/SM3H.json",
-      "version": "b2a38d024b70"
+      "version": "66e27a969c0e"
     },
     {
       "code": "XY",
       "name": "THE BEST OF XY",
       "official": 171,
-      "count": 396,
+      "count": 403,
       "file": "cards/pokemon-ja/XY.json",
-      "version": "40a11a20c0dd"
+      "version": "16b9ea024a0b"
     },
     {
       "code": "SMD",
@@ -1220,9 +1220,9 @@
       "code": "SM2L",
       "name": "アローラの月光",
       "official": 50,
-      "count": 55,
+      "count": 62,
       "file": "cards/pokemon-ja/SM2L.json",
-      "version": "6712c748e5d8"
+      "version": "beb62bce7b69"
     },
     {
       "code": "SMC",
@@ -1236,9 +1236,9 @@
       "code": "SM2K",
       "name": "キミを待つ島々",
       "official": 50,
-      "count": 55,
+      "count": 62,
       "file": "cards/pokemon-ja/SM2K.json",
-      "version": "c982630e8afc"
+      "version": "964f837e061d"
     },
     {
       "code": "SMP1",
@@ -1275,9 +1275,9 @@
       "code": "SMB",
       "name": "プレミアムトレーナーボックス",
       "official": 18,
-      "count": 6,
+      "count": 18,
       "file": "cards/pokemon-ja/SMB.json",
-      "version": "b2ded096070f"
+      "version": "95b0414967ad"
     },
     {
       "code": "SMA",
@@ -1291,17 +1291,17 @@
       "code": "SM1M",
       "name": "ポケモンカードゲーム サン&ムーン 拡張パックコレクション ムーン",
       "official": 60,
-      "count": 66,
+      "count": 73,
       "file": "cards/pokemon-ja/SM1M.json",
-      "version": "e8e033baffc8"
+      "version": "94f53751028b"
     },
     {
       "code": "SM1S",
       "name": "コレクション サン",
       "official": 60,
-      "count": 66,
+      "count": 73,
       "file": "cards/pokemon-ja/SM1S.json",
-      "version": "07cb3bd2f03f"
+      "version": "10c3ddd9f9d8"
     },
     {
       "code": "SM0",
@@ -1315,9 +1315,9 @@
       "code": "CP6",
       "name": "ポケモンカードゲームXY BREAK コンセプトパックポケットモンスターカードゲーム 拡張パック 20th Anniversary",
       "official": 87,
-      "count": 99,
+      "count": 103,
       "file": "cards/pokemon-ja/CP6.json",
-      "version": "46dbf6e3bc19"
+      "version": "53d1edc0ee17"
     },
     {
       "code": "CP5",
@@ -1331,25 +1331,25 @@
       "code": "XY11-Br",
       "name": "ポケモンカードゲームXY BREAK 拡張パック冷酷の反逆者",
       "official": 54,
-      "count": 55,
+      "count": 59,
       "file": "cards/pokemon-ja/XY11-Br.json",
-      "version": "ab6fd0ec9c99"
+      "version": "c055779b38d8"
     },
     {
       "code": "XY11-Bb",
       "name": "ポケモンカードゲームXY BREAK 拡張パック爆熱の闘士",
       "official": 54,
-      "count": 55,
+      "count": 59,
       "file": "cards/pokemon-ja/XY11-Bb.json",
-      "version": "d9b53c46a11c"
+      "version": "e2cbc2f0c00f"
     },
     {
       "code": "CP4",
       "name": "ポケモンカードゲームXY BREAK プレミアムチャンピオンパックEX×M×BREAK",
       "official": 131,
-      "count": 129,
+      "count": 131,
       "file": "cards/pokemon-ja/CP4.json",
-      "version": "c53d50956094"
+      "version": "c8b5fde3ca45"
     },
     {
       "code": "XYH",
@@ -1363,9 +1363,9 @@
       "code": "XYG",
       "name": "ポケモンカードゲームXY BREAK パーフェクトバトルデッキ60ジガルデEX",
       "official": 19,
-      "count": 18,
+      "count": 19,
       "file": "cards/pokemon-ja/XYG.json",
-      "version": "9f1d39d70dd2"
+      "version": "03b34745d817"
     },
     {
       "code": "XY10-B",
@@ -1403,9 +1403,9 @@
       "code": "XYF",
       "name": "ポケモンカードゲームXY BREAK コンボデッキ60ゴルダックBREAK+パルキアEX",
       "official": 16,
-      "count": 15,
+      "count": 16,
       "file": "cards/pokemon-ja/XYF.json",
-      "version": "79754d27eb87"
+      "version": "45955eea6aa9"
     },
     {
       "code": "SNPo",
@@ -1427,17 +1427,17 @@
       "code": "XY8-Br",
       "name": "ポケモンカードゲームXY BREAK 拡張パック赤い閃光",
       "official": 59,
-      "count": 62,
+      "count": 65,
       "file": "cards/pokemon-ja/XY8-Br.json",
-      "version": "dae2bb66eb6d"
+      "version": "aaa6321ad326"
     },
     {
       "code": "XY8-Bb",
       "name": "ポケモンカードゲームXY BREAK 拡張パック青い衝撃",
       "official": 59,
-      "count": 62,
+      "count": 65,
       "file": "cards/pokemon-ja/XY8-Bb.json",
-      "version": "b6c1307e177a"
+      "version": "4ec27f21b2ae"
     },
     {
       "code": "MMB-S",
@@ -1507,17 +1507,17 @@
       "code": "XY5-Bt",
       "name": "ポケモンカードゲームXY 拡張パックタイダルストーム",
       "official": 70,
-      "count": 78,
+      "count": 80,
       "file": "cards/pokemon-ja/XY5-Bt.json",
-      "version": "58ef541b53dc"
+      "version": "97986707a444"
     },
     {
       "code": "XY5-Bg",
       "name": "ポケモンカードゲームXY 拡張パックガイアボルケーノ",
       "official": 70,
-      "count": 78,
+      "count": 80,
       "file": "cards/pokemon-ja/XY5-Bg.json",
-      "version": "e4dc758b31d5"
+      "version": "47673cff283e"
     },
     {
       "code": "XYC",
@@ -1528,28 +1528,28 @@
       "version": "ebf85db58630"
     },
     {
-      "code": "XYB",
-      "name": "ポケモンカードゲームXY ハイパーメタルチェーンデッキ60ディアルガEX+ギルガルドEX",
-      "official": 18,
-      "count": 18,
-      "file": "cards/pokemon-ja/XYB.json",
-      "version": "8504ebf46c74"
-    },
-    {
       "code": "XY4",
       "name": "ポケモンカードゲームXY 拡張パックファントムゲート",
       "official": 88,
-      "count": 95,
+      "count": 97,
       "file": "cards/pokemon-ja/XY4.json",
-      "version": "df34fb9eaf7f"
+      "version": "6a3f2e595ee4"
+    },
+    {
+      "code": "XYB",
+      "name": "ポケモンカードゲームXY ハイパーメタルチェーンデッキ60ディアルガEX+ギルガルドEX",
+      "official": 18,
+      "count": 19,
+      "file": "cards/pokemon-ja/XYB.json",
+      "version": "a9bac243abfa"
     },
     {
       "code": "XY3",
       "name": "ポケモンカードゲームXY 拡張パックライジングフィスト",
       "official": 96,
-      "count": 103,
+      "count": 105,
       "file": "cards/pokemon-ja/XY3.json",
-      "version": "6c31f7928a28"
+      "version": "2a2c9529ec4f"
     },
     {
       "code": "XYA",
@@ -1563,9 +1563,9 @@
       "code": "XY2",
       "name": "ポケモンカードゲームXY 拡張パックワイルドブレイズ",
       "official": 80,
-      "count": 87,
+      "count": 90,
       "file": "cards/pokemon-ja/XY2.json",
-      "version": "dc26e9510d26"
+      "version": "2a2a90bf7c40"
     },
     {
       "code": "Y30",
@@ -1650,9 +1650,9 @@
       "code": "SC",
       "name": "ポケモンカードゲームBW コンセプトパックシャイニーコレクション",
       "official": 20,
-      "count": 20,
+      "count": 21,
       "file": "cards/pokemon-ja/SC.json",
-      "version": "e36851ad76e3"
+      "version": "870466608593"
     },
     {
       "code": "BW8-Brn",
@@ -2017,9 +2017,9 @@
       "code": "LL",
       "name": "ポケモンカードゲーム 強化パックロストリンク",
       "official": 40,
-      "count": 38,
+      "count": 40,
       "file": "cards/pokemon-ja/LL.json",
-      "version": "eb2a90473500"
+      "version": "60dfdfccd687"
     },
     {
       "code": "L2-B",
@@ -2057,9 +2057,9 @@
       "code": "Bk",
       "name": "ポケモンカードゲーム バトルスタートデッキ カメックス",
       "official": 10,
-      "count": 11,
+      "count": 15,
       "file": "cards/pokemon-ja/Bk.json",
-      "version": "be46f9c8be2e"
+      "version": "773295d4ec95"
     },
     {
       "code": "Bb",

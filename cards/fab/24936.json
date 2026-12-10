@@ -36,7 +36,14 @@
       "type": "Hero",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/730169_200w.jpg",
       "url": "https://www.tcgplayer.com/product/730169/flesh-and-blood-tcg-demo-deck-dorinthea-dorinthea-quicksilver-prodigy",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 3.5,
+          "low": 3.5,
+          "mid": 3.5
+        }
+      ]
     },
     {
       "id": 730170,
@@ -169,5 +176,5 @@
       "prices": []
     }
   ],
-  "pricesAt": "2026-12-09"
+  "pricesAt": "2026-12-10"
 }

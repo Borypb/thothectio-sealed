@@ -9,14 +9,7 @@
       "type": "Hero",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/225739_200w.jpg",
       "url": "https://www.tcgplayer.com/product/225739/flesh-and-blood-tcg-hero-deck-katsu-katsu-the-wanderer",
-      "prices": [
-        {
-          "sub": "1st Edition Normal",
-          "usd": 19.99,
-          "low": 20,
-          "mid": 20
-        }
-      ]
+      "prices": []
     },
     {
       "id": 225742,
@@ -98,9 +91,9 @@
       "prices": [
         {
           "sub": "1st Edition Normal",
-          "usd": 6.85,
+          "usd": 6.27,
           "low": 3,
-          "mid": 6.85
+          "mid": 6.27
         }
       ]
     },
@@ -203,9 +196,9 @@
       "prices": [
         {
           "sub": "1st Edition Normal",
-          "usd": 0.3,
-          "low": 0.3,
-          "mid": 0.94
+          "usd": 0.94,
+          "low": 0.95,
+          "mid": 0.95
         }
       ]
     },
@@ -532,5 +525,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-09"
+  "pricesAt": "2026-12-10"
 }

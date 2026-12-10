@@ -985,7 +985,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.35,
+          "usd": 0.3,
           "low": 0.3,
           "mid": 0.35
         }
@@ -1021,7 +1021,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.25,
+          "usd": 0.23,
           "low": 0.15,
           "mid": 0.23
         }
@@ -1209,7 +1209,7 @@
           "sub": "Normal",
           "usd": 3.45,
           "low": 1,
-          "mid": 1
+          "mid": 1.03
         }
       ]
     },
@@ -1279,7 +1279,7 @@
           "sub": "Normal",
           "usd": 1,
           "low": 1,
-          "mid": 1.01
+          "mid": 1
         }
       ]
     },
@@ -1650,14 +1650,7 @@
       "type": "Instant",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/695908_200w.jpg",
       "url": "https://www.tcgplayer.com/product/695908/flesh-and-blood-tcg-silver-age-chapter-3-arcane-polarity-red-sba030",
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 3.75,
-          "low": 3.59,
-          "mid": 3.59
-        }
-      ]
+      "prices": []
     },
     {
       "id": 695909,
@@ -1690,8 +1683,8 @@
         {
           "sub": "Normal",
           "usd": 1.13,
-          "low": 1.12,
-          "mid": 1.13
+          "low": 1.13,
+          "mid": 1.16
         }
       ]
     },
@@ -3056,5 +3049,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-09"
+  "pricesAt": "2026-12-10"
 }

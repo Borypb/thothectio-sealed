@@ -29,7 +29,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.14,
+          "usd": 0.13,
           "low": 0.05,
           "mid": 0.16
         }
@@ -97,9 +97,9 @@
       "prices": [
         {
           "sub": "Holofoil",
-          "usd": 1.89,
+          "usd": 1.85,
           "low": 1.55,
-          "mid": 2.51
+          "mid": 2.5
         }
       ]
     },
@@ -114,7 +114,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.18,
+          "usd": 0.19,
           "low": 0.1,
           "mid": 0.25
         }
@@ -131,7 +131,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.2,
+          "usd": 0.21,
           "low": 0.1,
           "mid": 0.25
         }
@@ -217,7 +217,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.16,
+          "usd": 0.15,
           "low": 0.05,
           "mid": 0.2
         }
@@ -234,7 +234,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.26,
+          "usd": 0.25,
           "low": 0.1,
           "mid": 0.27
         }
@@ -251,7 +251,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.24,
+          "usd": 0.23,
           "low": 0.1,
           "mid": 0.25
         }
@@ -286,7 +286,7 @@
       "prices": [
         {
           "sub": "Holofoil",
-          "usd": 40.96,
+          "usd": 40.93,
           "low": 40,
           "mid": 45.06
         }
@@ -322,7 +322,7 @@
       "prices": [
         {
           "sub": "Holofoil",
-          "usd": 1.03,
+          "usd": 1.02,
           "low": 0.69,
           "mid": 2
         }
@@ -340,7 +340,7 @@
       "prices": [
         {
           "sub": "Holofoil",
-          "usd": 1.07,
+          "usd": 1.04,
           "low": 0.89,
           "mid": 2
         }
@@ -360,7 +360,7 @@
           "sub": "Holofoil",
           "usd": 1.58,
           "low": 0.99,
-          "mid": 1.98
+          "mid": 1.97
         }
       ]
     },
@@ -377,8 +377,8 @@
         {
           "sub": "Holofoil",
           "usd": 80.69,
-          "low": 74.71,
-          "mid": 99
+          "low": 74.69,
+          "mid": 97.5
         }
       ]
     },
@@ -394,7 +394,7 @@
       "prices": [
         {
           "sub": "Holofoil",
-          "usd": 2.9,
+          "usd": 2.79,
           "low": 1.88,
           "mid": 2.99
         }
@@ -412,9 +412,9 @@
       "prices": [
         {
           "sub": "Holofoil",
-          "usd": 10.61,
-          "low": 9.91,
-          "mid": 15
+          "usd": 11,
+          "low": 10.08,
+          "mid": 14.91
         }
       ]
     },
@@ -432,7 +432,7 @@
           "sub": "Holofoil",
           "usd": 6.39,
           "low": 5,
-          "mid": 9.47
+          "mid": 9.41
         }
       ]
     },
@@ -448,7 +448,7 @@
       "prices": [
         {
           "sub": "Holofoil",
-          "usd": 1.93,
+          "usd": 1.84,
           "low": 0.9,
           "mid": 2.65
         }
@@ -467,7 +467,7 @@
         {
           "sub": "Holofoil",
           "usd": 24.31,
-          "low": 22.69,
+          "low": 21.4,
           "mid": 24.73
         }
       ]
@@ -484,9 +484,9 @@
       "prices": [
         {
           "sub": "Holofoil",
-          "usd": 36.08,
+          "usd": 36.07,
           "low": 35.08,
-          "mid": 41.75
+          "mid": 40.48
         }
       ]
     },
@@ -502,9 +502,9 @@
       "prices": [
         {
           "sub": "Holofoil",
-          "usd": 1.99,
-          "low": 0.61,
-          "mid": 2.11
+          "usd": 1.95,
+          "low": 0.49,
+          "mid": 2.1
         }
       ]
     },
@@ -521,7 +521,7 @@
         {
           "sub": "Holofoil",
           "usd": 2.84,
-          "low": 1.38,
+          "low": 1.18,
           "mid": 3.24
         }
       ]
@@ -538,8 +538,8 @@
       "prices": [
         {
           "sub": "Holofoil",
-          "usd": 2.43,
-          "low": 1.88,
+          "usd": 2.4,
+          "low": 1.75,
           "mid": 3.07
         }
       ]
@@ -558,7 +558,7 @@
           "sub": "Holofoil",
           "usd": 2.88,
           "low": 2,
-          "mid": 3.75
+          "mid": 3.7
         }
       ]
     },
@@ -574,12 +574,12 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.25,
-          "low": 0.17,
+          "usd": 0.24,
+          "low": 0.15,
           "mid": 0.26
         }
       ]
     }
   ],
-  "pricesAt": "2026-12-09"
+  "pricesAt": "2026-12-10"
 }

@@ -134,7 +134,7 @@
           "sub": "Normal",
           "usd": 1.43,
           "low": 0.91,
-          "mid": 1.56
+          "mid": 1.61
         }
       ]
     },
@@ -151,7 +151,7 @@
           "sub": "Normal",
           "usd": 0.48,
           "low": 0.35,
-          "mid": 0.73
+          "mid": 0.84
         }
       ]
     },
@@ -253,7 +253,7 @@
         {
           "sub": "Normal",
           "usd": 2.71,
-          "low": 2.5,
+          "low": 2.45,
           "mid": 3.28
         }
       ]
@@ -322,7 +322,7 @@
           "sub": "Normal",
           "usd": 0.28,
           "low": 0.03,
-          "mid": 0.3
+          "mid": 0.28
         }
       ]
     },
@@ -337,7 +337,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.63,
+          "usd": 0.64,
           "low": 0.25,
           "mid": 1
         }
@@ -542,7 +542,7 @@
         {
           "sub": "Normal",
           "usd": 0.22,
-          "low": 0.12,
+          "low": 0.15,
           "mid": 0.3
         }
       ]
@@ -557,7 +557,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.53,
+          "usd": 0.56,
           "low": 0.24,
           "mid": 1
         }
@@ -575,9 +575,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.33,
+          "usd": 0.32,
           "low": 0.09,
-          "mid": 0.33
+          "mid": 0.32
         }
       ]
     },
@@ -679,7 +679,7 @@
           "sub": "Normal",
           "usd": 0.38,
           "low": 0.09,
-          "mid": 0.45
+          "mid": 0.44
         }
       ]
     },
@@ -695,7 +695,7 @@
           "sub": "Normal",
           "usd": 4.03,
           "low": 2.75,
-          "mid": 4.97
+          "mid": 4.89
         }
       ],
       "pendingImage": "https://tcgplayer-cdn.tcgplayer.com/product/493715_200w.jpg"
@@ -713,7 +713,7 @@
           "sub": "Normal",
           "usd": 1.12,
           "low": 0.95,
-          "mid": 1.5
+          "mid": 1.55
         }
       ]
     },
@@ -746,9 +746,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 4.65,
-          "low": 3.49,
-          "mid": 5.22
+          "usd": 4.46,
+          "low": 3.4,
+          "mid": 5.01
         }
       ]
     },
@@ -850,7 +850,7 @@
           "sub": "Normal",
           "usd": 0.07,
           "low": 0.04,
-          "mid": 0.25
+          "mid": 0.23
         }
       ]
     },
@@ -923,5 +923,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-09"
+  "pricesAt": "2026-12-10"
 }

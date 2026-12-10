@@ -132,14 +132,7 @@
       "type": "Equipment",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/676515_200w.jpg",
       "url": "https://www.tcgplayer.com/product/676515/flesh-and-blood-tcg-silver-age-chapter-2-blade-beckoner-boots-sar008",
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 2.14,
-          "low": 2.14,
-          "mid": 2.14
-        }
-      ]
+      "prices": []
     },
     {
       "id": 676516,
@@ -530,7 +523,7 @@
           "sub": "Normal",
           "usd": 2.75,
           "low": 1.75,
-          "mid": 1.9
+          "mid": 1.95
         }
       ]
     },
@@ -1297,7 +1290,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.21,
+          "usd": 0.22,
           "low": 0.21,
           "mid": 0.23
         }
@@ -1672,7 +1665,7 @@
           "sub": "Normal",
           "usd": 0.34,
           "low": 0.37,
-          "mid": 0.38
+          "mid": 0.4
         }
       ]
     },
@@ -1742,8 +1735,8 @@
         {
           "sub": "Normal",
           "usd": 2.97,
-          "low": 9.89,
-          "mid": 10.29
+          "low": 11.75,
+          "mid": 11.93
         }
       ]
     },
@@ -2759,14 +2752,7 @@
       "type": "Instant",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/676669_200w.jpg",
       "url": "https://www.tcgplayer.com/product/676669/flesh-and-blood-tcg-silver-age-chapter-2-arcane-polarity",
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 3.04,
-          "low": 3.04,
-          "mid": 3.04
-        }
-      ]
+      "prices": []
     },
     {
       "id": 676670,
@@ -2892,5 +2878,5 @@
       ]
     }
   ],
-  "pricesAt": "2026-12-09"
+  "pricesAt": "2026-12-10"
 }

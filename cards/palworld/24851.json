@@ -13,9 +13,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 6.76,
+          "usd": 6.65,
           "low": 4.79,
-          "mid": 8.95
+          "mid": 8.97
         }
       ]
     },
@@ -30,7 +30,7 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 0.78,
+          "usd": 0.77,
           "low": 0.4,
           "mid": 1
         }
@@ -49,7 +49,7 @@
           "sub": "Foil",
           "usd": 1.68,
           "low": 0.8,
-          "mid": 2
+          "mid": 1.98
         }
       ]
     },
@@ -64,9 +64,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 1.08,
+          "usd": 1.04,
           "low": 0.25,
-          "mid": 1.56
+          "mid": 1.55
         }
       ]
     },
@@ -81,8 +81,8 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 0.96,
-          "low": 0.5,
+          "usd": 0.95,
+          "low": 0.49,
           "mid": 1.44
         }
       ]
@@ -100,7 +100,7 @@
           "sub": "Foil",
           "usd": 1.69,
           "low": 0.89,
-          "mid": 1.94
+          "mid": 1.9
         }
       ]
     },
@@ -132,7 +132,7 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 0.98,
+          "usd": 0.97,
           "low": 0.6,
           "mid": 1
         }
@@ -151,7 +151,7 @@
           "sub": "Foil",
           "usd": 1.41,
           "low": 0.25,
-          "mid": 1.74
+          "mid": 1.52
         }
       ]
     },
@@ -168,7 +168,7 @@
           "sub": "Normal",
           "usd": 101.01,
           "low": 86.46,
-          "mid": 88.88
+          "mid": 88.87
         }
       ]
     },
@@ -184,7 +184,7 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 22.67,
+          "usd": 22.23,
           "low": 21,
           "mid": 36
         }
@@ -212,9 +212,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 4.66,
+          "usd": 4.6,
           "low": 3.67,
-          "mid": 7
+          "mid": 5
         }
       ]
     },
@@ -229,9 +229,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 4.71,
-          "low": 4.5,
-          "mid": 5
+          "usd": 4.67,
+          "low": 4,
+          "mid": 5.72
         }
       ]
     },
@@ -246,9 +246,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 4.67,
+          "usd": 4.62,
           "low": 3.67,
-          "mid": 5.63
+          "mid": 6.47
         }
       ]
     },
@@ -266,7 +266,7 @@
           "sub": "Foil",
           "usd": 545.12,
           "low": 245,
-          "mid": 290.33
+          "mid": 284.99
         }
       ]
     },
@@ -283,7 +283,7 @@
           "sub": "Foil",
           "usd": 72.31,
           "low": 27,
-          "mid": 41.07
+          "mid": 40.78
         }
       ]
     },
@@ -300,7 +300,7 @@
           "sub": "Foil",
           "usd": 96.75,
           "low": 29,
-          "mid": 37.09
+          "mid": 37.05
         }
       ]
     },
@@ -317,7 +317,7 @@
           "sub": "Foil",
           "usd": 36.04,
           "low": 27.37,
-          "mid": 30.69
+          "mid": 31.95
         }
       ]
     },
@@ -350,8 +350,8 @@
         {
           "sub": "Foil",
           "usd": 53.75,
-          "low": 18,
-          "mid": 28.1
+          "low": 17,
+          "mid": 26.95
         }
       ]
     },
@@ -367,7 +367,7 @@
         {
           "sub": "Foil",
           "usd": 37.28,
-          "low": 18.17,
+          "low": 19,
           "mid": 25
         }
       ]
@@ -385,7 +385,7 @@
           "sub": "Foil",
           "usd": 51.67,
           "low": 30,
-          "mid": 46.23
+          "mid": 45.53
         }
       ]
     },
@@ -402,7 +402,7 @@
           "sub": "Foil",
           "usd": 35.88,
           "low": 23.65,
-          "mid": 35.44
+          "mid": 35.88
         }
       ]
     },
@@ -446,6 +446,7 @@
       "name": "Chikipi - My First Pal",
       "number": "EPR-019",
       "rarity": "PR",
+      "type": "Pal",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723005_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723005/palworld-official-card-game-palworld-promo-cards-chikipi-my-first-pal-epr-019",
       "prices": [
@@ -462,12 +463,13 @@
       "name": "Lamball - My First Pal",
       "number": "EPR-018",
       "rarity": "PR",
+      "type": "Pal",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723006_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723006/palworld-official-card-game-palworld-promo-cards-lamball-my-first-pal-epr-018",
       "prices": [
         {
           "sub": "Foil",
-          "usd": 120,
+          "usd": 115,
           "low": 100,
           "mid": 109.51
         }
@@ -478,6 +480,7 @@
       "name": "Leezpunk - Treasure Bandit",
       "number": "EPR-017",
       "rarity": "PR",
+      "type": "Pal",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723007_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723007/palworld-official-card-game-palworld-promo-cards-leezpunk-treasure-bandit-epr-017",
       "prices": [
@@ -494,6 +497,7 @@
       "name": "Depresso - Late Night Hustler",
       "number": "EPR-016",
       "rarity": "PR",
+      "type": "Pal",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723009_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723009/palworld-official-card-game-palworld-promo-cards-depresso-late-night-hustler-epr-016",
       "prices": [
@@ -510,14 +514,15 @@
       "name": "Foxparks - Light of Courage",
       "number": "EPR-012",
       "rarity": "PR",
+      "type": "Pal",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723010_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723010/palworld-official-card-game-palworld-promo-cards-foxparks-light-of-courage-epr-012",
       "prices": [
         {
           "sub": "Foil",
-          "usd": 250,
+          "usd": 225,
           "low": 200,
-          "mid": 200
+          "mid": 220
         }
       ]
     },
@@ -526,6 +531,7 @@
       "name": "Cattiva - My First Pal",
       "number": "EPR-020",
       "rarity": "PR",
+      "type": "Pal",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723011_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723011/palworld-official-card-game-palworld-promo-cards-cattiva-my-first-pal-epr-020",
       "prices": [
@@ -542,14 +548,15 @@
       "name": "Treasure Chest Found!",
       "number": "EPR-013",
       "rarity": "PR",
+      "type": "Event",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723012_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723012/palworld-official-card-game-palworld-promo-cards-treasure-chest-found-epr-013",
       "prices": [
         {
           "sub": "Foil",
-          "usd": 100,
+          "usd": 130,
           "low": 100,
-          "mid": 100
+          "mid": 130
         }
       ]
     },
@@ -558,14 +565,15 @@
       "name": "Pengullet - Yearning for the Sky",
       "number": "EPR-014",
       "rarity": "PR",
+      "type": "Pal",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723013_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723013/palworld-official-card-game-palworld-promo-cards-pengullet-yearning-for-the-sky-epr-014",
       "prices": [
         {
           "sub": "Foil",
-          "usd": 175,
+          "usd": 172.5,
           "low": 169.99,
-          "mid": 175
+          "mid": 172.5
         }
       ]
     },
@@ -574,6 +582,7 @@
       "name": "Found an Egg!",
       "number": "EPR-015",
       "rarity": "PR",
+      "type": "Event",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723014_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723014/palworld-official-card-game-palworld-promo-cards-found-an-egg-epr-015",
       "prices": [
@@ -591,6 +600,7 @@
       "label": "Masters League 3rd Place",
       "number": "ESOUL-016",
       "rarity": "PR",
+      "type": "Soul",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723015_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723015/palworld-official-card-game-palworld-promo-cards-soul-esoul-016-masters-league-3rd-place",
       "prices": []
@@ -601,6 +611,7 @@
       "label": "Masters League 2nd Place",
       "number": "ESOUL-015",
       "rarity": "PR",
+      "type": "Soul",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723016_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723016/palworld-official-card-game-palworld-promo-cards-soul-esoul-015-masters-league-2nd-place",
       "prices": []
@@ -611,6 +622,7 @@
       "label": "Masters League 1st Place",
       "number": "ESOUL-014",
       "rarity": "PR",
+      "type": "Soul",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/723017_200w.jpg",
       "url": "https://www.tcgplayer.com/product/723017/palworld-official-card-game-palworld-promo-cards-soul-esoul-015-masters-league-1st-place",
       "prices": []
@@ -627,8 +639,8 @@
         {
           "sub": "Foil",
           "usd": 8.32,
-          "low": 3.67,
-          "mid": 5
+          "low": 3.44,
+          "mid": 4.97
         }
       ]
     },
@@ -645,7 +657,7 @@
           "sub": "Foil",
           "usd": 32.57,
           "low": 27.99,
-          "mid": 31.95
+          "mid": 31.94
         }
       ]
     },
@@ -660,7 +672,7 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 5,
+          "usd": 4.56,
           "low": 3.67,
           "mid": 5
         }
@@ -763,8 +775,8 @@
         {
           "sub": "Foil",
           "usd": 35,
-          "low": 25,
-          "mid": 29
+          "low": 24.01,
+          "mid": 28
         }
       ]
     },
@@ -781,7 +793,7 @@
           "sub": "Foil",
           "usd": 7.98,
           "low": 4.6,
-          "mid": 5.95
+          "mid": 5.92
         }
       ]
     },
@@ -798,7 +810,7 @@
           "sub": "Foil",
           "usd": 45.59,
           "low": 28.67,
-          "mid": 42.69
+          "mid": 40.35
         }
       ]
     },
@@ -832,7 +844,7 @@
           "sub": "Foil",
           "usd": 31.37,
           "low": 27.65,
-          "mid": 31.16
+          "mid": 30.66
         }
       ]
     },
@@ -883,7 +895,7 @@
           "sub": "Foil",
           "usd": 139.99,
           "low": 120,
-          "mid": 149.99
+          "mid": 145
         }
       ]
     },
@@ -898,12 +910,22 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 8.55,
-          "low": 6.64,
-          "mid": 9
+          "usd": 8.2,
+          "low": 5.3,
+          "mid": 8.75
         }
       ]
+    },
+    {
+      "id": 737986,
+      "name": "Soul",
+      "number": "ESOUL-019",
+      "rarity": "PR",
+      "type": "Soul",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/737986_200w.jpg",
+      "url": "https://www.tcgplayer.com/product/737986/palworld-official-card-game-palworld-promo-cards-soul-esoul-019",
+      "prices": []
     }
   ],
-  "pricesAt": "2026-12-09"
+  "pricesAt": "2026-12-10"
 }

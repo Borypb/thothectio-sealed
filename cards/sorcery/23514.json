@@ -78,7 +78,7 @@
           "sub": "Normal",
           "usd": 42.83,
           "low": 42.33,
-          "mid": 48
+          "mid": 46.17
         }
       ]
     },
@@ -90,7 +90,14 @@
       "type": "Site",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/708056_200w.jpg",
       "url": "https://www.tcgplayer.com/product/708056/sorcery-contested-realm-dust-reward-promos-court-of-equity-foil",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Foil",
+          "usd": 176,
+          "low": 230,
+          "mid": 230
+        }
+      ]
     },
     {
       "id": 678663,
@@ -216,8 +223,8 @@
         {
           "sub": "Normal",
           "usd": 35.29,
-          "low": 38.65,
-          "mid": 40
+          "low": 40,
+          "mid": 63.74
         }
       ]
     },
@@ -425,9 +432,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 25.22,
-          "low": 18,
-          "mid": 25.34
+          "usd": 25.09,
+          "low": 19,
+          "mid": 25.67
         }
       ]
     },
@@ -647,11 +654,11 @@
         {
           "sub": "Normal",
           "usd": 38.93,
-          "low": 34.78,
-          "mid": 41.58
+          "low": 33,
+          "mid": 40.56
         }
       ]
     }
   ],
-  "pricesAt": "2026-12-09"
+  "pricesAt": "2026-12-10"
 }

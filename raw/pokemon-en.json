@@ -2,7 +2,7 @@
   "game": "pokemon",
   "lang": "en",
   "categoryId": 3,
-  "harvestedAt": "2026-12-09T17:24:52.870Z",
+  "harvestedAt": "2026-12-10T18:58:08.636Z",
   "groups": {
     "604": {
       "name": "Base Set",
@@ -8131,7 +8131,7 @@
     "2374": {
       "name": "Miscellaneous Cards & Products",
       "abbreviation": "MCAP",
-      "modifiedOn": "2026-12-07T21:09:06.327",
+      "modifiedOn": "2026-12-09T19:37:45.823",
       "products": [
         {
           "tcgplayerId": 179376,
@@ -11285,13 +11285,6 @@
           "url": "https://www.tcgplayer.com/product/606605/pokemon-miscellaneous-cards-and-products-meddling-sparks-premium-collection"
         },
         {
-          "tcgplayerId": 610741,
-          "name": "Costco Pokemon Evolving Skies Elite Trainer Box and Tin",
-          "kind": "etb",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/610741_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/610741/pokemon-miscellaneous-cards-and-products-costco-pokemon-evolving-skies-elite-trainer-box-and-tin"
-        },
-        {
           "tcgplayerId": 616291,
           "name": "Azure Legends Tin [Dialga ex]",
           "kind": "tin",
@@ -12091,7 +12084,6 @@
           "tcgplayerId": 679554,
           "name": "Mega Charizard Tin Case",
           "kind": "case",
-          "releasedOn": "2026-02-20",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/679554_200w.jpg",
           "url": "https://www.tcgplayer.com/product/679554/pokemon-miscellaneous-cards-and-products-mega-charizard-tin-case"
         },
@@ -12535,8 +12527,93 @@
           "tcgplayerId": 736405,
           "name": "Pokemon Day 2027 Collection Case",
           "kind": "case",
+          "releasedOn": "2027-01-29",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/736405_200w.jpg",
           "url": "https://www.tcgplayer.com/product/736405/pokemon-miscellaneous-cards-and-products-pokemon-day-2027-collection-case"
+        },
+        {
+          "tcgplayerId": 737995,
+          "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Galarian Slowbro V Tin",
+          "kind": "etb",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737995_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/737995/pokemon-miscellaneous-cards-and-products-costco-pokemon-tcg-2-pack-evolving-skies-elite-trainer-box-vaporeon-espeon-glaceon-and-sylveon-plus-galarian-slowbro-v-tin"
+        },
+        {
+          "tcgplayerId": 737996,
+          "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Vaporeon V Tin",
+          "kind": "etb",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737996_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/737996/pokemon-miscellaneous-cards-and-products-costco-pokemon-tcg-2-pack-evolving-skies-elite-trainer-box-vaporeon-espeon-glaceon-and-sylveon-plus-vaporeon-v-tin"
+        },
+        {
+          "tcgplayerId": 737997,
+          "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Jolteon V Tin",
+          "kind": "etb",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737997_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/737997/pokemon-miscellaneous-cards-and-products-costco-pokemon-tcg-2-pack-evolving-skies-elite-trainer-box-vaporeon-espeon-glaceon-and-sylveon-plus-jolteon-v-tin"
+        },
+        {
+          "tcgplayerId": 737998,
+          "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Lucario V Tin",
+          "kind": "etb",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737998_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/737998/pokemon-miscellaneous-cards-and-products-costco-pokemon-tcg-2-pack-evolving-skies-elite-trainer-box-vaporeon-espeon-glaceon-and-sylveon-plus-lucario-v-tin"
+        },
+        {
+          "tcgplayerId": 737999,
+          "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Mew V Tin",
+          "kind": "etb",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737999_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/737999/pokemon-miscellaneous-cards-and-products-costco-pokemon-tcg-2-pack-evolving-skies-elite-trainer-box-vaporeon-espeon-glaceon-and-sylveon-plus-mew-v-tin"
+        },
+        {
+          "tcgplayerId": 738000,
+          "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Flareon V Tin",
+          "kind": "etb",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738000_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738000/pokemon-miscellaneous-cards-and-products-costco-pokemon-tcg-2-pack-evolving-skies-elite-trainer-box-vaporeon-espeon-glaceon-and-sylveon-plus-flareon-v-tin"
+        },
+        {
+          "tcgplayerId": 738007,
+          "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Galarian Slowbro V Tin",
+          "kind": "etb",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738007_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738007/pokemon-miscellaneous-cards-and-products-costco-pokemon-tcg-2-pack-evolving-skies-elite-trainer-box-jolteon-flareon-umbreon-and-leafeon-plus-galarian-slowbro-v-tin"
+        },
+        {
+          "tcgplayerId": 738008,
+          "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Flareon V Tin",
+          "kind": "etb",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738008_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738008/pokemon-miscellaneous-cards-and-products-costco-pokemon-tcg-2-pack-evolving-skies-elite-trainer-box-jolteon-flareon-umbreon-and-leafeon-plus-flareon-v-tin"
+        },
+        {
+          "tcgplayerId": 738009,
+          "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Lucario V Tin",
+          "kind": "etb",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738009_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738009/pokemon-miscellaneous-cards-and-products-costco-pokemon-tcg-2-pack-evolving-skies-elite-trainer-box-jolteon-flareon-umbreon-and-leafeon-plus-lucario-v-tin"
+        },
+        {
+          "tcgplayerId": 738010,
+          "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Jolteon V Tin",
+          "kind": "etb",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738010_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738010/pokemon-miscellaneous-cards-and-products-costco-pokemon-tcg-2-pack-evolving-skies-elite-trainer-box-jolteon-flareon-umbreon-and-leafeon-plus-jolteon-v-tin"
+        },
+        {
+          "tcgplayerId": 738011,
+          "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Vaporeon V Tin",
+          "kind": "etb",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738011_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738011/pokemon-miscellaneous-cards-and-products-costco-pokemon-tcg-2-pack-evolving-skies-elite-trainer-box-jolteon-flareon-umbreon-and-leafeon-plus-vaporeon-v-tin"
+        },
+        {
+          "tcgplayerId": 738012,
+          "name": "Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Mew V Tin",
+          "kind": "etb",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738012_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738012/pokemon-miscellaneous-cards-and-products-costco-pokemon-tcg-2-pack-evolving-skies-elite-trainer-box-jolteon-flareon-umbreon-and-leafeon-plus-mew-v-tin"
         }
       ]
     },
@@ -14255,7 +14332,7 @@
     "2685": {
       "name": "Champion's Path",
       "abbreviation": "CPA",
-      "modifiedOn": "2026-12-04T17:49:36.623",
+      "modifiedOn": "2026-12-09T14:38:32.037",
       "publishedOn": "2020-09-25",
       "setCode": "swsh3.5",
       "products": [
@@ -14375,7 +14452,7 @@
           "tcgplayerId": 218852,
           "name": "Champion's Path Pin Collection Display: Ballonlea, Spikemuth, & Hammerlocke Gyms",
           "kind": "case",
-          "releasedOn": "2020-11-13",
+          "releasedOn": "2020-09-25",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/218852_200w.jpg",
           "url": "https://www.tcgplayer.com/product/218852/pokemon-champions-path-champions-path-pin-collection-display-ballonlea-spikemuth-and-hammerlocke-gyms"
         },
@@ -21937,7 +22014,7 @@
     "24451": {
       "name": "ME: Mega Evolution Promo",
       "abbreviation": "MEP",
-      "modifiedOn": "2026-12-02T19:15:27.22",
+      "modifiedOn": "2026-12-08T20:47:11.3",
       "publishedOn": "2025-09-26",
       "setCode": "mep",
       "products": []
@@ -21966,7 +22043,7 @@
     "24541": {
       "name": "ME: Ascended Heroes",
       "abbreviation": "ASC",
-      "modifiedOn": "2026-12-02T15:34:25.193",
+      "modifiedOn": "2026-12-09T14:14:04.56",
       "publishedOn": "2026-01-30",
       "setCode": "me02.5",
       "products": [
@@ -23330,7 +23407,7 @@
     "24831": {
       "name": "ME06: Delta Reign",
       "abbreviation": "DLR",
-      "modifiedOn": "2026-11-11T15:13:44.987",
+      "modifiedOn": "2026-12-08T21:46:05.727",
       "publishedOn": "2026-11-06",
       "setCode": "me06",
       "products": [

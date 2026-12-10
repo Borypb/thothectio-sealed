@@ -556,10 +556,10 @@
           "name": "Palworld Promo Cards",
           "code": "PR",
           "releasedAt": "2026-07-30",
-          "modifiedOn": "2026-11-10T14:11:12.733",
-          "count": 55,
+          "modifiedOn": "2026-12-09T14:59:46.383",
+          "count": 56,
           "file": "cards/palworld/24851.json",
-          "version": "217893bf7a24"
+          "version": "197085af1b06"
         },
         {
           "groupId": 24876,
@@ -1662,6 +1662,16 @@
       "categoryId": 89,
       "category": "Riftbound League of Legends Trading Card Game",
       "sets": [
+        {
+          "groupId": 24901,
+          "name": "Gift of the Rift Bundle",
+          "code": "GRFT",
+          "releasedAt": "2026-12-04",
+          "modifiedOn": "2026-12-09T15:29:12.3",
+          "count": 6,
+          "file": "cards/riftbound/24901.json",
+          "version": "692d410df36a"
+        },
         {
           "groupId": 24943,
           "name": "Riftbound x K/DA: Couture Collection",
@@ -4604,5 +4614,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-10"
 }

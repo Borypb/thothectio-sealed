@@ -442,6 +442,24 @@ async function writeParts(name, f, kept) {
   return parts;
 }
 
+/**
+ * Dates de sortie des extensions Pokémon, par langue : la liste des extensions de TCGdex n'en donne pas (l'app ne les
+ * connaissait qu'après avoir ouvert l'extension). Tirées de l'état des passes (détail de chaque extension, relu quand
+ * son nombre de cartes change). Sortie : pokemon-dates.json { updatedAt, dates: { <langue de l'app>: { <extension>: date } } }
+ */
+async function writePokemonDates() {
+  const dates = {};
+  for (const [appLang] of POKEMON_LANGS) {
+    const st = await readJson(join(OUT, "state", `pokemon-${appLang}.sets.json`), null);
+    if (!st) continue;
+    const m = {};
+    for (const [id, s] of Object.entries(st)) if (s?.date) m[id] = s.date;
+    if (Object.keys(m).length) dates[appLang] = m;
+  }
+  if (!Object.keys(dates).length) return;
+  await writeFile(join(OUT, "pokemon-dates.json"), JSON.stringify({ updatedAt: new Date().toISOString().slice(0, 10), dates }) + "\n");
+}
+
 async function main() {
   console.log(`Empreintes conformes à l'app (${selfTest()} cas de test).`);
   sharp = (await import("sharp")).default;
@@ -543,8 +561,9 @@ async function main() {
   // morceaux qui ne sont plus référencés
   const used = new Set(Object.values(files).flatMap((f) => f.parts.flatMap((p) => [`${p.file}.json`, `${p.file}.bin`])));
   for (const file of await readdir(OUT)) {
-    if (/\.(json|bin)$/.test(file) && file !== "index.json" && !used.has(file)) await rm(join(OUT, file), { force: true });
+    if (/\.(json|bin)$/.test(file) && file !== "index.json" && file !== "pokemon-dates.json" && !used.has(file)) await rm(join(OUT, file), { force: true });
   }
+  await writePokemonDates().catch((e) => console.warn(`dates des extensions Pokémon : ${e.message}`));
   await writeJsonCompact(failedPath, failed);
   await writeFile(join(OUT, "index.json"), JSON.stringify({ fp: FP_VERSION, fmt: FMT, updatedAt: new Date().toISOString(), files }, null, 1) + "\n");
   console.log(`Terminé en ${Math.round((Date.now() - started) / 60_000)} min, ${computed} cartes traitées.`);

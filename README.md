@@ -121,11 +121,18 @@ On ne publie pas les images : seulement leur adresse.
 index.json                                 { fp, fmt, updatedAt, commit, files: { "pokemon-fr": { game, lang, count, total, records, bytes, parts } } }
 <licence>-<langue>.<n>.<empreinte>.json    { fp, fmt, game, lang, sets: [...], keys: [...], imgs: [...], cards: [...] }
 <licence>-<langue>.<n>.<empreinte>.bin     n × 64 octets : carte entière (8 × uint32 LE), puis illustration (8 × uint32 LE)
+pokemon-dates.json                         { updatedAt, dates: { <langue>: { <extension TCGdex>: "AAAA-MM-JJ" } } } (dates de sortie : la liste des extensions de TCGdex n'en donne pas)
 state/                                     listes complètes et images en échec, pour la passe suivante
 ```
 
 Un fichier contient au plus 20 000 cartes (limite de jsDelivr) et son nom change avec son contenu.
 Le sens de `keys[i]`, `cards[i]` et `sets` selon la licence est décrit en tête de `scripts/scan-index.mjs`.
+
+Cartes japonaises récentes (`scripts/jp-cards.mjs`, `cards/pokemon-ja/`) : le site officiel met en ligne les cartes
+au-delà du total imprimé (AR, SR, SAR, MUR) plusieurs semaines après la sortie. En attendant, elles sont reprises du
+catalogue japonais de TCGplayer (TCGCSV, catégorie 85), avec sa photo (`"src": "tcgplayer"`) et le nom japonais de la
+carte du même nom dans l'extension (sinon le nom du Pokémon traduit, sinon le nom anglais). Dès que le site officiel
+publie la carte, c'est sa fiche qui est gardée.
 
 Fichiers : Pokémon dans les 15 langues TCGdex (français, anglais et japonais d'abord), One Piece (anglais, japonais,
 français), Magic, Yu-Gi-Oh!, Lorcana, Riftbound, Dragon Ball, Digimon, Palworld, Cyberpunk, Gundam, World of Warcraft, Flesh and Blood, Sorcery (anglais).

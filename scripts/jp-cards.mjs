@@ -2,9 +2,13 @@
 // que TCGdex ne couvre pas (ou mal) en japonais : TCGdex s'arrête aux sorties d'avril 2025 environ.
 // Liste : API de recherche (nom, image, code d'extension dans le chemin de l'image) ;
 // numéro « 092 / 063 » : page de détail de la carte, demandée une seule fois par carte (cache).
+// Cartes au-delà du total imprimé (AR, SR, SAR, MUR…) que le site officiel n'a pas encore mises en ligne (il les ajoute
+// plusieurs semaines après la sortie) : reprises du catalogue japonais de TCGplayer (TCGCSV, catégorie 85), qui les
+// liste dès la sortie, avec leur photo (voir completeFromTcgplayer).
 // Sortie : cards/pokemon-ja/index.json + cards/pokemon-ja/<CODE>.json
 import { createHash } from "node:crypto";
-import { readJson, writeJson } from "./lib.mjs";
+import { getJson, readJson, writeJson } from "./lib.mjs";
+import { checkTcgplayerImages } from "./tcgplayer-placeholders.mjs";
 
 const SITE = "https://www.pokemon-card.com";
 const TCGDEX = "https://api.tcgdex.net/v2/ja";
@@ -114,6 +118,115 @@ async function detail(id) {
   return { number: num?.[1], total: num?.[2], product, stage };
 }
 
+/* ---------- cartes que le site officiel n'a pas encore (TCGplayer japonais) ---------- */
+
+const TCGCSV = "https://tcgcsv.com/tcgplayer/85";
+let tcgGroups = null;
+/** extensions japonaises de TCGplayer : code (« m7 ») → groupe */
+async function tcgplayerGroups() {
+  if (!tcgGroups) {
+    tcgGroups = new Map();
+    try {
+      for (const g of (await getJson(`${TCGCSV}/groups`)).results ?? []) {
+        const code = String(g.abbreviation ?? "").trim().toLowerCase();
+        if (code && !tcgGroups.has(code)) tcgGroups.set(code, g.groupId);
+      }
+    } catch (e) {
+      console.warn(`TCGplayer japonais : liste des extensions injoignable (${e.message})`);
+    }
+  }
+  return tcgGroups;
+}
+
+/** nom TCGplayer sans le numéro ni les précisions : « Riolu - 085/078 » → « riolu » */
+const enKey = (name) =>
+  String(name ?? "")
+    .replace(/\s*[([].*?[)\]]/g, "")
+    .replace(/\s*-\s*[A-Z0-9]*\d+[A-Z0-9]*\/[A-Z0-9-]+\s*$/i, "")
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "");
+
+let names = null;
+/** nom anglais d'un Pokémon → nom japonais (table officielle, cards/pokemon-names.json) */
+async function enToJa() {
+  if (!names) {
+    names = new Map();
+    const t = await readJson("cards/pokemon-names.json", { langs: [], names: [] });
+    const en = t.langs.indexOf("en");
+    const ja = t.langs.indexOf("ja");
+    if (en >= 0 && ja >= 0) for (const row of t.names ?? []) if (row[en] && row[ja]) names.set(enKey(row[en]), row[ja]);
+  }
+  return names;
+}
+
+/**
+ * Nom japonais d'une carte connue seulement par TCGplayer (nom anglais) : la carte du même nom dans l'extension
+ * (une AR reprend un Pokémon de l'extension, une SR un dresseur), sinon le nom du Pokémon traduit, avec « メガ » et
+ * les suffixes (« Mega Absol Z ex » → « メガアブソルZex »), sinon le nom anglais.
+ */
+async function jaName(en, sameSet) {
+  const key = enKey(en);
+  if (sameSet.has(key)) return sameSet.get(key);
+  const m = /^(mega\s+)?(.+?)(\s+z)?(\s+(?:ex|gx|v|vmax|vstar))?$/i.exec(String(en).replace(/\s*-\s*[A-Z0-9]*\d+\/.*$/i, "").trim());
+  const ja = m && (await enToJa()).get(enKey(m[2]));
+  if (!ja) return String(en).replace(/\s*-\s*[A-Z0-9]*\d+\/.*$/i, "").trim();
+  return `${m[1] ? "メガ" : ""}${ja}${m[3] ? "Z" : ""}${m[4] ? m[4].trim().replace(/^ex$/i, "ex") : ""}`;
+}
+
+/**
+ * Complète une extension avec les cartes que TCGplayer liste et que le site officiel n'a pas encore (numéros absents),
+ * avec la photo de TCGplayer. Une image d'attente (dos de carte d'une sortie récente) : carte reprise au passage suivant.
+ * Dès que le site officiel publie la carte, c'est sa fiche qui est gardée.
+ */
+export async function completeFromTcgplayer(code, rows) {
+  const gid = (await tcgplayerGroups()).get(code.toLowerCase());
+  if (!gid) return rows;
+  let products;
+  try {
+    products = (await getJson(`${TCGCSV}/${gid}/products`)).results ?? [];
+  } catch (e) {
+    console.warn(`TCGplayer japonais ${code} : ${e.message}`);
+    return rows;
+  }
+  const numbered = products
+    .map((p) => {
+      const ext = Object.fromEntries((p.extendedData ?? []).map((e) => [e.name, e.value]));
+      const m = /^\s*([0-9]{1,3})\s*\/\s*([0-9]{1,3})\s*$/.exec(String(ext.Number ?? ""));
+      return m ? { pid: p.productId, name: p.name, number: m[1], total: m[2] } : null;
+    })
+    .filter(Boolean);
+  if (!numbered.length) return rows;
+  const width = rows[0]?.number.length ?? 3;
+  const pad = (n) => String(Number(n)).padStart(width, "0");
+  const have = new Set(rows.map((r) => pad(r.number)));
+  // noms anglais des cartes que le site officiel a déjà : nom japonais correspondant
+  const byNumber = new Map(rows.map((r) => [pad(r.number), r.name]));
+  const sameSet = new Map();
+  for (const p of numbered) {
+    const ja = byNumber.get(pad(p.number));
+    if (ja && !sameSet.has(enKey(p.name))) sameSet.set(enKey(p.name), ja);
+  }
+  const missing = numbered.filter((p) => !have.has(pad(p.number)));
+  if (!missing.length) return rows;
+  const waiting = await checkTcgplayerImages(`pokemon-ja ${code}`, missing).catch(() => new Set());
+  const added = [];
+  for (const p of missing) {
+    if (waiting.has(p.pid)) continue;
+    added.push({
+      id: 900000000 + p.pid,
+      name: await jaName(p.name, sameSet),
+      number: pad(p.number),
+      total: pad(p.total),
+      image: `https://tcgplayer-cdn.tcgplayer.com/product/${p.pid}_in_1000x1000.jpg`,
+      src: "tcgplayer"
+    });
+  }
+  if (added.length) console.log(`${code} : ${added.length} cartes reprises de TCGplayer (pas encore sur le site officiel)`);
+  return [...rows, ...added].sort((a, b) => Number(a.number) - Number(b.number) || a.id - b.id);
+}
+
 /** extensions japonaises de TCGdex dont la plupart des cartes ont une image */
 async function tcgdexCovered() {
   const covered = new Map();
@@ -197,6 +310,7 @@ export async function jpCards() {
       .map((c) => ({ id: c.id, name: c.name, number: c.number, total: c.total, image: c.image, stage: c.stage }));
     if (!rows.length) continue;
     rows = await splitCards(rows, cache);
+    rows = await completeFromTcgplayer(code, rows);
     // nombre officiel de cartes : le total imprimé le plus fréquent
     const totals = new Map();
     for (const r of rows) totals.set(r.total, (totals.get(r.total) ?? 0) + 1);

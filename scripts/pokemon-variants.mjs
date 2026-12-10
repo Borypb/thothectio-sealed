@@ -5,8 +5,12 @@
 // Catalogue américain : versions anglaises, qui valent aussi pour les éditions internationales (fr, de…).
 // Sortie : cards/pokemon-variants.json  { updatedAt, sets: { <id TCGdex>: { <numéro>: "NHRPM1" } }, league: {…} }
 //   N normale · H holo · R reverse · P reverse Poké Ball · M reverse Master Ball · 1 1re édition
-//   league : cartes tamponnées « Pokémon League » (groupe TCGplayer « League & Championship Cards »),
-//   { <id TCGdex>: { <numéro>: "R" } } avec la ou les finitions vendues (N, H, R)
+//   league : cartes tamponnées « Pokémon League » / « League Cup » / « League Challenge » (groupe TCGplayer
+//   « League & Championship Cards »), { <id TCGdex>: { <numéro>: "R" } } avec la ou les finitions vendues (N, H, R)
+//   leagueAlt : cartes de ligue à illustration propre, numérotées « 68a/73 » (Hyper Ball League Cup), que TCGdex
+//   n'a pas : { <id TCGdex>: { <numéro de la carte de base>: [{ n: "68a", codes: "R", pid }] } }
+//   jumbo : cartes qui existent en format jumbo (groupe TCGplayer « Jumbo Cards », plus curated/pokemon-jumbo.json
+//   pour celles que TCGplayer ne vend pas), { <id TCGdex>: { <numéro>: "H" } } avec la finition (N, H)
 // Et cards/pokemon-tcgplayer.json  { updatedAt, sets: { <id TCGdex>: { <numéro>: <produit TCGplayer> } } } :
 //   l'app s'en sert pour montrer l'image TCGplayer (impression anglaise) d'une carte dont TCGdex n'a pas d'image
 //   (vieilles cartes françaises, promos…) ; le scan à l'image aussi. Produit pris d'abord dans la fiche de la carte
@@ -160,10 +164,13 @@ export async function pokemonVariants() {
     if (++done % 50 === 0) console.log(`versions Pokémon : ${done}/${byGroup.size} groupes`);
   }
   await dropWaitingImages(images, names, groups, byGroup);
-  const league = await leagueCards(sets, cardsOf);
-  await writeJson("cards/pokemon-variants.json", { updatedAt: new Date().toISOString().slice(0, 10), sets: out, league });
+  const { league, leagueAlt } = await leagueCards(sets, cardsOf);
+  const jumbo = await jumboCards(sets, cardsOf);
+  await writeJson("cards/pokemon-variants.json", { updatedAt: new Date().toISOString().slice(0, 10), sets: out, league, leagueAlt, jumbo });
   await writeJson("cards/pokemon-tcgplayer.json", { updatedAt: new Date().toISOString().slice(0, 10), sets: images });
   const leagueCount = Object.values(league).reduce((n, x) => n + Object.keys(x).length, 0);
+  const jumboCount = Object.values(jumbo).reduce((n, x) => n + Object.keys(x).length, 0);
+  console.log(`versions Pokémon : ${jumboCount} cartes jumbo`);
   const imageCount = Object.values(images).reduce((n, x) => n + Object.keys(x).length, 0);
   console.log(`versions Pokémon : ${Object.keys(out).length} extensions TCGdex, ${leagueCount} cartes tamponnées Ligue, ${imageCount} images TCGplayer`);
 }
@@ -201,14 +208,16 @@ async function dropWaitingImages(images, names, groups, byGroup) {
 }
 
 /**
- * Cartes tamponnées « Pokémon League » : produits « (League Promo) » / « (Pokemon League) » du groupe TCGplayer
- * « League & Championship Cards », rattachés à leur carte TCGdex par le numéro imprimé (« 077/131 » : carte 77
- * d'une extension de 131 cartes) et le nom anglais. Les lots de classement ([1st Place]…) et Staff sont écartés.
+ * Cartes tamponnées de ligue : produits « (League Promo) », « (Pokemon League) », « (League Cup) », « (League
+ * Challenge) » du groupe TCGplayer « League & Championship Cards », rattachés à leur carte TCGdex par le numéro imprimé
+ * (« 077/131 » : carte 77 d'une extension de 131 cartes) et le nom anglais. Les lots de classement ([1st Place]…) et
+ * Staff sont écartés. Numéro à lettre (« 068a/073 », Hyper Ball League Cup à illustration propre) : carte que TCGdex
+ * n'a pas, rangée sous sa carte de base (leagueAlt), avec le produit TCGplayer pour l'image.
  */
 async function leagueCards(sets, cardsOf) {
   const groups = (await getJson(`${TCGCSV}/3/groups`)).results ?? [];
   const g = groups.find((x) => /league\s*&\s*championship/i.test(x.name ?? ""));
-  if (!g) return {};
+  if (!g) return { league: {}, leagueAlt: {} };
   const products = (await getJson(`${TCGCSV}/3/${g.groupId}/products`, { delay: 120 })).results ?? [];
   const prices = (await getJson(`${TCGCSV}/3/${g.groupId}/prices`, { delay: 120 })).results ?? [];
   const subs = new Map();
@@ -216,18 +225,74 @@ async function leagueCards(sets, cardsOf) {
   const byTotal = new Map();
   for (const [id, s] of sets) if (s.official) byTotal.set(s.official, [...(byTotal.get(s.official) ?? []), id]);
   const out = {};
+  const alt = {};
   for (const p of products) {
     const name = p.name ?? "";
-    if (!/\((?:\d{4}-\d{4}\s+)?league promo\)|\(pok[eé]mon league\)/i.test(name) || /\[[^\]]*(place|staff)[^\]]*\]/i.test(name)) continue;
-    const m = String(field(p, "Number") ?? name.match(/(\d{1,3}\/\d{1,3})/)?.[1] ?? "").match(/^0*(\d+)\s*\/\s*0*(\d+)$/);
+    if (!/\((?:\d{4}-\d{4}\s+)?league (?:promo|cup|challenge)\)|\(pok[eé]mon league\)/i.test(name) || /\[[^\]]*(place|staff)[^\]]*\]/i.test(name)) continue;
+    const m = String(field(p, "Number") ?? name.match(/(\d{1,3}[a-z]?\/\d{1,3})/i)?.[1] ?? "").match(/^0*(\d+)([a-z]?)\s*\/\s*0*(\d+)$/i);
     if (!m) continue;
     const k = String(Number(m[1]));
-    const card = norm(name.replace(/\s*-\s*\d+\/\d+.*$/, "").replace(/\s*\(.*$/, ""));
-    for (const id of byTotal.get(Number(m[2])) ?? []) {
+    const card = norm(name.replace(/\s*-\s*\d+[a-z]?\/\d+.*$/i, "").replace(/\s*\(.*$/, ""));
+    for (const id of byTotal.get(Number(m[3])) ?? []) {
       if (norm(cardsOf.get(id)?.get(k)?.en ?? "") !== card) continue;
-      const set = new Set([...(out[id]?.[k] ?? ""), ...finishes(subs.get(p.productId) ?? [])]);
+      const codes = finishes(subs.get(p.productId) ?? []);
+      if (m[2]) {
+        // carte « 68a » : TCGdex ne la connaît pas (sauf si l'extension a déjà ce numéro)
+        const n = `${k}${m[2].toLowerCase()}`;
+        if (cardsOf.get(id)?.has(numKey(n))) continue;
+        const list = ((alt[id] ??= {})[k] ??= []);
+        const prev = list.find((x) => x.n === n);
+        if (prev) prev.codes = [...new Set([...prev.codes, ...codes])].join("");
+        else list.push({ n, codes, pid: p.productId });
+        continue;
+      }
+      const set = new Set([...(out[id]?.[k] ?? ""), ...codes]);
       (out[id] ??= {})[k] = [...set].join("");
     }
+  }
+  return { league: out, leagueAlt: alt };
+}
+
+/**
+ * Cartes qui existent en format jumbo : produits du groupe TCGplayer « Jumbo Cards » rattachés à leur carte TCGdex
+ * par le numéro et le nom anglais — « 74/111 » (extension de 111 cartes), « SM34 » (promo), « 013 » (promo sans
+ * total : extensions promo seulement) — plus curated/pokemon-jumbo.json { <id TCGdex>: ["143", …] } pour celles
+ * que TCGplayer ne vend pas. L'extension « jumbo » de TCGdex (vide) n'est pas une cible.
+ */
+async function jumboCards(sets, cardsOf) {
+  const out = {};
+  const groups = (await getJson(`${TCGCSV}/3/groups`)).results ?? [];
+  const g = groups.find((x) => /^jumbo cards$/i.test(String(x.name ?? "").trim()));
+  if (g) {
+    const products = (await getJson(`${TCGCSV}/3/${g.groupId}/products`, { delay: 120 })).results ?? [];
+    const prices = (await getJson(`${TCGCSV}/3/${g.groupId}/prices`, { delay: 120 })).results ?? [];
+    const subs = new Map();
+    for (const r of prices) subs.set(r.productId, [...(subs.get(r.productId) ?? []), r.subTypeName]);
+    const byTotal = new Map();
+    for (const [id, s] of sets) if (s.official) byTotal.set(s.official, [...(byTotal.get(s.official) ?? []), id]);
+    const promoSets = [...sets.keys()].filter((id) => id !== "jumbo" && /p$|promo/i.test(id));
+    const allSets = [...sets.keys()].filter((id) => id !== "jumbo");
+    let matched = 0;
+    for (const p of products) {
+      const raw = String(field(p, "Number") ?? "").trim();
+      if (!raw) continue;
+      const card = norm(String(p.name ?? "").replace(/\s*-\s*[A-Z]*\d+[a-z]?(?:\/[A-Z]*\d+)?.*$/i, "").replace(/\s*\(.*$/, ""));
+      const k = numKey(raw);
+      const total = raw.match(/\/\s*0*(\d+)$/)?.[1];
+      const candidates = total ? (byTotal.get(Number(total)) ?? []) : /^\d+$/.test(k) ? promoSets : allSets;
+      const hits = candidates.filter((id) => id !== "jumbo" && norm(cardsOf.get(id)?.get(k)?.en ?? "") === card);
+      if (!hits.length) continue;
+      matched++;
+      const codes = finishes(subs.get(p.productId) ?? []).replace(/R/g, "") || "H";
+      for (const id of hits) (out[id] ??= {})[k] = [...new Set([...(out[id]?.[k] ?? ""), ...codes])].join("");
+    }
+    console.log(`jumbo : ${matched}/${products.length} produits TCGplayer rattachés à une carte`);
+  }
+  // ajouts à la main (cartes jumbo que TCGplayer ne vend pas)
+  const extra = existsSync("curated/pokemon-jumbo.json") ? JSON.parse(readFileSync("curated/pokemon-jumbo.json", "utf8")) : {};
+  for (const [id, nums] of Object.entries(extra)) {
+    if (id.startsWith("_") || !Array.isArray(nums)) continue;
+    for (const n of nums) (out[id] ??= {})[numKey(n)] ??= "H";
   }
   return out;
 }

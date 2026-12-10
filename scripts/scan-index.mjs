@@ -81,7 +81,8 @@ async function tcgplayerImages() {
 async function pokemon(appLang, tcgLang) {
   const statePath = join(OUT, "state", `pokemon-${appLang}.sets.json`);
   const prev = await readJson(statePath, {});
-  const sets = await getJson(`${TCGDEX}/${tcgLang}/sets`, { delay: 100 });
+  // JCC Pokémon Pocket (cartes numériques, série « tcgp » : A1, A1a, B1, P-A…) : écarté, comme dans l'app
+  const sets = (await getJson(`${TCGDEX}/${tcgLang}/sets`, { delay: 100 })).filter((s) => !/^(?:[AB]\d+[a-z]?|P-[A-Z])$/.test(s.id));
   const next = {};
   for (const s of sets) {
     const total = s.cardCount?.total ?? 0;

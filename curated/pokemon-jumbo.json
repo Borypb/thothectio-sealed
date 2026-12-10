@@ -1,0 +1,4 @@
+{
+  "_doc": "Cartes Pokémon qui existent en format jumbo mais que TCGplayer (groupe « Jumbo Cards ») ne vend pas : { <id d'extension TCGdex>: [\"<numéro>\", …] }. Lu par scripts/pokemon-variants.mjs.",
+  "swsh3": ["143"]
+}

@@ -128,6 +128,11 @@ state/                                     listes complètes et images en échec
 Un fichier contient au plus 20 000 cartes (limite de jsDelivr) et son nom change avec son contenu.
 Le sens de `keys[i]`, `cards[i]` et `sets` selon la licence est décrit en tête de `scripts/scan-index.mjs`.
 
+Versions Pokémon en plus de TCGdex (`scripts/pokemon-variants.mjs`, `cards/pokemon-variants.json`) : `league`
+(tampons de ligue), `leagueAlt` (cartes de ligue numérotées « 68a/73 », absentes de TCGdex, image TCGplayer) et
+`jumbo` (groupe TCGplayer « Jumbo Cards », plus `curated/pokemon-jumbo.json` pour les jumbos que TCGplayer ne vend
+pas). JCC Pokémon Pocket (A1, A1a, B1, P-A…) n'entre pas dans l'index du scan.
+
 Cartes japonaises récentes (`scripts/jp-cards.mjs`, `cards/pokemon-ja/`) : le site officiel met en ligne les cartes
 au-delà du total imprimé (AR, SR, SAR, MUR) plusieurs semaines après la sortie. En attendant, elles sont reprises du
 catalogue japonais de TCGplayer (TCGCSV, catégorie 85), avec sa photo (`"src": "tcgplayer"`) et le nom japonais de la

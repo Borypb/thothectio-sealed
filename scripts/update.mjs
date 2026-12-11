@@ -7,6 +7,7 @@ import { prices } from "./prices.mjs";
 import { fx } from "./fx.mjs";
 import { cards } from "./cards.mjs";
 import { pokemonVariants } from "./pokemon-variants.mjs";
+import { pokemonJaTcgplayer } from "./pokemon-ja-tcgplayer.mjs";
 import { pokemonPrices } from "./pokemon-prices.mjs";
 import { cardmarketPrices } from "./cardmarket-prices.mjs";
 import { onePiecePrices } from "./onepiece-prices.mjs";
@@ -53,6 +54,12 @@ try {
   await pokemonVariants();
 } catch (e) {
   console.warn("Versions Pokémon indisponibles :", e.message);
+}
+// images TCGplayer des cartes japonaises anciennes (1996-2006) que TCGdex liste sans image : app et scan
+try {
+  await pokemonJaTcgplayer();
+} catch (e) {
+  console.warn("Images des cartes japonaises anciennes indisponibles :", e.message);
 }
 // cotes des cartes Pokémon que TCGdex ne sait pas coter (promos Wizards, BW, DP, Nintendo, Shiny Vault…)
 try {

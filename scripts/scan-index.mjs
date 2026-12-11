@@ -73,9 +73,24 @@ async function tcgplayerImages() {
 }
 
 /**
+ * image TCGplayer d'une carte japonaise ancienne que TCGdex liste sans image (拡張パック 1996 → PCG 2006), d'après
+ * cards/pokemon-ja-tcgplayer.json (pokemon-ja-tcgplayer.mjs) : clé TCGdex « PMCG1-021 »
+ */
+async function tcgplayerJaImages() {
+  const sets = (await readJson("cards/pokemon-ja-tcgplayer.json", { sets: {} })).sets ?? {};
+  return (key) => {
+    const i = key.lastIndexOf("-");
+    const num = key.slice(i + 1);
+    const pid = sets[key.slice(0, i)]?.[/^\d+$/.test(num) ? String(Number(num)) : num.toUpperCase()];
+    return pid ? `https://tcgplayer-cdn.tcgplayer.com/product/${pid}_200w.jpg` : undefined;
+  };
+}
+
+/**
  * cartes Pokémon d'une langue ; le détail d'une extension n'est relu que si son nombre de cartes a changé.
  * Une carte sans image dans cette langue prend celle de la carte anglaise (même identifiant), sinon l'image
- * TCGplayer : elle reste reconnaissable à l'image (vieilles cartes françaises, promos…). Les vieilles extensions
+ * TCGplayer : elle reste reconnaissable à l'image (vieilles cartes françaises, promos ; en japonais, les extensions
+ * de 1996 à 2006, avec la photo de l'impression japonaise). Les vieilles extensions
  * seulement anglaises chez TCGdex (Mew ancien…) sont ajoutées aux autres langues, avec leur fiche anglaise (« l »).
  */
 async function pokemon(appLang, tcgLang) {
@@ -110,7 +125,8 @@ async function pokemon(appLang, tcgLang) {
   const shared = SHARED.has(appLang);
   const enState = appLang === "en" ? next : shared ? await readJson(join(OUT, "state", "pokemon-en.sets.json"), {}) : {};
   const enImg = new Map(Object.values(enState).flatMap((s) => s.cards ?? []));
-  const tcgImg = shared ? await tcgplayerImages() : () => undefined;
+  // japonais : image TCGplayer de l'impression japonaise (vieilles extensions sans image chez TCGdex)
+  const tcgImg = shared ? await tcgplayerImages() : appLang === "ja" ? await tcgplayerJaImages() : () => undefined;
   // image de remplacement (curated/images.json) : carte sans image chez TCGdex et dos de carte chez TCGplayer (Ancient Mew…)
   const fixes = (await readImageFixes().catch(() => ({ images: {} }))).images.pokemon ?? {};
   const otherImage = (key) => fixes[key] ?? (appLang !== "en" ? enImg.get(key) : undefined) ?? tcgImg(key);

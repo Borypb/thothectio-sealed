@@ -170,14 +170,7 @@
       "type": "Instant",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/648244_200w.jpg",
       "url": "https://www.tcgplayer.com/product/648244/flesh-and-blood-tcg-armory-deck-legends-prism-oasis-respite-red",
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 2.05,
-          "low": 1.15,
-          "mid": 1.15
-        }
-      ]
+      "prices": []
     },
     {
       "id": 648245,
@@ -192,7 +185,7 @@
           "sub": "Normal",
           "usd": 3.53,
           "low": 4.5,
-          "mid": 4.73
+          "mid": 5.4
         }
       ]
     },
@@ -245,7 +238,7 @@
           "sub": "Normal",
           "usd": 1,
           "low": 0.25,
-          "mid": 0.25
+          "mid": 0.27
         }
       ]
     },
@@ -263,7 +256,7 @@
           "sub": "Normal",
           "usd": 0.4,
           "low": 0.25,
-          "mid": 0.33
+          "mid": 0.25
         }
       ]
     },
@@ -315,7 +308,7 @@
           "sub": "Normal",
           "usd": 0.46,
           "low": 0.95,
-          "mid": 0.99
+          "mid": 1
         }
       ]
     },
@@ -349,7 +342,7 @@
           "sub": "Normal",
           "usd": 0.47,
           "low": 0.49,
-          "mid": 0.56
+          "mid": 0.53
         }
       ]
     },
@@ -366,7 +359,7 @@
           "sub": "Normal",
           "usd": 0.33,
           "low": 0.2,
-          "mid": 0.37
+          "mid": 0.5
         }
       ]
     },
@@ -449,12 +442,12 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 6.71,
-          "low": 5.47,
+          "usd": 6.63,
+          "low": 7.48,
           "mid": 7.48
         }
       ]
     }
   ],
-  "pricesAt": "2026-12-10"
+  "pricesAt": "2026-12-11"
 }

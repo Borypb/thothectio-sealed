@@ -29,9 +29,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 2.75,
-          "low": 3.1,
-          "mid": 3.11
+          "usd": 2.82,
+          "low": 2.82,
+          "mid": 2.82
         }
       ]
     },
@@ -60,14 +60,7 @@
       "type": "Equipment",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/617975_200w.jpg",
       "url": "https://www.tcgplayer.com/product/617975/flesh-and-blood-tcg-blitz-deck-the-hunted-cindra-blade-beckoner-plating",
-      "prices": [
-        {
-          "sub": "Normal",
-          "usd": 2.72,
-          "low": 3.75,
-          "mid": 3.75
-        }
-      ]
+      "prices": []
     },
     {
       "id": 617977,
@@ -115,8 +108,8 @@
         {
           "sub": "Normal",
           "usd": 1.94,
-          "low": 1.41,
-          "mid": 1.69
+          "low": 1.37,
+          "mid": 1.59
         }
       ]
     },
@@ -150,9 +143,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.27,
-          "low": 0.25,
-          "mid": 0.49
+          "usd": 0.26,
+          "low": 0.3,
+          "mid": 0.5
         }
       ]
     },
@@ -168,9 +161,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.99,
-          "low": 0.5,
-          "mid": 0.99
+          "usd": 1,
+          "low": 0.61,
+          "mid": 1
         }
       ]
     },
@@ -187,7 +180,7 @@
         {
           "sub": "Normal",
           "usd": 0.5,
-          "low": 0.2,
+          "low": 0.41,
           "mid": 0.5
         }
       ]
@@ -240,7 +233,7 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.45,
+          "usd": 0.25,
           "low": 0.25,
           "mid": 0.45
         }
@@ -260,7 +253,7 @@
           "sub": "Normal",
           "usd": 1.48,
           "low": 1.48,
-          "mid": 1.48
+          "mid": 1.49
         }
       ]
     },
@@ -277,7 +270,7 @@
         {
           "sub": "Normal",
           "usd": 0.5,
-          "low": 0.25,
+          "low": 0.48,
           "mid": 0.5
         }
       ]
@@ -332,7 +325,7 @@
           "sub": "Normal",
           "usd": 0.9,
           "low": 0.4,
-          "mid": 0.93
+          "mid": 0.9
         }
       ]
     },
@@ -368,7 +361,7 @@
           "sub": "Normal",
           "usd": 0.8,
           "low": 0.8,
-          "mid": 0.87
+          "mid": 0.89
         }
       ]
     },
@@ -385,7 +378,7 @@
         {
           "sub": "Normal",
           "usd": 1.24,
-          "low": 0.59,
+          "low": 0.58,
           "mid": 0.99
         }
       ]
@@ -402,9 +395,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.51,
+          "usd": 0.46,
           "low": 0.32,
-          "mid": 0.56
+          "mid": 0.63
         }
       ]
     },
@@ -421,7 +414,7 @@
         {
           "sub": "Normal",
           "usd": 0.5,
-          "low": 0.25,
+          "low": 0.45,
           "mid": 0.5
         }
       ]
@@ -438,9 +431,9 @@
       "prices": [
         {
           "sub": "Normal",
-          "usd": 0.88,
+          "usd": 0.89,
           "low": 0.86,
-          "mid": 0.9
+          "mid": 0.95
         }
       ]
     },
@@ -491,8 +484,8 @@
         {
           "sub": "Normal",
           "usd": 5,
-          "low": 45.49,
-          "mid": 46.17
+          "low": 51.26,
+          "mid": 52.03
         }
       ]
     },
@@ -508,10 +501,10 @@
           "sub": "Normal",
           "usd": 0.5,
           "low": 0.5,
-          "mid": 0.54
+          "mid": 1.54
         }
       ]
     }
   ],
-  "pricesAt": "2026-12-10"
+  "pricesAt": "2026-12-11"
 }

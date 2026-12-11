@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "game": "pokemon",
   "lang": "en",
   "products": [
@@ -5794,7 +5794,7 @@
     {
       "id": "pkm-en-tcp553007",
       "kind": "blister",
-      "name": "Shrouded Fable 3 Pack Blister [Pecharunt]",
+      "name": "Shrouded Fable 3-Pack Blister [Pecharunt]",
       "lang": "en",
       "setIds": [
         "pkm-sv06.5"
@@ -12648,7 +12648,7 @@
     {
       "id": "pkm-en-tcp244726",
       "kind": "collection",
-      "name": "Celebrations Collection [Pikachu V-UNION]",
+      "name": "Celebrations Pikachu V-Union Collection",
       "lang": "en",
       "setIds": [
         "pkm-cel25"
@@ -17080,6 +17080,20 @@
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/686509_200w.jpg",
       "source": {
         "tcgplayer": 686509
+      }
+    },
+    {
+      "id": "pkm-en-tcp738013",
+      "kind": "booster",
+      "name": "Unified Minds Sleeved Booster Pack",
+      "lang": "en",
+      "setIds": [
+        "pkm-sm11"
+      ],
+      "releasedAt": "2019-08-02",
+      "image": "https://tcgplayer-cdn.tcgplayer.com/product/738013_200w.jpg",
+      "source": {
+        "tcgplayer": 738013
       }
     },
     {

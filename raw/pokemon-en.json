@@ -2,7 +2,7 @@
   "game": "pokemon",
   "lang": "en",
   "categoryId": 3,
-  "harvestedAt": "2026-12-10T18:58:08.636Z",
+  "harvestedAt": "2026-12-11T20:10:59.835Z",
   "groups": {
     "604": {
       "name": "Base Set",
@@ -2274,7 +2274,7 @@
     "1413": {
       "name": "Plasma Storm",
       "abbreviation": "PLS",
-      "modifiedOn": "2026-04-23T19:54:48.11",
+      "modifiedOn": "2026-12-09T19:55:29.85",
       "publishedOn": "2013-02-06",
       "setCode": "bw8",
       "products": [
@@ -2309,14 +2309,6 @@
           "releasedOn": "2013-02-06",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/99153_200w.jpg",
           "url": "https://www.tcgplayer.com/product/99153/pokemon-plasma-storm-kanto-two-pack-blister-legendary-birds"
-        },
-        {
-          "tcgplayerId": 276601,
-          "name": "Plasma Storm Sleeved Booster Pack Art Bundle [Set of 4]",
-          "kind": "booster",
-          "releasedOn": "2013-02-06",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/276601_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/276601/pokemon-plasma-storm-plasma-storm-sleeved-booster-pack-art-bundle-set-of-4"
         }
       ]
     },
@@ -6986,7 +6978,7 @@
     "2178": {
       "name": "SM - Ultra Prism",
       "abbreviation": "SM05",
-      "modifiedOn": "2026-08-11T04:58:48.65",
+      "modifiedOn": "2026-12-09T20:03:59.76",
       "publishedOn": "2018-02-02",
       "setCode": "sm5",
       "products": [
@@ -7143,25 +7135,9 @@
           "url": "https://www.tcgplayer.com/product/246416/pokemon-sm-ultra-prism-legends-of-johto-gx-collection-box"
         },
         {
-          "tcgplayerId": 267040,
-          "name": "Ultra Prism Booster Pack Art Bundle [Set of 4]",
-          "kind": "booster",
-          "releasedOn": "2018-02-02",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/267040_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/267040/pokemon-sm-ultra-prism-ultra-prism-booster-pack-art-bundle-set-of-4"
-        },
-        {
-          "tcgplayerId": 276581,
-          "name": "Ultra Prism Sleeved Booster Pack Art Bundle [Set of 4]",
-          "kind": "booster",
-          "releasedOn": "2018-02-02",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/276581_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/276581/pokemon-sm-ultra-prism-ultra-prism-sleeved-booster-pack-art-bundle-set-of-4"
-        },
-        {
           "tcgplayerId": 450311,
           "name": "Ultra Prism Theme Deck Display",
-          "kind": "deck",
+          "kind": "case",
           "releasedOn": "2018-02-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/450311_200w.jpg",
           "url": "https://www.tcgplayer.com/product/450311/pokemon-sm-ultra-prism-ultra-prism-theme-deck-display"
@@ -12918,7 +12894,7 @@
     "2420": {
       "name": "SM - Unbroken Bonds",
       "abbreviation": "SM10",
-      "modifiedOn": "2026-09-10T18:02:43.33",
+      "modifiedOn": "2026-12-09T20:17:30.017",
       "publishedOn": "2019-05-03",
       "setCode": "sm10",
       "products": [
@@ -13059,22 +13035,6 @@
           "url": "https://www.tcgplayer.com/product/240189/pokemon-sm-unbroken-bonds-unbroken-bonds-single-pack-blister-wailord"
         },
         {
-          "tcgplayerId": 267045,
-          "name": "Unbroken Bonds Booster Pack Art Bundle [Set of 4]",
-          "kind": "booster",
-          "releasedOn": "2019-05-03",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/267045_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/267045/pokemon-sm-unbroken-bonds-unbroken-bonds-booster-pack-art-bundle-set-of-4"
-        },
-        {
-          "tcgplayerId": 276585,
-          "name": "Unbroken Bonds Sleeved Booster Pack Art Bundle [Set of 4]",
-          "kind": "booster",
-          "releasedOn": "2019-05-03",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/276585_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/276585/pokemon-sm-unbroken-bonds-unbroken-bonds-sleeved-booster-pack-art-bundle-set-of-4"
-        },
-        {
           "tcgplayerId": 524331,
           "name": "Unbroken Bonds Sleeved Booster Pack",
           "kind": "booster",
@@ -13085,7 +13045,7 @@
         {
           "tcgplayerId": 656707,
           "name": "Unbroken Bonds Sleeved Booster Case",
-          "kind": "booster",
+          "kind": "case",
           "releasedOn": "2019-05-03",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/656707_200w.jpg",
           "url": "https://www.tcgplayer.com/product/656707/pokemon-sm-unbroken-bonds-unbroken-bonds-sleeved-booster-case"
@@ -13095,7 +13055,7 @@
     "2464": {
       "name": "SM - Unified Minds",
       "abbreviation": "SM11",
-      "modifiedOn": "2026-09-26T03:50:34.823",
+      "modifiedOn": "2026-12-09T20:23:27.017",
       "publishedOn": "2019-08-02",
       "setCode": "sm11",
       "products": [
@@ -13172,14 +13132,6 @@
           "url": "https://www.tcgplayer.com/product/193052/pokemon-sm-unified-minds-unified-minds-elite-trainer-box"
         },
         {
-          "tcgplayerId": 194708,
-          "name": "Unified Minds Theme Deck [Set of 2]",
-          "kind": "deck",
-          "releasedOn": "2019-08-02",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/194708_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/194708/pokemon-sm-unified-minds-unified-minds-theme-deck-set-of-2"
-        },
-        {
           "tcgplayerId": 194735,
           "name": "Power Partnership Tin [Mewtwo & Mew GX]",
           "kind": "tin",
@@ -13202,14 +13154,6 @@
           "releasedOn": "2019-09-06",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/194737_200w.jpg",
           "url": "https://www.tcgplayer.com/product/194737/pokemon-sm-unified-minds-power-partnership-tin-garchomp-and-giratina-gx"
-        },
-        {
-          "tcgplayerId": 195611,
-          "name": "Power Partnership Tin [Set of 3]",
-          "kind": "tin",
-          "releasedOn": "2019-09-06",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/195611_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/195611/pokemon-sm-unified-minds-power-partnership-tin-set-of-3"
         },
         {
           "tcgplayerId": 195612,
@@ -13260,25 +13204,9 @@
           "url": "https://www.tcgplayer.com/product/232313/pokemon-sm-unified-minds-unified-minds-3-pack-hanger-box"
         },
         {
-          "tcgplayerId": 267046,
-          "name": "Unified Minds Booster Pack Art Bundle [Set of 4]",
-          "kind": "booster",
-          "releasedOn": "2019-08-02",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/267046_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/267046/pokemon-sm-unified-minds-unified-minds-booster-pack-art-bundle-set-of-4"
-        },
-        {
-          "tcgplayerId": 276586,
-          "name": "Unified Minds Sleeved Booster Pack Art Bundle [Set of 4]",
-          "kind": "booster",
-          "releasedOn": "2019-08-02",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/276586_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/276586/pokemon-sm-unified-minds-unified-minds-sleeved-booster-pack-art-bundle-set-of-4"
-        },
-        {
           "tcgplayerId": 656716,
           "name": "Unified Minds Sleeved Booster Case",
-          "kind": "booster",
+          "kind": "case",
           "releasedOn": "2019-08-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/656716_200w.jpg",
           "url": "https://www.tcgplayer.com/product/656716/pokemon-sm-unified-minds-unified-minds-sleeved-booster-case"
@@ -13290,6 +13218,14 @@
           "releasedOn": "2019-08-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/686509_200w.jpg",
           "url": "https://www.tcgplayer.com/product/686509/pokemon-sm-unified-minds-unified-minds-mini-pack"
+        },
+        {
+          "tcgplayerId": 738013,
+          "name": "Unified Minds Sleeved Booster Pack",
+          "kind": "booster",
+          "releasedOn": "2019-08-02",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/738013_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/738013/pokemon-sm-unified-minds-unified-minds-sleeved-booster-pack"
         }
       ]
     },
@@ -15680,7 +15616,7 @@
     "2867": {
       "name": "Celebrations",
       "abbreviation": "CEL",
-      "modifiedOn": "2026-12-08T16:47:29.54",
+      "modifiedOn": "2026-12-10T16:56:41.273",
       "publishedOn": "2021-10-08",
       "setCode": "cel25",
       "products": [
@@ -15798,11 +15734,11 @@
         },
         {
           "tcgplayerId": 244726,
-          "name": "Celebrations Collection [Pikachu V-UNION]",
+          "name": "Celebrations Pikachu V-Union Collection",
           "kind": "collection",
           "releasedOn": "2021-10-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/244726_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/244726/pokemon-celebrations-celebrations-collection-pikachu-v-union"
+          "url": "https://www.tcgplayer.com/product/244726/pokemon-celebrations-celebrations-pikachu-v-union-collection"
         },
         {
           "tcgplayerId": 244727,
@@ -15955,6 +15891,14 @@
           "releasedOn": "2021-10-08",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/518638_200w.jpg",
           "url": "https://www.tcgplayer.com/product/518638/pokemon-celebrations-celebrations-ultra-premium-collection-case"
+        },
+        {
+          "tcgplayerId": 737917,
+          "name": "Celebrations Pikachu V-Union Collection Case",
+          "kind": "case",
+          "releasedOn": "2021-10-08",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737917_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/737917/pokemon-celebrations-celebrations-pikachu-v-union-collection-case"
         }
       ]
     },
@@ -18568,7 +18512,7 @@
     "23237": {
       "name": "SV: Scarlet & Violet 151",
       "abbreviation": "MEW",
-      "modifiedOn": "2026-12-08T16:06:29.97",
+      "modifiedOn": "2026-12-10T17:02:52.903",
       "publishedOn": "2023-09-22",
       "setCode": "sv03.5",
       "products": [
@@ -18843,6 +18787,14 @@
           "releasedOn": "2023-09-22",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/692583_200w.jpg",
           "url": "https://www.tcgplayer.com/product/692583/pokemon-sv-scarlet-and-violet-151-costco-scarlet-and-violet-151-zapdos-ex-and-alakazam-ex-bundle"
+        },
+        {
+          "tcgplayerId": 737883,
+          "name": "Blooming Waters Premium Collection Case",
+          "kind": "case",
+          "releasedOn": "2023-09-22",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737883_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/737883/pokemon-sv-scarlet-and-violet-151-blooming-waters-premium-collection-case"
         }
       ]
     },
@@ -19162,7 +19114,7 @@
     "23353": {
       "name": "SV: Paldean Fates",
       "abbreviation": "PAF",
-      "modifiedOn": "2026-11-23T12:26:56.713",
+      "modifiedOn": "2026-12-10T14:46:11.847",
       "publishedOn": "2024-01-26",
       "setCode": "sv04.5",
       "products": [
@@ -19853,7 +19805,7 @@
     "23529": {
       "name": "SV: Shrouded Fable",
       "abbreviation": "SFA",
-      "modifiedOn": "2026-12-08T13:59:38.003",
+      "modifiedOn": "2026-12-10T22:02:39.773",
       "publishedOn": "2024-08-02",
       "setCode": "sv06.5",
       "products": [
@@ -19907,7 +19859,7 @@
         },
         {
           "tcgplayerId": 553007,
-          "name": "Shrouded Fable 3 Pack Blister [Pecharunt]",
+          "name": "Shrouded Fable 3-Pack Blister [Pecharunt]",
           "kind": "blister",
           "releasedOn": "2024-08-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/553007_200w.jpg",
@@ -20018,20 +19970,20 @@
           "url": "https://www.tcgplayer.com/product/635485/pokemon-sv-shrouded-fable-shrouded-fable-booster-bundle-display-case"
         },
         {
-          "tcgplayerId": 635736,
-          "name": "Shrouded Fable Booster Bundle Case",
-          "kind": "case",
-          "releasedOn": "2024-08-02",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/635736_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/635736/pokemon-sv-shrouded-fable-shrouded-fable-booster-bundle-case"
-        },
-        {
           "tcgplayerId": 665643,
-          "name": "Shrouded Fable 3 Pack Blister Case",
+          "name": "Shrouded Fable 3-Pack Blister Case",
           "kind": "case",
           "releasedOn": "2024-08-02",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/665643_200w.jpg",
           "url": "https://www.tcgplayer.com/product/665643/pokemon-sv-shrouded-fable-shrouded-fable-3-pack-blister-case"
+        },
+        {
+          "tcgplayerId": 737873,
+          "name": "Shrouded Fable Mini Tin Display Case",
+          "kind": "case",
+          "releasedOn": "2024-08-02",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/737873_200w.jpg",
+          "url": "https://www.tcgplayer.com/product/737873/pokemon-sv-shrouded-fable-shrouded-fable-mini-tin-display-case"
         }
       ]
     },
@@ -20480,7 +20432,7 @@
     "23821": {
       "name": "SV: Prismatic Evolutions",
       "abbreviation": "PRE",
-      "modifiedOn": "2026-12-03T13:55:38.783",
+      "modifiedOn": "2026-12-10T21:35:05.983",
       "publishedOn": "2025-01-17",
       "setCode": "sv08.5",
       "products": [
@@ -20726,11 +20678,11 @@
         },
         {
           "tcgplayerId": 615027,
-          "name": "Prismatic Evolutions Booster Bundle Case",
+          "name": "Prismatic Evolutions Booster Bundle Display Case",
           "kind": "case",
-          "releasedOn": "2025-03-07",
+          "releasedOn": "2025-01-17",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/615027_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/615027/pokemon-sv-prismatic-evolutions-prismatic-evolutions-booster-bundle-case"
+          "url": "https://www.tcgplayer.com/product/615027/pokemon-sv-prismatic-evolutions-prismatic-evolutions-booster-bundle-display-case"
         },
         {
           "tcgplayerId": 620024,
@@ -20755,14 +20707,6 @@
           "releasedOn": "2025-01-17",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/629828_200w.jpg",
           "url": "https://www.tcgplayer.com/product/629828/pokemon-sv-prismatic-evolutions-prismatic-evolutions-accessory-pouch-special-collection-case"
-        },
-        {
-          "tcgplayerId": 635011,
-          "name": "Prismatic Evolution Booster Bundle Display Case",
-          "kind": "case",
-          "releasedOn": "2025-01-17",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/635011_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/635011/pokemon-sv-prismatic-evolutions-prismatic-evolution-booster-bundle-display-case"
         },
         {
           "tcgplayerId": 638058,
@@ -22014,7 +21958,7 @@
     "24451": {
       "name": "ME: Mega Evolution Promo",
       "abbreviation": "MEP",
-      "modifiedOn": "2026-12-08T20:47:11.3",
+      "modifiedOn": "2026-12-10T04:06:10.583",
       "publishedOn": "2025-09-26",
       "setCode": "mep",
       "products": []

@@ -9,7 +9,14 @@
       "type": "Hero",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/731172_200w.jpg",
       "url": "https://www.tcgplayer.com/product/731172/flesh-and-blood-tcg-mastery-pack-brute-rhinar",
-      "prices": []
+      "prices": [
+        {
+          "sub": "Normal",
+          "usd": 0.5,
+          "low": 0.5,
+          "mid": 0.5
+        }
+      ]
     },
     {
       "id": 731173,
@@ -137,5 +144,5 @@
       "prices": []
     }
   ],
-  "pricesAt": "2026-12-10"
+  "pricesAt": "2026-12-11"
 }

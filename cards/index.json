@@ -6,6 +6,16 @@
       "category": "Dragon Ball Super Fusion World",
       "sets": [
         {
+          "groupId": 24783,
+          "name": "Reach the God",
+          "code": "FB12",
+          "releasedAt": "2026-12-11",
+          "modifiedOn": "2026-12-11T16:40:13.333",
+          "count": 162,
+          "file": "cards/dragonball/24783.json",
+          "version": "7a66259385e6"
+        },
+        {
           "groupId": 24716,
           "name": "Brightness of Hope",
           "code": "FB11",
@@ -522,6 +532,26 @@
       "category": "Palworld OFFICIAL CARD GAME",
       "sets": [
         {
+          "groupId": 24852,
+          "name": "TD03: Eternal Ascent Red•Green",
+          "code": "TD03",
+          "releasedAt": "2026-12-18",
+          "modifiedOn": "2026-12-11T15:29:31.343",
+          "count": 48,
+          "file": "cards/palworld/24852.json",
+          "version": "a151575369ce"
+        },
+        {
+          "groupId": 24853,
+          "name": "TD04: Eternal Ascent Blue•Purple",
+          "code": "TD04",
+          "releasedAt": "2026-12-18",
+          "modifiedOn": "2026-12-11T15:37:51.963",
+          "count": 48,
+          "file": "cards/palworld/24853.json",
+          "version": "da0404bba4c3"
+        },
+        {
           "groupId": 24850,
           "name": "BP02: Legends Awaken",
           "code": "BP02",
@@ -652,7 +682,7 @@
           "name": "Limited Card Pack -Distancia Cero-",
           "code": "LM-09",
           "releasedAt": "2026-11-17",
-          "modifiedOn": "2026-11-20T21:08:09.187",
+          "modifiedOn": "2026-12-11T03:26:13.893",
           "count": 33,
           "file": "cards/digimon/24941.json",
           "version": "3f17e901659f"
@@ -1602,7 +1632,7 @@
           "name": "Digimon Promotion Cards",
           "code": "D-PR",
           "releasedAt": "2020-01-24",
-          "modifiedOn": "2026-12-02T13:58:56.07",
+          "modifiedOn": "2026-12-10T18:19:08.76",
           "count": 508,
           "file": "cards/digimon/2737.json",
           "version": "d971aa3d638b"
@@ -1687,7 +1717,7 @@
           "name": "Radiance",
           "code": "RAD",
           "releasedAt": "2026-10-23",
-          "modifiedOn": "2026-12-01T16:11:38.327",
+          "modifiedOn": "2026-12-10T18:18:52.543",
           "count": 246,
           "file": "cards/riftbound/24819.json",
           "version": "daed2a485b76"
@@ -2000,7 +2030,7 @@
           "name": "Deck Build Box Freedom Ascension",
           "code": "SC01",
           "releasedAt": "2026-07-24",
-          "modifiedOn": "2026-09-16T18:17:18.807",
+          "modifiedOn": "2026-12-10T15:02:55.287",
           "count": 48,
           "file": "cards/gundam/24767.json",
           "version": "9d5faf8c0c51"
@@ -2130,7 +2160,7 @@
           "name": "Starter Deck 01: Heroic Beginnings",
           "code": "ST01",
           "releasedAt": "2025-07-11",
-          "modifiedOn": "2026-09-25T19:47:41.643",
+          "modifiedOn": "2026-12-10T16:37:22.177",
           "count": 35,
           "file": "cards/gundam/24222.json",
           "version": "20002aea54f4"
@@ -2140,7 +2170,7 @@
           "name": "Starter Deck 02: Wings of Advance",
           "code": "ST02",
           "releasedAt": "2025-07-11",
-          "modifiedOn": "2026-09-25T19:48:33.047",
+          "modifiedOn": "2026-12-10T19:22:39.31",
           "count": 34,
           "file": "cards/gundam/24223.json",
           "version": "6d2e88b13709"
@@ -2150,7 +2180,7 @@
           "name": "Starter Deck 03: Zeon's Rush",
           "code": "ST03",
           "releasedAt": "2025-07-11",
-          "modifiedOn": "2026-09-25T19:48:58.84",
+          "modifiedOn": "2026-12-10T20:06:23.147",
           "count": 34,
           "file": "cards/gundam/24224.json",
           "version": "56254a3dabeb"
@@ -2160,7 +2190,7 @@
           "name": "Starter Deck 04: SEED Strike",
           "code": "ST04",
           "releasedAt": "2025-07-11",
-          "modifiedOn": "2026-09-25T19:48:50.7",
+          "modifiedOn": "2026-12-10T20:57:21.483",
           "count": 35,
           "file": "cards/gundam/24225.json",
           "version": "83acb9aad7b3"
@@ -3587,7 +3617,7 @@
           "name": "Demo Deck: Dorinthea",
           "code": "DDD",
           "releasedAt": "2026-08-07",
-          "modifiedOn": "2026-11-04T15:17:42.337",
+          "modifiedOn": "2026-12-09T20:40:06.637",
           "count": 16,
           "file": "cards/fab/24936.json",
           "version": "712f3c64a13a"
@@ -3666,7 +3696,7 @@
           "name": "Compendium of Rathe",
           "code": "PEN",
           "releasedAt": "2026-02-13",
-          "modifiedOn": "2026-11-19T19:48:42.25",
+          "modifiedOn": "2026-12-09T20:07:09.633",
           "count": 368,
           "file": "cards/fab/24532.json",
           "version": "9e4390249256"
@@ -4104,7 +4134,7 @@
           "name": "Heavy Hitters",
           "code": "HVY",
           "releasedAt": "2024-02-02",
-          "modifiedOn": "2026-08-24T13:15:20.007",
+          "modifiedOn": "2026-12-09T20:09:23.237",
           "count": 262,
           "file": "cards/fab/23354.json",
           "version": "3321310f9986"
@@ -4614,5 +4644,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-11"
 }

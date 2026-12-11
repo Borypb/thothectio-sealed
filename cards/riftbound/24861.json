@@ -14,8 +14,8 @@
         {
           "sub": "Foil",
           "usd": 62.33,
-          "low": 91.98,
-          "mid": 91.99
+          "low": 89.98,
+          "mid": 89.98
         }
       ]
     },
@@ -69,7 +69,7 @@
           "sub": "Foil",
           "usd": 59.99,
           "low": 54.99,
-          "mid": 76
+          "mid": 60
         }
       ]
     },
@@ -114,9 +114,9 @@
       "prices": [
         {
           "sub": "Foil",
-          "usd": 69.98,
+          "usd": 75,
           "low": 55.99,
-          "mid": 69.98
+          "mid": 75
         }
       ]
     },
@@ -165,14 +165,7 @@
       "type": "Champion Unit",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/716024_200w.jpg",
       "url": "https://www.tcgplayer.com/product/716024/riftbound-league-of-legends-trading-card-game-t1-2025-worlds-champion-bundles-miss-fortune-buccaneer-t1-worlds-champion-player-bundle",
-      "prices": [
-        {
-          "sub": "Foil",
-          "usd": 96.24,
-          "low": 126.99,
-          "mid": 149.99
-        }
-      ]
+      "prices": []
     },
     {
       "id": 716026,
@@ -219,14 +212,7 @@
       "type": "Champion Unit",
       "image": "https://tcgplayer-cdn.tcgplayer.com/product/716034_200w.jpg",
       "url": "https://www.tcgplayer.com/product/716034/riftbound-league-of-legends-trading-card-game-t1-2025-worlds-champion-bundles-seraphine-not-alone-t1-worlds-champion-player-bundle",
-      "prices": [
-        {
-          "sub": "Foil",
-          "usd": 94.99,
-          "low": 99.99,
-          "mid": 99.99
-        }
-      ]
+      "prices": []
     },
     {
       "id": 716035,
@@ -242,7 +228,7 @@
           "sub": "Foil",
           "usd": 897.36,
           "low": 499,
-          "mid": 612.5
+          "mid": 600
         }
       ]
     },
@@ -258,5 +244,5 @@
       "prices": []
     }
   ],
-  "pricesAt": "2026-12-10"
+  "pricesAt": "2026-12-11"
 }

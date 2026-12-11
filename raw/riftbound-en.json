@@ -2,7 +2,7 @@
   "game": "riftbound",
   "lang": "en",
   "categoryId": 89,
-  "harvestedAt": "2026-12-10T19:53:02.297Z",
+  "harvestedAt": "2026-12-11T21:03:05.418Z",
   "groups": {
     "24343": {
       "name": "Riftbound Promotional Cards",
@@ -519,7 +519,7 @@
     "24819": {
       "name": "Radiance",
       "abbreviation": "RAD",
-      "modifiedOn": "2026-12-01T16:11:38.327",
+      "modifiedOn": "2026-12-10T18:18:52.543",
       "publishedOn": "2026-10-23",
       "setId": "rb-g24819",
       "products": [
@@ -784,6 +784,14 @@
           "url": "https://www.tcgplayer.com/product/732649/riftbound-league-of-legends-trading-card-game-riftbound-x-k-da-couture-collection-riftbound-x-k-da-couture-collection-sealed-promotional-bundle"
         }
       ]
+    },
+    "24977": {
+      "name": "Riftbound Bundles",
+      "abbreviation": "RFTB",
+      "modifiedOn": "2026-12-11T19:34:32.667",
+      "publishedOn": "2026-12-01",
+      "setId": "rb-g24977",
+      "products": []
     }
   }
 }

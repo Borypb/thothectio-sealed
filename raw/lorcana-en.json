@@ -2,7 +2,7 @@
   "game": "lorcana",
   "lang": "en",
   "categoryId": 71,
-  "harvestedAt": "2026-12-10T19:52:44.403Z",
+  "harvestedAt": "2026-12-11T21:02:49.178Z",
   "groups": {
     "17690": {
       "name": "D23 Promos",
@@ -153,7 +153,7 @@
     "23234": {
       "name": "Disney Lorcana Promo Cards",
       "abbreviation": "DLPC",
-      "modifiedOn": "2026-12-08T19:38:06.877",
+      "modifiedOn": "2026-12-11T19:08:19.217",
       "publishedOn": "2023-07-01",
       "products": [
         {
@@ -187,14 +187,6 @@
           "releasedOn": "2023-07-01",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/721004_200w.jpg",
           "url": "https://www.tcgplayer.com/product/721004/lorcana-tcg-disney-lorcana-promo-cards-disney-lorcana-wonder-bundle"
-        },
-        {
-          "tcgplayerId": 732634,
-          "name": "Moana - Kakamora Leader",
-          "kind": "other",
-          "releasedOn": "2023-07-01",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/732634_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/732634/lorcana-tcg-disney-lorcana-promo-cards-moana-kakamora-leader"
         }
       ]
     },

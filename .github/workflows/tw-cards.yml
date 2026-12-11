@@ -1,0 +1,53 @@
+name: Cartes chinoises (traditionnel) officielles
+
+# Cartes Pokémon en chinois traditionnel du site officiel Asie (asia.pokemon-card.com/tw) pour les extensions
+# absentes de TCGdex (après SV10). Les pages de détail ne sont lues qu'une fois par carte (cache).
+on:
+  schedule:
+    # après les cartes japonaises (2 h 40 UTC), dont il reprend la liste des extensions
+    - cron: "20 3 * * *"
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "Pages de détail au maximum pour cette passe"
+        required: false
+        default: "4000"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalogue
+  cancel-in-progress: false
+
+jobs:
+  tw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node scripts/tw-cards.mjs
+        env:
+          TW_MAX_DETAILS: ${{ github.event.inputs.max || '4000' }}
+      - name: Publier si quelque chose a changé
+        run: |
+          git config user.name "catalogue-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A cards/pokemon-zh
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+          else
+            git commit -m "Cartes chinoises (traditionnel) officielles : mise à jour $(date -u +%F)"
+            for essai in 1 2 3; do
+              git fetch --depth=50 origin main
+              if git rebase -X theirs origin/main && git push origin HEAD:main; then
+                exit 0
+              fi
+              git rebase --abort 2>/dev/null || true
+              sleep 15
+            done
+            exit 1
+          fi

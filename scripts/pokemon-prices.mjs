@@ -17,6 +17,10 @@
 // Liens faits à la main : curated/cardmarket-links.json (carte TCGdex → fiche Cardmarket) ; cartes ajoutées à la main
 // (curated/cards.json) avec « cardmarket » ou « tcgplayer » : cote dans « ids », par identifiant de l'impression.
 // Sortie : cards/pokemon-prices.json  { updatedAt, cardmarketAt, sets: { <id TCGdex>: { <numéro>: { cm, tp, fix, v } } }, ids }
+// et cards/pokemon-levels.json  { updatedAt, sets: { <id TCGdex>: { <numéro>: "39" } } } : niveau imprimé des cartes
+// d'avant 2010 (« Lucario LV.39 »), lu dans le nom de leur fiche Cardmarket ; TCGdex ne l'a pas. L'app s'en sert pour
+// chercher la carte sur Cardmarket (« Lucario LV.39 2 ») et PokeTrace (« Lucario LV.39 2/17 »), demande de l'auteur
+// du 11/12/2026.
 // Éditions internationales seulement (dossier data/ de TCGdex, sans TCG Pocket).
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
@@ -395,6 +399,8 @@ export async function pokemonPrices() {
   const sameKey = (a, b) => a && b && a.name === b.name && a.moves === b.moves;
   const wrongLink = (c) => c.cm.length && c.cm.every((id) => keyOf.has(id) && !sameKey(keyOf.get(id), cardKey(c)));
   const links = await readLinks();
+  /** fiche Cardmarket retenue quand ce n'est pas celle de TCGdex (rapprochée, reliée à la main, corrigée) */
+  const chosenCm = new Map();
   const work = sets.filter((s) => todo.includes(s) || (expOf.has(s.id) && s.cards.some(wrongLink)));
   for (const s of work) {
     const cmIds = expOf.has(s.id) ? matchCardmarket(s, expOf.get(s.id), cm.products) : new Map();
@@ -404,6 +410,8 @@ export async function pokemonPrices() {
       const linked = links[`${s.id}/${c.number}`];
       if (linked) cmIds.set(c.number, linked);
       if (linked) cmIds.set(`${c.number}#all`, [linked]);
+      const mine = cmIds.get(c.number);
+      if (mine && (linked || needsCm(c) || (wrongLink(c) && sameKey(keyOf.get(mine), cardKey(c))))) chosenCm.set(`${s.id}/${c.number}`, mine);
       if (needsCm(c)) {
         const g = guide.get(cmIds.get(c.number));
         const prices = g && cmPrices(g);
@@ -477,6 +485,21 @@ export async function pokemonPrices() {
   // compact : le fichier change chaque jour et les apps le téléchargent
   mkdirSync("cards", { recursive: true });
   writeFileSync("cards/pokemon-prices.json", JSON.stringify({ updatedAt, cardmarketAt: cm.guide.createdAt, sets: out, ids }));
+
+  // niveaux : « Lucario Lv.39 [Blocking Punch | Striking Kick] » → « 39 » (LV.X est déjà dans le nom chez TCGdex)
+  const nameOf = new Map(cm.products.map((p) => [p.idProduct, p.name]));
+  const levels = {};
+  let leveled = 0;
+  for (const s of sets) {
+    for (const c of s.cards) {
+      const lv = /\blv\.?\s*(\d+)\b/i.exec(nameOf.get(chosenCm.get(`${s.id}/${c.number}`) ?? c.cm[0]) ?? "")?.[1];
+      if (!lv) continue;
+      (levels[s.id] ??= {})[c.number] = lv;
+      leveled++;
+    }
+  }
+  writeFileSync("cards/pokemon-levels.json", JSON.stringify({ updatedAt, sets: levels }));
+  console.log(`niveaux Pokémon : ${leveled} cartes (noms des fiches Cardmarket)`);
   const missing = todo.reduce((n, s) => n + s.cards.filter((c) => needsCm(c) || needsTp(s, c)).length, 0);
   console.log(
     `cotes Pokémon : ${total} cartes chez TCGdex, ${missing} sans cote complète chez lui ; ` +

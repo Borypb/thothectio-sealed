@@ -1,0 +1,1356 @@
+{
+  "code": "SVM",
+  "name": "雙ex初階牌組 Generations",
+  "official": "175",
+  "cards": [
+    {
+      "id": 12071,
+      "name": "走路草",
+      "number": "001",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012071.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12072,
+      "name": "臭臭花",
+      "number": "002",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012072.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12073,
+      "name": "霸王花",
+      "number": "003",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012073.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 12074,
+      "name": "蛋蛋",
+      "number": "004",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012074.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12075,
+      "name": "椰蛋樹",
+      "number": "005",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012075.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12076,
+      "name": "凱羅斯",
+      "number": "006",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012076.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12077,
+      "name": "百合根娃娃",
+      "number": "007",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012077.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12078,
+      "name": "裙兒小姐",
+      "number": "008",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012078.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12079,
+      "name": "哎呀球菇",
+      "number": "009",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012079.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12080,
+      "name": "敗露球菇ex",
+      "number": "010",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012080.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12081,
+      "name": "鐵蟻",
+      "number": "011",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012081.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12082,
+      "name": "畢力吉翁",
+      "number": "012",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012082.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12083,
+      "name": "豆蟋蟀",
+      "number": "013",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012083.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12084,
+      "name": "火稚雞",
+      "number": "014",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012084.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12085,
+      "name": "力壯雞",
+      "number": "015",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012085.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12086,
+      "name": "火焰雞ex",
+      "number": "016",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012086.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 12087,
+      "name": "煤炭龜",
+      "number": "017",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012087.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12088,
+      "name": "比克提尼",
+      "number": "018",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012088.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12089,
+      "name": "熔蟻獸",
+      "number": "019",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012089.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12090,
+      "name": "燃燒蟲",
+      "number": "020",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012090.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12091,
+      "name": "火神蛾",
+      "number": "021",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012091.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12092,
+      "name": "萊希拉姆ex",
+      "number": "022",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012092.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12093,
+      "name": "火箭雀",
+      "number": "023",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012093.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12094,
+      "name": "烈箭鷹",
+      "number": "024",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012094.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 12095,
+      "name": "小獅獅",
+      "number": "025",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012095.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12096,
+      "name": "火炎獅",
+      "number": "026",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012096.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12097,
+      "name": "呆呆獸",
+      "number": "027",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012097.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12098,
+      "name": "呆呆王",
+      "number": "028",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012098.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12099,
+      "name": "瑪力露",
+      "number": "029",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012099.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12100,
+      "name": "瑪力露麗",
+      "number": "030",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012100.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12101,
+      "name": "水君",
+      "number": "031",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012101.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12102,
+      "name": "長翅鷗",
+      "number": "032",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012102.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12103,
+      "name": "大嘴鷗",
+      "number": "033",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012103.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12104,
+      "name": "雪童子",
+      "number": "034",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012104.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12105,
+      "name": "冰鬼護",
+      "number": "035",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012105.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12106,
+      "name": "雷吉艾斯",
+      "number": "036",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012106.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12107,
+      "name": "蓋歐卡ex",
+      "number": "037",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012107.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12108,
+      "name": "皮卡丘ex",
+      "number": "038",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012108.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12109,
+      "name": "阿羅拉 小拳石",
+      "number": "039",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012109.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12110,
+      "name": "阿羅拉 隆隆石",
+      "number": "040",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012110.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12111,
+      "name": "阿羅拉 隆隆岩",
+      "number": "041",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012111.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 12112,
+      "name": "霹靂電球",
+      "number": "042",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012112.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12113,
+      "name": "頑皮雷彈",
+      "number": "043",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012113.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12114,
+      "name": "閃電鳥",
+      "number": "044",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012114.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12115,
+      "name": "托戈德瑪爾",
+      "number": "045",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012115.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12116,
+      "name": "卡璞・鳴鳴ex",
+      "number": "046",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012116.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12117,
+      "name": "阿羅拉 嘎啦嘎啦",
+      "number": "047",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012117.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12118,
+      "name": "粉香香",
+      "number": "048",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012118.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12119,
+      "name": "芳香精",
+      "number": "049",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012119.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12120,
+      "name": "仙子伊布",
+      "number": "050",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012120.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12121,
+      "name": "咚咚鼠",
+      "number": "051",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012121.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12122,
+      "name": "哲爾尼亞斯ex",
+      "number": "052",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012122.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12123,
+      "name": "花舞鳥",
+      "number": "053",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012123.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12124,
+      "name": "謎擬Qex",
+      "number": "054",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012124.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12125,
+      "name": "破破舵輪",
+      "number": "055",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012125.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12126,
+      "name": "搗蛋小妖",
+      "number": "056",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012126.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12127,
+      "name": "詐唬魔",
+      "number": "057",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012127.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12128,
+      "name": "長毛巨魔",
+      "number": "058",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012128.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 12129,
+      "name": "小仙奶",
+      "number": "059",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012129.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12130,
+      "name": "霜奶仙ex",
+      "number": "060",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012130.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12131,
+      "name": "卡拉卡拉",
+      "number": "061",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012131.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12132,
+      "name": "幼基拉斯",
+      "number": "062",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012132.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12133,
+      "name": "沙基拉斯",
+      "number": "063",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012133.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12134,
+      "name": "利歐路",
+      "number": "064",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012134.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12135,
+      "name": "路卡利歐ex",
+      "number": "065",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012135.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12136,
+      "name": "沙河馬",
+      "number": "066",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012136.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12137,
+      "name": "河馬獸",
+      "number": "067",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012137.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12138,
+      "name": "不良蛙",
+      "number": "068",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012138.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12139,
+      "name": "毒骷蛙",
+      "number": "069",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012139.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12140,
+      "name": "原野水母",
+      "number": "070",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012140.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12141,
+      "name": "陸地水母",
+      "number": "071",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012141.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12142,
+      "name": "故勒頓ex",
+      "number": "072",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012142.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12143,
+      "name": "帕底亞 烏波",
+      "number": "073",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012143.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12144,
+      "name": "帕底亞 土王ex",
+      "number": "074",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012144.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12145,
+      "name": "狃拉",
+      "number": "075",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012145.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12146,
+      "name": "戴魯比",
+      "number": "076",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012146.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12147,
+      "name": "黑魯加",
+      "number": "077",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012147.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12148,
+      "name": "班基拉斯ex",
+      "number": "078",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012148.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 12149,
+      "name": "烈腿蝗",
+      "number": "079",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012149.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12150,
+      "name": "下石鳥",
+      "number": "080",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012150.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12151,
+      "name": "銅鏡怪",
+      "number": "081",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012151.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12152,
+      "name": "青銅鐘",
+      "number": "082",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012152.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12153,
+      "name": "帝牙盧卡ex",
+      "number": "083",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012153.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12154,
+      "name": "席多藍恩",
+      "number": "084",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012154.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12155,
+      "name": "伽勒爾 泥巴魚",
+      "number": "085",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012155.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12156,
+      "name": "銅象",
+      "number": "086",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012156.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12157,
+      "name": "大王銅象",
+      "number": "087",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012157.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12158,
+      "name": "鋁鋼龍",
+      "number": "088",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012158.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12159,
+      "name": "蒼響ex",
+      "number": "089",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012159.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12160,
+      "name": "小拉達",
+      "number": "090",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012160.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12161,
+      "name": "‌喵喵",
+      "number": "091",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012161.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12162,
+      "name": "貓老大",
+      "number": "092",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012162.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12163,
+      "name": "伊布",
+      "number": "093",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012163.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12164,
+      "name": "卡比獸ex",
+      "number": "094",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012164.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12165,
+      "name": "土龍弟弟",
+      "number": "095",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012165.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12166,
+      "name": "大奶罐",
+      "number": "096",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012166.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12167,
+      "name": "洛奇亞ex",
+      "number": "097",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012167.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12168,
+      "name": "蛇紋熊",
+      "number": "098",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012168.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12169,
+      "name": "直衝熊",
+      "number": "099",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012169.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12170,
+      "name": "變隱龍",
+      "number": "100",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012170.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12171,
+      "name": "熱帶龍",
+      "number": "101",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012171.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12172,
+      "name": "捲捲耳",
+      "number": "102",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012172.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12173,
+      "name": "長耳兔",
+      "number": "103",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012173.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12174,
+      "name": "聒噪鳥",
+      "number": "104",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012174.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12175,
+      "name": "謝米",
+      "number": "105",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012175.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12176,
+      "name": "差不多娃娃",
+      "number": "106",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012176.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12177,
+      "name": "泡沫栗鼠",
+      "number": "107",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012177.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12178,
+      "name": "奇諾栗鼠",
+      "number": "108",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012178.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12179,
+      "name": "小箭雀",
+      "number": "109",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012179.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12180,
+      "name": "多麗米亞",
+      "number": "110",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012180.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12181,
+      "name": "摔角鷹人",
+      "number": "111",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012181.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12182,
+      "name": "嗡蝠",
+      "number": "112",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012182.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12183,
+      "name": "音波龍ex",
+      "number": "113",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012183.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12184,
+      "name": "童偶熊",
+      "number": "114",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012184.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12185,
+      "name": "穿著熊",
+      "number": "115",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012185.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12186,
+      "name": "老翁龍",
+      "number": "116",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012186.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12187,
+      "name": "貪心栗鼠",
+      "number": "117",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012187.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12188,
+      "name": "藏飽栗鼠",
+      "number": "118",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012188.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12189,
+      "name": "古月鳥",
+      "number": "119",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012189.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12190,
+      "name": "愛管侍",
+      "number": "120",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012190.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12191,
+      "name": "愛吃豚",
+      "number": "121",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012191.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12192,
+      "name": "飄香豚",
+      "number": "122",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012192.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 12193,
+      "name": "怒鸚哥",
+      "number": "123",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012193.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12194,
+      "name": "摩托蜥",
+      "number": "124",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012194.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 12195,
+      "name": "能量回收",
+      "number": "125",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012195.png"
+    },
+    {
+      "id": 12196,
+      "name": "能量貼紙",
+      "number": "126",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012196.png"
+    },
+    {
+      "id": 12197,
+      "name": "能量轉移",
+      "number": "127",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012197.png"
+    },
+    {
+      "id": 12198,
+      "name": "能量輸送",
+      "number": "128",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012198.png"
+    },
+    {
+      "id": 12199,
+      "name": "親送無人機",
+      "number": "129",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012199.png"
+    },
+    {
+      "id": 12200,
+      "name": "傷藥",
+      "number": "130",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012200.png"
+    },
+    {
+      "id": 12201,
+      "name": "粉碎之錘",
+      "number": "131",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012201.png"
+    },
+    {
+      "id": 12202,
+      "name": "超級球",
+      "number": "132",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012202.png"
+    },
+    {
+      "id": 12203,
+      "name": "巢穴球",
+      "number": "133",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012203.png"
+    },
+    {
+      "id": 12204,
+      "name": "高級球",
+      "number": "134",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012204.png"
+    },
+    {
+      "id": 12205,
+      "name": "神奇糖果",
+      "number": "135",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012205.png"
+    },
+    {
+      "id": 12206,
+      "name": "寶可夢交替",
+      "number": "136",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012206.png"
+    },
+    {
+      "id": 12207,
+      "name": "寶可夢捕捉器",
+      "number": "137",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012207.png"
+    },
+    {
+      "id": 12208,
+      "name": "精靈球",
+      "number": "138",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012208.png"
+    },
+    {
+      "id": 12209,
+      "name": "硬硬束帶",
+      "number": "139",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012209.png"
+    },
+    {
+      "id": 12210,
+      "name": "活力頭帶",
+      "number": "140",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012210.png"
+    },
+    {
+      "id": 12211,
+      "name": "凸凸頭盔",
+      "number": "141",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012211.png"
+    },
+    {
+      "id": 12212,
+      "name": "勇氣護符",
+      "number": "142",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012212.png"
+    },
+    {
+      "id": 12213,
+      "name": "空手道王的演練",
+      "number": "143",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012213.png"
+    },
+    {
+      "id": 12214,
+      "name": "空手道王的演練",
+      "number": "144",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012214.png"
+    },
+    {
+      "id": 12215,
+      "name": "空手道王的演練",
+      "number": "145",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012215.png"
+    },
+    {
+      "id": 12216,
+      "name": "空手道王的演練",
+      "number": "146",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012216.png"
+    },
+    {
+      "id": 12217,
+      "name": "空手道王的演練",
+      "number": "147",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012217.png"
+    },
+    {
+      "id": 12218,
+      "name": "空手道王的演練",
+      "number": "148",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012218.png"
+    },
+    {
+      "id": 12219,
+      "name": "空手道王的演練",
+      "number": "149",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012219.png"
+    },
+    {
+      "id": 12220,
+      "name": "空手道王的演練",
+      "number": "150",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012220.png"
+    },
+    {
+      "id": 12221,
+      "name": "空手道王的演練",
+      "number": "151",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012221.png"
+    },
+    {
+      "id": 12222,
+      "name": "西餐廚師",
+      "number": "152",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012222.png"
+    },
+    {
+      "id": 12223,
+      "name": "悟松",
+      "number": "153",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012223.png"
+    },
+    {
+      "id": 12224,
+      "name": "裁判",
+      "number": "154",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012224.png"
+    },
+    {
+      "id": 12225,
+      "name": "天星隊手下",
+      "number": "155",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012225.png"
+    },
+    {
+      "id": 12226,
+      "name": "千里",
+      "number": "156",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012226.png"
+    },
+    {
+      "id": 12227,
+      "name": "短褲小子",
+      "number": "157",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012227.png"
+    },
+    {
+      "id": 12228,
+      "name": "辛俐",
+      "number": "158",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012228.png"
+    },
+    {
+      "id": 12229,
+      "name": "朵拉塞娜",
+      "number": "159",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012229.png"
+    },
+    {
+      "id": 12230,
+      "name": "奇樹",
+      "number": "160",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012230.png"
+    },
+    {
+      "id": 12231,
+      "name": "妮莫",
+      "number": "161",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012231.png"
+    },
+    {
+      "id": 12232,
+      "name": "博士的研究",
+      "number": "162",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012232.png"
+    },
+    {
+      "id": 12233,
+      "name": "博士的研究",
+      "number": "163",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012233.png"
+    },
+    {
+      "id": 12234,
+      "name": "博士的研究",
+      "number": "164",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012234.png"
+    },
+    {
+      "id": 12235,
+      "name": "博士的研究",
+      "number": "165",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012235.png"
+    },
+    {
+      "id": 12236,
+      "name": "博士的研究",
+      "number": "166",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012236.png"
+    },
+    {
+      "id": 12237,
+      "name": "博士的研究",
+      "number": "167",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012237.png"
+    },
+    {
+      "id": 12238,
+      "name": "博士的研究",
+      "number": "168",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012238.png"
+    },
+    {
+      "id": 12239,
+      "name": "博士的研究",
+      "number": "169",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012239.png"
+    },
+    {
+      "id": 12240,
+      "name": "博士的研究",
+      "number": "170",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012240.png"
+    },
+    {
+      "id": 12241,
+      "name": "瓢太",
+      "number": "171",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012241.png"
+    },
+    {
+      "id": 12242,
+      "name": "老大的指令",
+      "number": "172",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012242.png"
+    },
+    {
+      "id": 12243,
+      "name": "正輝的輸送",
+      "number": "173",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012243.png"
+    },
+    {
+      "id": 12244,
+      "name": "松葉的信心",
+      "number": "174",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012244.png"
+    },
+    {
+      "id": 12245,
+      "name": "治療能量",
+      "number": "175",
+      "total": "175",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00012245.png"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "updatedAt": "2026-12-11",
+  "sets": [
+    {
+      "code": "M7",
+      "name": "波導探求者",
+      "official": 78,
+      "releasedAt": "2026-11-27",
+      "count": 78,
+      "file": "cards/pokemon-zh/M7.json",
+      "version": "e11bfd78b412"
+    },
+    {
+      "code": "M6a",
+      "name": "30th CELEBRATION",
+      "official": 103,
+      "releasedAt": "2026-09-16",
+      "count": 164,
+      "file": "cards/pokemon-zh/M6a.json",
+      "version": "8f2c4c831df6"
+    },
+    {
+      "code": "M6",
+      "name": "綠寶石風暴",
+      "official": 76,
+      "releasedAt": "2026-07-31",
+      "count": 110,
+      "file": "cards/pokemon-zh/M6.json",
+      "version": "9df20d1a17dd"
+    },
+    {
+      "code": "M5",
+      "name": "深淵之瞳",
+      "official": 81,
+      "releasedAt": "2026-05-22",
+      "count": 118,
+      "file": "cards/pokemon-zh/M5.json",
+      "version": "04c3faae67e7"
+    },
+    {
+      "code": "M4",
+      "name": "忍者飛旋",
+      "official": 83,
+      "releasedAt": "2026-03-13",
+      "count": 120,
+      "file": "cards/pokemon-zh/M4.json",
+      "version": "9fd6e49f531f"
+    },
+    {
+      "code": "M3",
+      "name": "虛無歸零",
+      "official": 80,
+      "releasedAt": "2026-01-23",
+      "count": 117,
+      "file": "cards/pokemon-zh/M3.json",
+      "version": "7947499b8895"
+    },
+    {
+      "code": "M2a",
+      "name": "超級進化夢想ex",
+      "official": 193,
+      "releasedAt": "2025-11-28",
+      "count": 484,
+      "file": "cards/pokemon-zh/M2a.json",
+      "version": "2e1ec9b4ab04"
+    },
+    {
+      "code": "M2",
+      "name": "烈獄狂火X",
+      "official": 80,
+      "releasedAt": "2025-09-26",
+      "count": 116,
+      "file": "cards/pokemon-zh/M2.json",
+      "version": "c6fddf1e7b7b"
+    },
+    {
+      "code": "SV10",
+      "name": "火箭隊的榮耀",
+      "official": 98,
+      "releasedAt": "2025-04-18",
+      "count": 132,
+      "file": "cards/pokemon-zh/SV10.json",
+      "version": "9d34ccdb3932"
+    },
+    {
+      "code": "MF",
+      "name": "太陽伊布・月亮伊布",
+      "official": 40,
+      "count": 44,
+      "file": "cards/pokemon-zh/MF.json",
+      "version": "8e33ce9ca6ba"
+    },
+    {
+      "code": "MC",
+      "name": "初階牌組 100對戰收藏",
+      "official": 742,
+      "count": 880,
+      "file": "cards/pokemon-zh/MC.json",
+      "version": "a3b2f6a3d2ae"
+    },
+    {
+      "code": "MBD",
+      "name": "超級蒂安希ex",
+      "official": 22,
+      "count": 23,
+      "file": "cards/pokemon-zh/MBD.json",
+      "version": "83879a9bb9c3"
+    },
+    {
+      "code": "MBG",
+      "name": "超級耿鬼ex",
+      "official": 22,
+      "count": 23,
+      "file": "cards/pokemon-zh/MBG.json",
+      "version": "4b468f7ec8a1"
+    },
+    {
+      "code": "M-P",
+      "name": "特典卡 超級進化",
+      "count": 223,
+      "file": "cards/pokemon-zh/M-P.json",
+      "version": "98155473fddf"
+    },
+    {
+      "code": "M1S",
+      "name": "超級交響樂",
+      "official": 63,
+      "count": 91,
+      "file": "cards/pokemon-zh/M1S.json",
+      "version": "5084078f638d"
+    },
+    {
+      "code": "M1L",
+      "name": "超級勇氣",
+      "official": 63,
+      "count": 92,
+      "file": "cards/pokemon-zh/M1L.json",
+      "version": "3a51285a2c8b"
+    },
+    {
+      "code": "SV11W",
+      "name": "純白閃焰",
+      "official": 86,
+      "count": 254,
+      "file": "cards/pokemon-zh/SV11W.json",
+      "version": "5636a631331c"
+    },
+    {
+      "code": "SV11B",
+      "name": "漆黑伏特",
+      "official": 86,
+      "count": 254,
+      "file": "cards/pokemon-zh/SV11B.json",
+      "version": "36285e097e10"
+    },
+    {
+      "code": "SVOD",
+      "name": "挑戰牌組 大吾的鐵啞鈴&巨金怪ex",
+      "official": 20,
+      "count": 21,
+      "file": "cards/pokemon-zh/SVOD.json",
+      "version": "3f3f91e39f0b"
+    },
+    {
+      "code": "SVOM",
+      "name": "挑戰牌組 瑪俐的莫魯貝可&長毛巨魔ex",
+      "official": 21,
+      "count": 22,
+      "file": "cards/pokemon-zh/SVOM.json",
+      "version": "e76b7c09f749"
+    },
+    {
+      "code": "SVM",
+      "name": "雙ex初階牌組 Generations",
+      "official": 175,
+      "count": 175,
+      "file": "cards/pokemon-zh/SVM.json",
+      "version": "480ee886b59f"
+    },
+    {
+      "code": "SVI",
+      "name": "Trianers Camp",
+      "official": 66,
+      "count": 95,
+      "file": "cards/pokemon-zh/SVI.json",
+      "version": "bcedce02919c"
+    },
+    {
+      "code": "SVHM",
+      "name": "未來密勒頓ex",
+      "official": 22,
+      "count": 22,
+      "file": "cards/pokemon-zh/SVHM.json",
+      "version": "20c33375b0a4"
+    },
+    {
+      "code": "SVHK",
+      "name": "古代故勒頓ex",
+      "official": 22,
+      "count": 22,
+      "file": "cards/pokemon-zh/SVHK.json",
+      "version": "306e78a4579c"
+    },
+    {
+      "code": "SV5M",
+      "name": "異度審判",
+      "official": 71,
+      "count": 100,
+      "file": "cards/pokemon-zh/SV5M.json",
+      "version": "4844f4723b61"
+    },
+    {
+      "code": "SVEL",
+      "name": "起始組合 太晶 骨紋巨聲鱷ex",
+      "official": 20,
+      "count": 20,
+      "file": "cards/pokemon-zh/SVEL.json",
+      "version": "918ae253091d"
+    },
+    {
+      "code": "SVEM",
+      "name": "起始組合 太晶 超夢ex",
+      "official": 20,
+      "count": 20,
+      "file": "cards/pokemon-zh/SVEM.json",
+      "version": "7b45d2dc4ab4"
+    },
+    {
+      "code": "SVF",
+      "name": "牌組構築BOX黯焰支配者",
+      "official": 38,
+      "count": 38,
+      "file": "cards/pokemon-zh/SVF.json",
+      "version": "e9a957f2daec"
+    },
+    {
+      "code": "SVD",
+      "name": "ex初階牌組",
+      "official": 139,
+      "count": 20,
+      "file": "cards/pokemon-zh/SVD.json",
+      "version": "e489ca4bc269"
+    }
+  ]
+}

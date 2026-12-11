@@ -1,0 +1,728 @@
+{
+  "code": "M1L",
+  "name": "超級勇氣",
+  "official": "063",
+  "cards": [
+    {
+      "id": 13958,
+      "name": "妙蛙種子",
+      "number": "001",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013958.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13959,
+      "name": "妙蛙草",
+      "number": "002",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013959.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 13960,
+      "name": "超級妙蛙花ex",
+      "number": "003",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013960.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 13961,
+      "name": "蛋蛋",
+      "number": "004",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013961.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13962,
+      "name": "椰蛋樹",
+      "number": "005",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013962.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 13963,
+      "name": "時拉比",
+      "number": "006",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013963.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13964,
+      "name": "橡實果",
+      "number": "007",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013964.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13965,
+      "name": "長鼻葉",
+      "number": "008",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013965.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 13966,
+      "name": "狡猾天狗",
+      "number": "009",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013966.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 13967,
+      "name": "六尾",
+      "number": "010",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013967.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13968,
+      "name": "九尾",
+      "number": "011",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013968.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 13969,
+      "name": "呆火駝",
+      "number": "012",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013969.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13970,
+      "name": "超級噴火駝ex",
+      "number": "013",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013970.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 13971,
+      "name": "波爾凱尼恩",
+      "number": "014",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013971.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13972,
+      "name": "炎兔兒",
+      "number": "015",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013972.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13973,
+      "name": "騰蹴小將",
+      "number": "016",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013973.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 13974,
+      "name": "閃焰王牌",
+      "number": "017",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013974.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 13975,
+      "name": "龍蝦小兵",
+      "number": "018",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013975.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13976,
+      "name": "索財靈",
+      "number": "019",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013976.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13977,
+      "name": "穿山鼠",
+      "number": "020",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013977.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13978,
+      "name": "穿山王",
+      "number": "021",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013978.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 13979,
+      "name": "大岩蛇",
+      "number": "022",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013979.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13980,
+      "name": "無畏小子",
+      "number": "023",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013980.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13981,
+      "name": "幕下力士",
+      "number": "024",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013981.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13982,
+      "name": "鐵掌力士",
+      "number": "025",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013982.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 13983,
+      "name": "月石",
+      "number": "026",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013983.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13984,
+      "name": "太陽岩",
+      "number": "027",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013984.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13985,
+      "name": "利歐路",
+      "number": "028",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013985.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13986,
+      "name": "超級路卡利歐ex",
+      "number": "029",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013986.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 13987,
+      "name": "不良蛙",
+      "number": "030",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013987.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13988,
+      "name": "毒骷蛙",
+      "number": "031",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013988.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 13989,
+      "name": "瑪夏多",
+      "number": "032",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013989.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13990,
+      "name": "巨石丁",
+      "number": "033",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013990.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13991,
+      "name": "鹽石寶",
+      "number": "034",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013991.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13992,
+      "name": "鹽石壘",
+      "number": "035",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013992.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 13993,
+      "name": "鹽石巨靈",
+      "number": "036",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013993.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 13994,
+      "name": "鐵螯龍蝦",
+      "number": "037",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013994.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 13995,
+      "name": "超級阿勃梭魯ex",
+      "number": "038",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013995.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13996,
+      "name": "花岩怪",
+      "number": "039",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013996.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13997,
+      "name": "伊裴爾塔爾",
+      "number": "040",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013997.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13998,
+      "name": "偷兒狐",
+      "number": "041",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013998.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 13999,
+      "name": "狐大盜",
+      "number": "042",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00013999.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14000,
+      "name": "滋汁鼴",
+      "number": "043",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014000.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14001,
+      "name": "塗標客",
+      "number": "044",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014001.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14002,
+      "name": "大鋼蛇",
+      "number": "045",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014002.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14003,
+      "name": "超級大嘴娃ex",
+      "number": "046",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014003.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14004,
+      "name": "帝牙盧卡",
+      "number": "047",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014004.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14005,
+      "name": "小鍛匠",
+      "number": "048",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014005.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14006,
+      "name": "巧鍛匠",
+      "number": "049",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014006.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14007,
+      "name": "巨鍛匠",
+      "number": "050",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014007.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 14008,
+      "name": "賽富豪",
+      "number": "051",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014008.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14009,
+      "name": "烈雀",
+      "number": "052",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014009.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14010,
+      "name": "大嘴雀",
+      "number": "053",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014010.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14011,
+      "name": "大奶罐",
+      "number": "054",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014011.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14012,
+      "name": "貓鼬少",
+      "number": "055",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014012.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14013,
+      "name": "貓鼬探長",
+      "number": "056",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014013.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14014,
+      "name": "鐵之防禦強化",
+      "number": "057",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014014.png"
+    },
+    {
+      "id": 14015,
+      "name": "力量蛋白飲",
+      "number": "058",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014015.png"
+    },
+    {
+      "id": 14016,
+      "name": "戰鬥鑼",
+      "number": "059",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014016.png"
+    },
+    {
+      "id": 14017,
+      "name": "除蟲噴霧",
+      "number": "060",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014017.png"
+    },
+    {
+      "id": 14018,
+      "name": "馬志士的交易",
+      "number": "061",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014018.png"
+    },
+    {
+      "id": 14019,
+      "name": "莉莉艾的決意",
+      "number": "062",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014019.png"
+    },
+    {
+      "id": 14020,
+      "name": "險惡廢墟",
+      "number": "063",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014020.png"
+    },
+    {
+      "id": 14182,
+      "name": "妙蛙種子",
+      "number": "064",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014182.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14183,
+      "name": "妙蛙草",
+      "number": "065",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014183.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14184,
+      "name": "椰蛋樹",
+      "number": "066",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014184.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14185,
+      "name": "六尾",
+      "number": "067",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014185.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14186,
+      "name": "利歐路",
+      "number": "068",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014186.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14187,
+      "name": "瑪夏多",
+      "number": "069",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014187.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14188,
+      "name": "鹽石巨靈",
+      "number": "070",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014188.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 14189,
+      "name": "花岩怪",
+      "number": "071",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014189.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14190,
+      "name": "滋汁鼴",
+      "number": "072",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014190.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14191,
+      "name": "大鋼蛇",
+      "number": "073",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014191.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14192,
+      "name": "烈雀",
+      "number": "074",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014192.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14193,
+      "name": "貓鼬探長",
+      "number": "075",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014193.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14194,
+      "name": "超級妙蛙花ex",
+      "number": "076",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014194.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 14195,
+      "name": "超級噴火駝ex",
+      "number": "077",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014195.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14196,
+      "name": "超級路卡利歐ex",
+      "number": "078",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014196.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14197,
+      "name": "超級阿勃梭魯ex",
+      "number": "079",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014197.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14198,
+      "name": "超級大嘴娃ex",
+      "number": "080",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014198.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14199,
+      "name": "力量蛋白飲",
+      "number": "081",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014199.png"
+    },
+    {
+      "id": 14200,
+      "name": "戰鬥鑼",
+      "number": "082",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014200.png"
+    },
+    {
+      "id": 14201,
+      "name": "夜間擔架",
+      "number": "083",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014201.png"
+    },
+    {
+      "id": 14202,
+      "name": "氣球",
+      "number": "084",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014202.png"
+    },
+    {
+      "id": 14203,
+      "name": "馬志士的交易",
+      "number": "085",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014203.png"
+    },
+    {
+      "id": 14204,
+      "name": "莉莉艾的決意",
+      "number": "086",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014204.png"
+    },
+    {
+      "id": 14205,
+      "name": "超級妙蛙花ex",
+      "number": "087",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014205.png",
+      "stage": "2階進化"
+    },
+    {
+      "id": 14206,
+      "name": "超級路卡利歐ex",
+      "number": "088",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014206.png",
+      "stage": "1階進化"
+    },
+    {
+      "id": 14207,
+      "name": "超級阿勃梭魯ex",
+      "number": "089",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014207.png",
+      "stage": "基礎"
+    },
+    {
+      "id": 14208,
+      "name": "馬志士的交易",
+      "number": "090",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014208.png"
+    },
+    {
+      "id": 14209,
+      "name": "莉莉艾的決意",
+      "number": "091",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014209.png"
+    },
+    {
+      "id": 14210,
+      "name": "超級路卡利歐ex",
+      "number": "092",
+      "total": "063",
+      "image": "https://asia.pokemon-card.com/tw/card-img/tw00014210.png",
+      "stage": "1階進化"
+    }
+  ]
+}

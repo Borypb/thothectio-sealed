@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "sets": [
     {
       "id": "584012",
       "name": "ブースターパック REACH THE GOD [FB12]",
       "code": "FB12",
-      "count": 150,
+      "count": 162,
       "file": "cards/dragonball-ja/584012.json",
-      "version": "fca2eb1344c9",
+      "version": "46df6ae4ffd1",
       "order": 30
     },
     {
@@ -265,9 +265,9 @@
     {
       "id": "584901",
       "name": "プロモーションカード",
-      "count": 633,
+      "count": 644,
       "file": "cards/dragonball-ja/584901.json",
-      "version": "3cc48c36923a",
+      "version": "b6ee01d241c2",
       "order": 1
     }
   ]

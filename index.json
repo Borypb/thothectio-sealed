@@ -30,7 +30,7 @@
         },
         "en": {
           "file": "pokemon-en.json",
-          "version": 25,
+          "version": 26,
           "count": 2373
         },
         "ja": {
@@ -161,7 +161,7 @@
   "prices": {
     "pokemon": {
       "file": "prices-pokemon.json",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "count": 3268
     },
     "onepiece": {
@@ -233,6 +233,6 @@
   "barcodes": {
     "file": "barcodes.json",
     "version": 1,
-    "count": 957
+    "count": 437
   }
 }

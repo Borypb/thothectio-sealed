@@ -1,8 +1,9 @@
 {
   "game": "pokemon",
   "lang": "ja",
+  "format": 2,
   "categoryId": 85,
-  "harvestedAt": "2026-12-11T20:11:03.077Z",
+  "harvestedAt": "2026-12-12T11:26:02.403Z",
   "groups": {
     "23598": {
       "name": "SV1a: Triplet Beat",
@@ -2485,6 +2486,7 @@
       "abbreviation": "WCS23",
       "modifiedOn": "2024-12-02T21:05:34.16",
       "publishedOn": "2023-07-28",
+      "setCode": "WCS23",
       "products": [
         {
           "tcgplayerId": 594103,
@@ -2494,8 +2496,7 @@
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/594103_200w.jpg",
           "url": "https://www.tcgplayer.com/product/594103/pokemon-japan-wcs23-2023-world-championships-yokohama-deck-pikachu-2023-world-championships-yokohama-deck-pikachu-ex"
         }
-      ],
-      "setCode": "WCS23"
+      ]
     },
     "23803": {
       "name": "SV: ex Start Decks",
@@ -2972,8 +2973,8 @@
       "abbreviation": "sC",
       "modifiedOn": "2026-06-25T13:42:10.167",
       "publishedOn": "2020-03-27",
-      "products": [],
-      "setCode": "SC"
+      "setCode": "SC",
+      "products": []
     },
     "23856": {
       "name": "sp1: Zacian + Zamazenta Box",
@@ -3203,46 +3204,6 @@
           "releasedOn": "2017-01-27",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/576921_200w.jpg",
           "url": "https://www.tcgplayer.com/product/576921/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-sun-and-moon-booster-box"
-        },
-        {
-          "tcgplayerId": 597805,
-          "name": "Basic Fairy Energy (Mirror Holo)",
-          "kind": "other",
-          "releasedOn": "2017-01-27",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/597805_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/597805/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-fairy-energy-mirror-holo"
-        },
-        {
-          "tcgplayerId": 597806,
-          "name": "Basic Fire Energy (Mirror Holo)",
-          "kind": "other",
-          "releasedOn": "2017-01-27",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/597806_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/597806/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-fire-energy-mirror-holo"
-        },
-        {
-          "tcgplayerId": 597807,
-          "name": "Basic Grass Energy (Mirror Holo)",
-          "kind": "other",
-          "releasedOn": "2017-01-27",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/597807_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/597807/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-grass-energy-mirror-holo"
-        },
-        {
-          "tcgplayerId": 597808,
-          "name": "Basic Metal Energy (Mirror Holo)",
-          "kind": "other",
-          "releasedOn": "2017-01-27",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/597808_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/597808/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-metal-energy-mirror-holo"
-        },
-        {
-          "tcgplayerId": 597809,
-          "name": "Basic Psychic Energy (Mirror Holo)",
-          "kind": "other",
-          "releasedOn": "2017-01-27",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/597809_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/597809/pokemon-japan-sm1plus-enhanced-expansion-pack-sun-and-moon-basic-psychic-energy-mirror-holo"
         }
       ]
     },
@@ -3321,8 +3282,8 @@
       "abbreviation": "BW2",
       "modifiedOn": "2024-12-10T17:06:43.363",
       "publishedOn": "2011-07-15",
-      "products": [],
-      "setCode": "BW2"
+      "setCode": "BW2",
+      "products": []
     },
     "23896": {
       "name": "BW3: Psycho Drive",
@@ -3343,8 +3304,8 @@
       "abbreviation": "BW4",
       "modifiedOn": "2024-12-11T13:11:17.393",
       "publishedOn": "2011-12-16",
-      "products": [],
-      "setCode": "BW4"
+      "setCode": "BW4",
+      "products": []
     },
     "23899": {
       "name": "BW5: Dragon Blast",
@@ -3379,8 +3340,8 @@
       "abbreviation": "BW7",
       "modifiedOn": "2024-12-11T21:22:34.803",
       "publishedOn": "2012-09-14",
-      "products": [],
-      "setCode": "BW7"
+      "setCode": "BW7",
+      "products": []
     },
     "23904": {
       "name": "BW8: Spiral Force",
@@ -3401,8 +3362,8 @@
       "abbreviation": "BW9",
       "modifiedOn": "2024-12-12T00:28:11.247",
       "publishedOn": "2013-03-15",
-      "products": [],
-      "setCode": "BW9"
+      "setCode": "BW9",
+      "products": []
     },
     "23908": {
       "name": "XY-P: XY Promos",
@@ -5420,14 +5381,6 @@
           "releasedOn": "2025-08-01",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/647500_200w.jpg",
           "url": "https://www.tcgplayer.com/product/647500/pokemon-japan-m1l-mega-brave-mega-brave-booster-box"
-        },
-        {
-          "tcgplayerId": 648589,
-          "name": "Premium Trainer Box MEGA Brave & Symphonia",
-          "kind": "collection",
-          "releasedOn": "2025-08-01",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/648589_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/648589/pokemon-japan-m1l-mega-brave-premium-trainer-box-mega-brave-and-symphonia"
         }
       ]
     },
@@ -5603,6 +5556,7 @@
       "abbreviation": "MBG",
       "modifiedOn": "2026-11-30T21:39:07.32",
       "publishedOn": "2025-09-12",
+      "setCode": "MBG",
       "products": [
         {
           "tcgplayerId": 653844,
@@ -5612,8 +5566,7 @@
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/653844_200w.jpg",
           "url": "https://www.tcgplayer.com/product/653844/pokemon-japan-mbg-mega-starter-set-mega-gengar-ex-starter-set-mega-mega-gengar-ex"
         }
-      ],
-      "setCode": "MBG"
+      ]
     },
     "24445": {
       "name": "MBD: MEGA Starter Set Mega Diancie ex",
@@ -6403,6 +6356,7 @@
       "abbreviation": "mF",
       "modifiedOn": "2026-09-16T21:27:45.963",
       "publishedOn": "2026-09-16",
+      "setCode": "MF",
       "products": [
         {
           "tcgplayerId": 716802,
@@ -6412,8 +6366,7 @@
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/716802_200w.jpg",
           "url": "https://www.tcgplayer.com/product/716802/pokemon-japan-mf-30th-celebration-premium-deck-set-espeon-and-umbreon-30th-celebration-premium-deck-set-espeon-and-umbreon"
         }
-      ],
-      "setCode": "MF"
+      ]
     },
     "24862": {
       "name": "LEGEND Era Unnumbered Energies",

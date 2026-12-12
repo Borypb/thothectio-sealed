@@ -38,8 +38,15 @@ jobs:
             git commit -m "Coffrets des autres licences : mise à jour $(date -u +%F)"
             for essai in 1 2 3; do
               git fetch --depth=50 origin main
-              if git rebase -X theirs origin/main && git push origin HEAD:main; then
-                exit 0
+              if git rebase -X theirs origin/main; then
+                # codes-barres refaits sur l'état fusionné : l'autre robot (coffrets Pokémon / autres licences)
+                # a pu publier pendant ce temps, et barcodes.json réunit les deux
+                node scripts/barcodes.mjs
+                git add barcodes.json index.json
+                git diff --cached --quiet || git commit --amend --no-edit
+                if git push origin HEAD:main; then
+                  exit 0
+                fi
               fi
               git rebase --abort 2>/dev/null || true
               sleep 15

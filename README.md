@@ -85,7 +85,9 @@ Une GitHub Action (`.github/workflows/update.yml`) tourne chaque nuit, et à la 
    Pokémon différents, ETB à deux visuels…) : l'app propose alors de choisir. Les cartons de distribution (`case`), que
    TCGplayer marque souvent du code de la boîte, ne sont pas publiés. Sortie : `barcodes.json`
    (`{ version, updatedAt, count, codes: { "0196214112551": [{ "id": "pkm-en-tcp606881", "game": "pokemon", "lang": "en" }] } }`),
-   entrée `barcodes` dans `index.json` ; la version ne change que si les codes changent.
+   entrée `barcodes` dans `index.json`. La version est une empreinte des codes (mêmes codes, même version) : les deux
+   robots qui publient le fichier (`update.yml`, `sealed-licences.yml`) le refont sur l'état fusionné juste avant de
+   publier, si bien qu'il réunit toujours les codes de toutes les licences.
 
    Ajouter un code à la main (produit français, japonais… que TCGplayer ne connaît pas) : dans `curated/barcodes.json`,
    `{ "codes": { "<code lu sous les barres>": "<id du produit>" } }` (ou une liste d'identifiants). Le robot signale un

@@ -4,7 +4,9 @@
 // Un même code peut désigner plusieurs produits : Pokémon réutilise souvent un code pour toute une vague
 // (pokébox de Pokémon différents, ETB à deux visuels…) ; l'app propose alors de choisir.
 // Sortie : barcodes.json ({ version, updatedAt, count, codes: { <code>: [{ id, game, lang }] } }), entrée dans index.json.
-// La version n'est incrémentée que si les codes changent.
+// La version est une empreinte des codes (un nombre) : mêmes codes, même version, quel que soit le robot qui l'écrit
+// (deux robots publient ce fichier ; l'app ne compare que l'égalité des versions).
+import { createHash } from "node:crypto";
 import { gtin, readJson, writeJson } from "./lib.mjs";
 
 export async function barcodes() {
@@ -51,7 +53,7 @@ export async function barcodes() {
   const sorted = Object.fromEntries([...codes.entries()].sort(([a], [b]) => a.localeCompare(b)));
   const previous = await readJson("barcodes.json", null);
   const same = previous && JSON.stringify(previous.codes) === JSON.stringify(sorted);
-  const version = same ? previous.version : (previous?.version ?? 0) + 1;
+  const version = parseInt(createHash("sha1").update(JSON.stringify(sorted)).digest("hex").slice(0, 8), 16);
   const count = codes.size;
   if (!same) {
     await writeJson("barcodes.json", { version, updatedAt: new Date().toISOString().slice(0, 10), count, codes: sorted });

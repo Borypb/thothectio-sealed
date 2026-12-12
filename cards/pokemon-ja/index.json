@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "sets": [
     {
       "code": "M7",
@@ -11,6 +11,15 @@
       "version": "2eb4e645468b"
     },
     {
+      "code": "MG",
+      "name": "スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー",
+      "official": 38,
+      "releasedAt": "2026-11-13",
+      "count": 38,
+      "file": "cards/pokemon-ja/MG.json",
+      "version": "8bc4c328ff5d"
+    },
+    {
       "code": "M6a",
       "name": "30th CELEBRATION",
       "official": 103,
@@ -18,6 +27,24 @@
       "count": 165,
       "file": "cards/pokemon-ja/M6a.json",
       "version": "f5a85f3ad7a4"
+    },
+    {
+      "code": "MEM",
+      "name": "ex ニャオハ＆マスカーニャex",
+      "official": 17,
+      "releasedAt": "2026-07-31",
+      "count": 18,
+      "file": "cards/pokemon-ja/MEM.json",
+      "version": "acd8cbda86ad"
+    },
+    {
+      "code": "MEZ",
+      "name": "ex ゾロア＆ゾロアークex",
+      "official": 19,
+      "releasedAt": "2026-07-31",
+      "count": 20,
+      "file": "cards/pokemon-ja/MEZ.json",
+      "version": "11f28a62efc5"
     },
     {
       "code": "M6",
@@ -74,6 +101,24 @@
       "version": "f107c6b37ea3"
     },
     {
+      "code": "MBD",
+      "name": "MEGA メガディアンシーex",
+      "official": 21,
+      "releasedAt": "2025-09-05",
+      "count": 22,
+      "file": "cards/pokemon-ja/MBD.json",
+      "version": "4b389fd3d8c4"
+    },
+    {
+      "code": "MA",
+      "name": "プレミアムトレーナーボックスMEGA",
+      "official": 43,
+      "releasedAt": "2025-08-01",
+      "count": 43,
+      "file": "cards/pokemon-ja/MA.json",
+      "version": "3de208462ac8"
+    },
+    {
       "code": "SV10",
       "name": "ロケット団の栄光",
       "official": 98,
@@ -81,6 +126,42 @@
       "count": 132,
       "file": "cards/pokemon-ja/SV10.json",
       "version": "aad7b9e20619"
+    },
+    {
+      "code": "SVOD",
+      "name": "ex ダイゴのダンバル＆メタグロスex",
+      "official": 18,
+      "releasedAt": "2025-02-21",
+      "count": 19,
+      "file": "cards/pokemon-ja/SVOD.json",
+      "version": "eda4a93b8a40"
+    },
+    {
+      "code": "SVOM",
+      "name": "ex マリィのモルペコ＆オーロンゲex",
+      "official": 19,
+      "releasedAt": "2025-02-21",
+      "count": 20,
+      "file": "cards/pokemon-ja/SVOM.json",
+      "version": "6e762348f964"
+    },
+    {
+      "code": "SVN",
+      "name": "デッキビルドBOXバトルパートナーズ",
+      "official": 45,
+      "releasedAt": "2025-01-24",
+      "count": 45,
+      "file": "cards/pokemon-ja/SVN.json",
+      "version": "8f0bf4451db8"
+    },
+    {
+      "code": "SVM",
+      "name": "スタートデッキGenerations ピカチュウex・カビゴンex",
+      "official": 175,
+      "releasedAt": "2024-11-22",
+      "count": 175,
+      "file": "cards/pokemon-ja/SVM.json",
+      "version": "1cbf7179bf9a"
     },
     {
       "code": "SV8",
@@ -92,6 +173,42 @@
       "version": "33272cb2f641"
     },
     {
+      "code": "SVJP",
+      "name": "バトルマスターデッキパオジアンex",
+      "official": 19,
+      "releasedAt": "2024-05-17",
+      "count": 19,
+      "file": "cards/pokemon-ja/SVJP.json",
+      "version": "8057d45d4c1f"
+    },
+    {
+      "code": "SVJL",
+      "name": "バトルマスターデッキテラスタルリザードンex",
+      "official": 21,
+      "releasedAt": "2024-05-17",
+      "count": 21,
+      "file": "cards/pokemon-ja/SVJL.json",
+      "version": "896f71e99a48"
+    },
+    {
+      "code": "SVI",
+      "name": "バトルアカデミー",
+      "official": 66,
+      "releasedAt": "2024-03-08",
+      "count": 94,
+      "file": "cards/pokemon-ja/SVI.json",
+      "version": "425e7593d4dc"
+    },
+    {
+      "code": "SVG",
+      "name": "スペシャルデッキセットex フシギバナ・リザードン・カメックス",
+      "official": 49,
+      "releasedAt": "2023-11-10",
+      "count": 52,
+      "file": "cards/pokemon-ja/SVG.json",
+      "version": "6f0209c735ea"
+    },
+    {
       "code": "S12a",
       "name": "VSTARユニバース",
       "official": 172,
@@ -99,6 +216,15 @@
       "count": 351,
       "file": "cards/pokemon-ja/S12a.json",
       "version": "1fa873c56610"
+    },
+    {
+      "code": "SO",
+      "name": "スペシャルデッキセット リザードンVSTAR vs レックウザVMAX",
+      "official": 30,
+      "releasedAt": "2022-11-04",
+      "count": 30,
+      "file": "cards/pokemon-ja/SO.json",
+      "version": "cda653d85a9e"
     },
     {
       "code": "S11a",
@@ -155,6 +281,15 @@
       "version": "7748339e3c68"
     },
     {
+      "code": "SP4",
+      "name": "VMAXスペシャルセット イーブイヒーローズ",
+      "official": 4,
+      "releasedAt": "2021-05-28",
+      "count": 4,
+      "file": "cards/pokemon-ja/SP4.json",
+      "version": "7a1a96195ddc"
+    },
+    {
       "code": "S6a",
       "name": "イーブイヒーローズ",
       "official": 69,
@@ -162,6 +297,33 @@
       "count": 101,
       "file": "cards/pokemon-ja/S6a.json",
       "version": "f098780f8a8c"
+    },
+    {
+      "code": "SGI",
+      "name": "ハイクラスデッキインテレオンVMAX",
+      "official": 22,
+      "releasedAt": "2021-05-28",
+      "count": 23,
+      "file": "cards/pokemon-ja/SGI.json",
+      "version": "1e8fceb1c683"
+    },
+    {
+      "code": "SGG",
+      "name": "ハイクラスデッキゲンガーVMAX",
+      "official": 19,
+      "releasedAt": "2021-05-28",
+      "count": 20,
+      "file": "cards/pokemon-ja/SGG.json",
+      "version": "22ab677b9243"
+    },
+    {
+      "code": "SP3",
+      "name": "ジャンボパックセット 白銀のランス＆漆黒のガイスト",
+      "official": 6,
+      "releasedAt": "2021-04-23",
+      "count": 6,
+      "file": "cards/pokemon-ja/SP3.json",
+      "version": "84cd4058925f"
     },
     {
       "code": "S5a",
@@ -173,6 +335,24 @@
       "version": "92dd073ed4a6"
     },
     {
+      "code": "SEF",
+      "name": "VMAX フシギバナ",
+      "official": 21,
+      "releasedAt": "2020-12-04",
+      "count": 21,
+      "file": "cards/pokemon-ja/SEF.json",
+      "version": "9aed9994ea65"
+    },
+    {
+      "code": "SEK",
+      "name": "VMAX カメックス",
+      "official": 20,
+      "releasedAt": "2020-12-04",
+      "count": 20,
+      "file": "cards/pokemon-ja/SEK.json",
+      "version": "66c2061e9445"
+    },
+    {
       "code": "S4a",
       "name": "シャイニースターV",
       "official": 190,
@@ -180,6 +360,15 @@
       "count": 330,
       "file": "cards/pokemon-ja/S4a.json",
       "version": "f494d036314c"
+    },
+    {
+      "code": "SP2",
+      "name": "VMAXスペシャルセット",
+      "official": 4,
+      "releasedAt": "2020-10-23",
+      "count": 4,
+      "file": "cards/pokemon-ja/SP2.json",
+      "version": "b8c46c675501"
     },
     {
       "code": "S4",
@@ -200,6 +389,15 @@
       "version": "cd434765889f"
     },
     {
+      "code": "SD",
+      "name": "Vスタートデッキ無色 イーブイ",
+      "official": 127,
+      "releasedAt": "2020-07-10",
+      "count": 127,
+      "file": "cards/pokemon-ja/SD.json",
+      "version": "bc78b6a64d1c"
+    },
+    {
       "code": "S3",
       "name": "ムゲンゾーン",
       "official": 100,
@@ -216,6 +414,15 @@
       "count": 86,
       "file": "cards/pokemon-ja/S2a.json",
       "version": "a8f3b88f52a2"
+    },
+    {
+      "code": "SCS",
+      "name": "VMAX リザードン",
+      "official": 21,
+      "releasedAt": "2020-03-27",
+      "count": 41,
+      "file": "cards/pokemon-ja/SCS.json",
+      "version": "46e07c46d89d"
     },
     {
       "code": "S2",
@@ -236,6 +443,42 @@
       "version": "7bb1f8b1f685"
     },
     {
+      "code": "SP1",
+      "name": "ザシアン＋ザマゼンタBOX",
+      "official": 7,
+      "releasedAt": "2019-12-27",
+      "count": 7,
+      "file": "cards/pokemon-ja/SP1.json",
+      "version": "b13d36cc3972"
+    },
+    {
+      "code": "SB",
+      "name": "プレミアムトレーナーボックス ソード＆シールド",
+      "official": 24,
+      "releasedAt": "2019-12-06",
+      "count": 24,
+      "file": "cards/pokemon-ja/SB.json",
+      "version": "7a466cfc838b"
+    },
+    {
+      "code": "SA",
+      "name": "V 雷",
+      "official": 23,
+      "releasedAt": "2019-11-29",
+      "count": 117,
+      "file": "cards/pokemon-ja/SA.json",
+      "version": "e1be06e4203b"
+    },
+    {
+      "code": "BW",
+      "name": "エクストラレギュレーションBOX",
+      "official": 48,
+      "releasedAt": "2019-10-04",
+      "count": 51,
+      "file": "cards/pokemon-ja/BW.json",
+      "version": "d480328562c3"
+    },
+    {
       "code": "SM12a",
       "name": "TAG TEAM GX タッグオールスターズ",
       "official": 173,
@@ -245,6 +488,15 @@
       "version": "d9b9dcdaacdf"
     },
     {
+      "code": "SMM",
+      "name": "TAG TEAM GX ブラッキー&ダークライGX",
+      "official": 31,
+      "releasedAt": "2019-05-31",
+      "count": 31,
+      "file": "cards/pokemon-ja/SMM.json",
+      "version": "4c908d6896f4"
+    },
+    {
       "code": "SM10a",
       "name": "ジージーエンド",
       "official": 54,
@@ -252,6 +504,1095 @@
       "count": 69,
       "file": "cards/pokemon-ja/SM10a.json",
       "version": "d8002bea3c31"
+    },
+    {
+      "code": "SML",
+      "name": "ファミリーポケモンカードゲーム",
+      "official": 51,
+      "releasedAt": "2019-03-15",
+      "count": 63,
+      "file": "cards/pokemon-ja/SML.json",
+      "version": "ac1bb126da85"
+    },
+    {
+      "code": "SMN",
+      "name": "デッキビルドBOXTAG TEAM GX",
+      "official": 29,
+      "releasedAt": "2019-03-01",
+      "count": 29,
+      "file": "cards/pokemon-ja/SMN.json",
+      "version": "35f32a8b35af"
+    },
+    {
+      "code": "SMK",
+      "name": "トレーナーバトルデッキ：ニビシティジムのタケシ",
+      "official": 31,
+      "releasedAt": "2019-01-25",
+      "count": 31,
+      "file": "cards/pokemon-ja/SMK.json",
+      "version": "d57c2a145911"
+    },
+    {
+      "code": "SMJ",
+      "name": "プレミアムトレーナーボックス TAG TEAM GX",
+      "official": 35,
+      "releasedAt": "2018-12-07",
+      "count": 35,
+      "file": "cards/pokemon-ja/SMJ.json",
+      "version": "83e5337430ee"
+    },
+    {
+      "code": "SMI",
+      "name": "炎のブースターGX",
+      "official": 38,
+      "releasedAt": "2018-11-23",
+      "count": 38,
+      "file": "cards/pokemon-ja/SMI.json",
+      "version": "0ff968739653"
+    },
+    {
+      "code": "SMH",
+      "name": "ポケモンカードゲーム サン&ムーン GXスタートデッキフェアリーゼルネアス",
+      "official": 131,
+      "releasedAt": "2018-07-13",
+      "count": 131,
+      "file": "cards/pokemon-ja/SMH.json",
+      "version": "75090b9c0039"
+    },
+    {
+      "code": "SMG",
+      "name": "ポケモンカードゲーム サン&ムーン デッキビルドBOXウルトラムーン",
+      "official": 41,
+      "releasedAt": "2018-02-16",
+      "count": 41,
+      "file": "cards/pokemon-ja/SMG.json",
+      "version": "ed014bca6bf6"
+    },
+    {
+      "code": "SMF",
+      "name": "ポケモンカードゲーム サン&ムーン プレミアムトレーナーボックス ウルトラサン・ウルトラムーン",
+      "official": 20,
+      "releasedAt": "2017-12-08",
+      "count": 20,
+      "file": "cards/pokemon-ja/SMF.json",
+      "version": "c9e2fa3fa08d"
+    },
+    {
+      "code": "SME",
+      "name": "ポケモンカードゲーム サン＆ムーン スターターセット伝説ソルガレオGX ルナアーラGX",
+      "official": 21,
+      "releasedAt": "2017-11-10",
+      "count": 21,
+      "file": "cards/pokemon-ja/SME.json",
+      "version": "550d4e1609f0"
+    },
+    {
+      "code": "XY",
+      "name": "THE BEST OF XY",
+      "official": 171,
+      "releasedAt": "2017-04-21",
+      "count": 403,
+      "file": "cards/pokemon-ja/XY.json",
+      "version": "16b9ea024a0b"
+    },
+    {
+      "code": "SMD",
+      "name": "ポケモンカードゲーム サン＆ムーン 30枚デッキ対戦セットサトシVSロケット団",
+      "official": 26,
+      "releasedAt": "2017-04-21",
+      "count": 28,
+      "file": "cards/pokemon-ja/SMD.json",
+      "version": "f4e697a22e0e"
+    },
+    {
+      "code": "SMC",
+      "name": "ポケモンカードゲーム サン&ムーンスターターセット改造カプ・ブルルGX",
+      "official": 21,
+      "releasedAt": "2017-03-17",
+      "count": 21,
+      "file": "cards/pokemon-ja/SMC.json",
+      "version": "78c015f3b2ba"
+    },
+    {
+      "code": "SM-XY",
+      "name": "プレミアムトレーナーボックス",
+      "official": 18,
+      "releasedAt": "2016-12-09",
+      "count": 12,
+      "file": "cards/pokemon-ja/SM-XY.json",
+      "version": "34fa255e1f36"
+    },
+    {
+      "code": "SMB",
+      "name": "プレミアムトレーナーボックス",
+      "official": 18,
+      "releasedAt": "2016-12-09",
+      "count": 18,
+      "file": "cards/pokemon-ja/SMB.json",
+      "version": "95b0414967ad"
+    },
+    {
+      "code": "XY11-Br",
+      "name": "ポケモンカードゲームXY BREAK 拡張パック冷酷の反逆者",
+      "official": 54,
+      "releasedAt": "2016-06-17",
+      "count": 59,
+      "file": "cards/pokemon-ja/XY11-Br.json",
+      "version": "c055779b38d8"
+    },
+    {
+      "code": "XY11-Bb",
+      "name": "ポケモンカードゲームXY BREAK 拡張パック爆熱の闘士",
+      "official": 54,
+      "releasedAt": "2016-06-17",
+      "count": 59,
+      "file": "cards/pokemon-ja/XY11-Bb.json",
+      "version": "e2cbc2f0c00f"
+    },
+    {
+      "code": "XYG",
+      "name": "ポケモンカードゲームXY BREAK パーフェクトバトルデッキ60ジガルデEX",
+      "official": 19,
+      "releasedAt": "2016-03-18",
+      "count": 19,
+      "file": "cards/pokemon-ja/XYG.json",
+      "version": "03b34745d817"
+    },
+    {
+      "code": "XY10-B",
+      "name": "ポケモンカードゲームXY BREAK 拡張パックめざめる超王",
+      "official": 78,
+      "releasedAt": "2016-03-18",
+      "count": 83,
+      "file": "cards/pokemon-ja/XY10-B.json",
+      "version": "8fe00c3d6f50"
+    },
+    {
+      "code": "20th",
+      "name": "ポケモンカードゲームXY BREAK ポケットモンスターカードゲーム スターターパック",
+      "official": 72,
+      "releasedAt": "2016-02-27",
+      "count": 77,
+      "file": "cards/pokemon-ja/20th.json",
+      "version": "f62a5c882fe6"
+    },
+    {
+      "code": "XY9-B",
+      "name": "ポケモンカードゲームXY BREAK 拡張パック破天の怒り",
+      "official": 80,
+      "releasedAt": "2015-12-11",
+      "count": 85,
+      "file": "cards/pokemon-ja/XY9-B.json",
+      "version": "4f2fa2bd368e"
+    },
+    {
+      "code": "XYF",
+      "name": "ポケモンカードゲームXY BREAK コンボデッキ60ゴルダックBREAK+パルキアEX",
+      "official": 16,
+      "releasedAt": "2015-10-09",
+      "count": 16,
+      "file": "cards/pokemon-ja/XYF.json",
+      "version": "45955eea6aa9"
+    },
+    {
+      "code": "SNPo",
+      "name": "ポケモンカードゲームXY BREAK 進化パックオンバーンBREAK",
+      "official": 10,
+      "releasedAt": "2015-09-26",
+      "count": 9,
+      "file": "cards/pokemon-ja/SNPo.json",
+      "version": "17cb02b55fd4"
+    },
+    {
+      "code": "SNPr",
+      "name": "ポケモンカードゲームXY BREAK 進化パックライチュウBREAK",
+      "official": 10,
+      "releasedAt": "2015-09-26",
+      "count": 9,
+      "file": "cards/pokemon-ja/SNPr.json",
+      "version": "1454db5d99b7"
+    },
+    {
+      "code": "XY8-Br",
+      "name": "ポケモンカードゲームXY BREAK 拡張パック赤い閃光",
+      "official": 59,
+      "releasedAt": "2015-09-26",
+      "count": 65,
+      "file": "cards/pokemon-ja/XY8-Br.json",
+      "version": "aaa6321ad326"
+    },
+    {
+      "code": "XY8-Bb",
+      "name": "ポケモンカードゲームXY BREAK 拡張パック青い衝撃",
+      "official": 59,
+      "releasedAt": "2015-09-26",
+      "count": 65,
+      "file": "cards/pokemon-ja/XY8-Bb.json",
+      "version": "4ec27f21b2ae"
+    },
+    {
+      "code": "MMB-S",
+      "name": "ポケモンカードゲームXY メガマスターデッキビルドBOX スピードスタイル",
+      "official": 49,
+      "releasedAt": "2015-08-07",
+      "count": 49,
+      "file": "cards/pokemon-ja/MMB-S.json",
+      "version": "058b6ab8af5f"
+    },
+    {
+      "code": "MMB-P",
+      "name": "ポケモンカードゲームXY メガマスターデッキビルドBOX パワースタイル",
+      "official": 49,
+      "releasedAt": "2015-08-07",
+      "count": 49,
+      "file": "cards/pokemon-ja/MMB-P.json",
+      "version": "2213a8288302"
+    },
+    {
+      "code": "XYE",
+      "name": "ポケモンカードゲームXY 対戦スタートセット30エンブオーEX VS トゲキッスEX",
+      "official": 22,
+      "releasedAt": "2015-07-18",
+      "count": 28,
+      "file": "cards/pokemon-ja/XYE.json",
+      "version": "e296d89732db"
+    },
+    {
+      "code": "XY7-B",
+      "name": "ポケモンカードゲームXY 拡張パックバンデットリング",
+      "official": 81,
+      "releasedAt": "2015-06-20",
+      "count": 84,
+      "file": "cards/pokemon-ja/XY7-B.json",
+      "version": "9bccb204deb7"
+    },
+    {
+      "code": "XYD",
+      "name": "ポケモンカードゲームXY メガバトルデッキ60 レックウザEX",
+      "official": 18,
+      "releasedAt": "2015-03-14",
+      "count": 18,
+      "file": "cards/pokemon-ja/XYD.json",
+      "version": "4489af481c20"
+    },
+    {
+      "code": "XY6-B",
+      "name": "ポケモンカードゲームXY 拡張パックエメラルドブレイク",
+      "official": 78,
+      "releasedAt": "2015-03-14",
+      "count": 78,
+      "file": "cards/pokemon-ja/XY6-B.json",
+      "version": "db3f7ce77e42"
+    },
+    {
+      "code": "XY5-Bt",
+      "name": "ポケモンカードゲームXY 拡張パックタイダルストーム",
+      "official": 70,
+      "releasedAt": "2014-12-13",
+      "count": 80,
+      "file": "cards/pokemon-ja/XY5-Bt.json",
+      "version": "97986707a444"
+    },
+    {
+      "code": "XY5-Bg",
+      "name": "ポケモンカードゲームXY 拡張パックガイアボルケーノ",
+      "official": 70,
+      "releasedAt": "2014-12-13",
+      "count": 80,
+      "file": "cards/pokemon-ja/XY5-Bg.json",
+      "version": "47673cff283e"
+    },
+    {
+      "code": "XYC",
+      "name": "ポケモンカードゲームXY スーパーレジェンドセット60ゼルネアスEX・イベルタルEX",
+      "official": 23,
+      "releasedAt": "2014-11-14",
+      "count": 23,
+      "file": "cards/pokemon-ja/XYC.json",
+      "version": "ebf85db58630"
+    },
+    {
+      "code": "XYB",
+      "name": "ポケモンカードゲームXY ハイパーメタルチェーンデッキ60ディアルガEX+ギルガルドEX",
+      "official": 18,
+      "releasedAt": "2014-09-13",
+      "count": 19,
+      "file": "cards/pokemon-ja/XYB.json",
+      "version": "a9bac243abfa"
+    },
+    {
+      "code": "Y30",
+      "name": "ポケモンカードゲームXY イベルタルデッキ30",
+      "official": 14,
+      "releasedAt": "2014-01-31",
+      "count": 14,
+      "file": "cards/pokemon-ja/Y30.json",
+      "version": "f5a9007380b8"
+    },
+    {
+      "code": "X30",
+      "name": "ポケモンカードゲームXY ゼルネアスデッキ30",
+      "official": 14,
+      "releasedAt": "2014-01-31",
+      "count": 14,
+      "file": "cards/pokemon-ja/X30.json",
+      "version": "0a7a869a5c1b"
+    },
+    {
+      "code": "XY1-By",
+      "name": "ポケモンカードゲームXY 拡張パックコレクションY",
+      "official": 60,
+      "releasedAt": "2013-12-13",
+      "count": 63,
+      "file": "cards/pokemon-ja/XY1-By.json",
+      "version": "304a2fd3a9a1"
+    },
+    {
+      "code": "XY1-Bx",
+      "name": "ポケモンカードゲームXY 拡張パックコレクションX",
+      "official": 60,
+      "releasedAt": "2013-12-13",
+      "count": 63,
+      "file": "cards/pokemon-ja/XY1-Bx.json",
+      "version": "eca1ff21a143"
+    },
+    {
+      "code": "HXY",
+      "name": "ポケモンカードゲームXY はじめてセット",
+      "official": 39,
+      "releasedAt": "2013-11-08",
+      "count": 45,
+      "file": "cards/pokemon-ja/HXY.json",
+      "version": "6e9238a9c786"
+    },
+    {
+      "code": "BW10-B",
+      "name": "ポケモンカードゲームBW コンセプトパックEXバトルブースト",
+      "official": 93,
+      "releasedAt": "2013-07-13",
+      "count": 93,
+      "file": "cards/pokemon-ja/BW10-B.json",
+      "version": "0fe739090a2b"
+    },
+    {
+      "code": "MG_pcgbw",
+      "name": "ポケモンカードゲームBW 30枚デッキ対戦setミュウツーVSゲノセクト",
+      "official": 16,
+      "releasedAt": "2013-07-13",
+      "count": 32,
+      "file": "cards/pokemon-ja/MG_pcgbw.json",
+      "version": "5113fa2de41f"
+    },
+    {
+      "code": "BW9-B",
+      "name": "ポケモンカードゲームBW 拡張パックメガロキャノン",
+      "official": 76,
+      "releasedAt": "2013-03-15",
+      "count": 76,
+      "file": "cards/pokemon-ja/BW9-B.json",
+      "version": "7af0a1e3da23"
+    },
+    {
+      "code": "KK",
+      "name": "ポケモンカードゲームBW 最強爆流コンボデッキ60 カメックス＋キュレムEX",
+      "official": 18,
+      "releasedAt": "2013-03-15",
+      "count": 18,
+      "file": "cards/pokemon-ja/KK.json",
+      "version": "79b4fced6bbc"
+    },
+    {
+      "code": "BW8-Brn",
+      "name": "ポケモンカードゲームBW 拡張パックライデンナックル",
+      "official": 51,
+      "releasedAt": "2012-12-14",
+      "count": 51,
+      "file": "cards/pokemon-ja/BW8-Brn.json",
+      "version": "e3b9af83a768"
+    },
+    {
+      "code": "BW8-Brf",
+      "name": "ポケモンカードゲームBW 拡張パックラセンフォース",
+      "official": 51,
+      "releasedAt": "2012-12-14",
+      "count": 51,
+      "file": "cards/pokemon-ja/BW8-Brf.json",
+      "version": "c6bda7556084"
+    },
+    {
+      "code": "WAK",
+      "name": "ポケモンカードゲームBW みんなのWAKUWAKUバトル",
+      "official": 47,
+      "releasedAt": "2012-11-16",
+      "count": 64,
+      "file": "cards/pokemon-ja/WAK.json",
+      "version": "9500626ed8c5"
+    },
+    {
+      "code": "PBG",
+      "name": "ポケモンカードゲームBW プラズマ団バトルギフトセット",
+      "official": 16,
+      "releasedAt": "2012-11-16",
+      "count": 16,
+      "file": "cards/pokemon-ja/PBG.json",
+      "version": "fab609580ff5"
+    },
+    {
+      "code": "BKW",
+      "name": "ポケモンカードゲームBW バトル強化デッキ60ホワイトキュレムEX",
+      "official": 18,
+      "releasedAt": "2012-10-19",
+      "count": 18,
+      "file": "cards/pokemon-ja/BKW.json",
+      "version": "40dbd1e2da57"
+    },
+    {
+      "code": "BKB",
+      "name": "ポケモンカードゲームBW バトル強化デッキ60ブラックキュレムEX",
+      "official": 18,
+      "releasedAt": "2012-10-19",
+      "count": 18,
+      "file": "cards/pokemon-ja/BKB.json",
+      "version": "ffeda786d8d5"
+    },
+    {
+      "code": "MDB",
+      "name": "ポケモンカードゲームBW トッププレイヤーが選ぶ100＋40枚 マスターデッキビルドBOX EX",
+      "official": 46,
+      "releasedAt": "2012-09-14",
+      "count": 46,
+      "file": "cards/pokemon-ja/MDB.json",
+      "version": "682243ef3f62"
+    },
+    {
+      "code": "PPD",
+      "name": "ポケモンカードゲームBW プラズマ団パワードデッキ30",
+      "official": 17,
+      "releasedAt": "2012-09-14",
+      "count": 17,
+      "file": "cards/pokemon-ja/PPD.json",
+      "version": "5f7f49d7057c"
+    },
+    {
+      "code": "BW7-B",
+      "name": "ポケモンカードゲームBW 拡張パックプラズマゲイル",
+      "official": 70,
+      "releasedAt": "2012-09-14",
+      "count": 70,
+      "file": "cards/pokemon-ja/BW7-B.json",
+      "version": "63861c88cc3c"
+    },
+    {
+      "code": "BW6-Bc",
+      "name": "ポケモンカードゲームBW 拡張パックコールドフレア",
+      "official": 59,
+      "releasedAt": "2012-07-13",
+      "count": 59,
+      "file": "cards/pokemon-ja/BW6-Bc.json",
+      "version": "ab405f82c33a"
+    },
+    {
+      "code": "BW6-Bf",
+      "name": "ポケモンカードゲームBW 拡張パックフリーズボルト",
+      "official": 59,
+      "releasedAt": "2012-07-13",
+      "count": 59,
+      "file": "cards/pokemon-ja/BW6-Bf.json",
+      "version": "ca531f82730b"
+    },
+    {
+      "code": "HSZm",
+      "name": "ポケモンカードゲームBW はじめてセット 全国図鑑版 （ミジュマルデッキ）",
+      "official": 34,
+      "releasedAt": "2012-04-20",
+      "count": 14,
+      "file": "cards/pokemon-ja/HSZm.json",
+      "version": "51718c3d6321"
+    },
+    {
+      "code": "HSZp",
+      "name": "ポケモンカードゲームBW はじめてセット 全国図鑑版 （ポカブデッキ）",
+      "official": 34,
+      "releasedAt": "2012-04-20",
+      "count": 14,
+      "file": "cards/pokemon-ja/HSZp.json",
+      "version": "30fb6703219b"
+    },
+    {
+      "code": "HSZt",
+      "name": "ポケモンカードゲームBW はじめてセット 全国図鑑版 （ツタージャデッキ）",
+      "official": 34,
+      "releasedAt": "2012-04-20",
+      "count": 14,
+      "file": "cards/pokemon-ja/HSZt.json",
+      "version": "07e5acbcbea1"
+    },
+    {
+      "code": "KLD",
+      "name": "ポケモンカードゲームBW バトル強化デッキ30ケルディオ",
+      "official": 15,
+      "releasedAt": "2012-04-20",
+      "count": 15,
+      "file": "cards/pokemon-ja/KLD.json",
+      "version": "c8266e222839"
+    },
+    {
+      "code": "GBR",
+      "name": "ポケモンカードゲームBW ガブリアスデッキ30",
+      "official": 15,
+      "releasedAt": "2012-03-16",
+      "count": 15,
+      "file": "cards/pokemon-ja/GBR.json",
+      "version": "e252960419cf"
+    },
+    {
+      "code": "SZD",
+      "name": "ポケモンカードゲームBW サザンドラデッキ30",
+      "official": 15,
+      "releasedAt": "2012-03-16",
+      "count": 15,
+      "file": "cards/pokemon-ja/SZD.json",
+      "version": "70e1491d41ce"
+    },
+    {
+      "code": "BW5-Brn",
+      "name": "ポケモンカードゲームBW 拡張パックリューノブレード",
+      "official": 50,
+      "releasedAt": "2012-03-16",
+      "count": 50,
+      "file": "cards/pokemon-ja/BW5-Brn.json",
+      "version": "3f1ffd390342"
+    },
+    {
+      "code": "BW5-Brz",
+      "name": "ポケモンカードゲームBW 拡張パックリューズブラスト",
+      "official": 50,
+      "releasedAt": "2012-03-16",
+      "count": 50,
+      "file": "cards/pokemon-ja/BW5-Brz.json",
+      "version": "7068e014058f"
+    },
+    {
+      "code": "BW4-B",
+      "name": "ポケモンカードゲームBW 拡張パックダークラッシュ",
+      "official": 69,
+      "releasedAt": "2011-12-16",
+      "count": 69,
+      "file": "cards/pokemon-ja/BW4-B.json",
+      "version": "706b9ad4b3b1"
+    },
+    {
+      "code": "BGSv",
+      "name": "ポケモンカードゲームBW バトルギフトセットボルトロスVSトルネロス （ボルトロスデッキ）",
+      "official": 20,
+      "releasedAt": "2011-11-18",
+      "count": 13,
+      "file": "cards/pokemon-ja/BGSv.json",
+      "version": "5038be920d2a"
+    },
+    {
+      "code": "BGSt",
+      "name": "ポケモンカードゲームBW バトルギフトセットボルトロスVSトルネロス （トルネロスデッキ）",
+      "official": 20,
+      "releasedAt": "2011-11-18",
+      "count": 13,
+      "file": "cards/pokemon-ja/BGSt.json",
+      "version": "e472cbe984b3"
+    },
+    {
+      "code": "BKZ",
+      "name": "ポケモンカードゲームBW バトル強化デッキ60ゼクロムEX",
+      "official": 18,
+      "releasedAt": "2011-10-21",
+      "count": 18,
+      "file": "cards/pokemon-ja/BKZ.json",
+      "version": "858cbbde154c"
+    },
+    {
+      "code": "BKR",
+      "name": "ポケモンカードゲームBW バトル強化デッキ60レシラムEX",
+      "official": 18,
+      "releasedAt": "2011-10-21",
+      "count": 18,
+      "file": "cards/pokemon-ja/BKR.json",
+      "version": "bd1b6b3da316"
+    },
+    {
+      "code": "BW3-Bh",
+      "name": "ポケモンカードゲームBW 拡張パックヘイルブリザード",
+      "official": 52,
+      "releasedAt": "2011-09-16",
+      "count": 52,
+      "file": "cards/pokemon-ja/BW3-Bh.json",
+      "version": "ef23140cd0f1"
+    },
+    {
+      "code": "BW3-Bp",
+      "name": "ポケモンカードゲームBW 拡張パックサイコドライブ",
+      "official": 52,
+      "releasedAt": "2011-09-16",
+      "count": 52,
+      "file": "cards/pokemon-ja/BW3-Bp.json",
+      "version": "a62ec02b2f3b"
+    },
+    {
+      "code": "BW2-B",
+      "name": "ポケモンカードゲームBW 拡張パックレッドコレクション",
+      "official": 66,
+      "releasedAt": "2011-07-15",
+      "count": 66,
+      "file": "cards/pokemon-ja/BW2-B.json",
+      "version": "5f31099ab19c"
+    },
+    {
+      "code": "BTV",
+      "name": "ポケモンカードゲームBW バトルテーマデッキビクティニ",
+      "official": 21,
+      "releasedAt": "2011-06-17",
+      "count": 23,
+      "file": "cards/pokemon-ja/BTV.json",
+      "version": "8377ad684060"
+    },
+    {
+      "code": "BKc",
+      "name": "ポケモンカードゲームBW バトル強化デッキ コバルオン",
+      "official": 14,
+      "releasedAt": "2011-03-18",
+      "count": 14,
+      "file": "cards/pokemon-ja/BKc.json",
+      "version": "6b0de669bb54"
+    },
+    {
+      "code": "BKt",
+      "name": "ポケモンカードゲームBW バトル強化デッキ テラキオン",
+      "official": 14,
+      "releasedAt": "2011-03-18",
+      "count": 14,
+      "file": "cards/pokemon-ja/BKt.json",
+      "version": "6b361b4f009a"
+    },
+    {
+      "code": "BKv",
+      "name": "ポケモンカードゲームBW バトル強化デッキ ビリジオン",
+      "official": 14,
+      "releasedAt": "2011-03-18",
+      "count": 14,
+      "file": "cards/pokemon-ja/BKv.json",
+      "version": "bcb4a65d8180"
+    },
+    {
+      "code": "BW1-Bw",
+      "name": "ポケモンカードゲームBW 拡張パックホワイトコレクション",
+      "official": 53,
+      "releasedAt": "2010-12-17",
+      "count": 53,
+      "file": "cards/pokemon-ja/BW1-Bw.json",
+      "version": "44ca3ea564cb"
+    },
+    {
+      "code": "BW1-Bb",
+      "name": "ポケモンカードゲームBW 拡張パックブラックコレクション",
+      "official": 53,
+      "releasedAt": "2010-12-17",
+      "count": 53,
+      "file": "cards/pokemon-ja/BW1-Bb.json",
+      "version": "18b65adfa8d4"
+    },
+    {
+      "code": "HSm",
+      "name": "ポケモンカードゲームBW はじめてセット （ミジュマルデッキ）",
+      "official": 37,
+      "releasedAt": "2010-10-29",
+      "count": 17,
+      "file": "cards/pokemon-ja/HSm.json",
+      "version": "e54d33413c3d"
+    },
+    {
+      "code": "HSp",
+      "name": "ポケモンカードゲームBW はじめてセット （ポカブデッキ）",
+      "official": 37,
+      "releasedAt": "2010-10-29",
+      "count": 17,
+      "file": "cards/pokemon-ja/HSp.json",
+      "version": "e65259aee691"
+    },
+    {
+      "code": "HSt",
+      "name": "ポケモンカードゲームBW はじめてセット （ツタージャデッキ）",
+      "official": 37,
+      "releasedAt": "2010-10-29",
+      "count": 17,
+      "file": "cards/pokemon-ja/HSt.json",
+      "version": "abd7e2cd1ff3"
+    },
+    {
+      "code": "CS1m",
+      "name": "ポケモンカードゲームBW コレクションシート 旅立ちの仲間 ミジュマル",
+      "official": 9,
+      "releasedAt": "2010-09-18",
+      "count": 3,
+      "file": "cards/pokemon-ja/CS1m.json",
+      "version": "7b65c5f97078"
+    },
+    {
+      "code": "CS1p",
+      "name": "ポケモンカードゲームBW コレクションシート 旅立ちの仲間 ポカブ",
+      "official": 9,
+      "releasedAt": "2010-09-18",
+      "count": 3,
+      "file": "cards/pokemon-ja/CS1p.json",
+      "version": "8187c905ff95"
+    },
+    {
+      "code": "CS1t",
+      "name": "ポケモンカードゲームBW コレクションシート 旅立ちの仲間 ツタージャ",
+      "official": 9,
+      "releasedAt": "2010-09-18",
+      "count": 3,
+      "file": "cards/pokemon-ja/CS1t.json",
+      "version": "34d7b20c3e92"
+    },
+    {
+      "code": "L3-B",
+      "name": "ポケモンカードゲームLEGEND 拡張パック頂上大激突",
+      "official": 80,
+      "releasedAt": "2010-07-08",
+      "count": 74,
+      "file": "cards/pokemon-ja/L3-B.json",
+      "version": "d9a73ed50f3c"
+    },
+    {
+      "code": "L2-B",
+      "name": "ポケモンカードゲームLEGEND 拡張パックよみがえる伝説",
+      "official": 80,
+      "releasedAt": "2010-02-11",
+      "count": 74,
+      "file": "cards/pokemon-ja/L2-B.json",
+      "version": "14ab16b9f1dc"
+    },
+    {
+      "code": "L2-Sh",
+      "name": "ポケモンカードゲームLEGEND 構築スタンダードデッキハガネール鋼",
+      "official": 19,
+      "releasedAt": "2010-02-11",
+      "count": 20,
+      "file": "cards/pokemon-ja/L2-Sh.json",
+      "version": "86ba28a55c02"
+    },
+    {
+      "code": "L2-Sb",
+      "name": "ポケモンカードゲームLEGEND 構築スタンダードデッキバンギラス悪",
+      "official": 19,
+      "releasedAt": "2010-02-11",
+      "count": 20,
+      "file": "cards/pokemon-ja/L2-Sb.json",
+      "version": "5cbbf1a98fc4"
+    },
+    {
+      "code": "Br",
+      "name": "ポケモンカードゲーム バトルスタートデッキ ライチュウ",
+      "official": 11,
+      "releasedAt": "2009-11-20",
+      "count": 12,
+      "file": "cards/pokemon-ja/Br.json",
+      "version": "8b7a8adac1d5"
+    },
+    {
+      "code": "Bk",
+      "name": "ポケモンカードゲーム バトルスタートデッキ カメックス",
+      "official": 10,
+      "releasedAt": "2009-11-20",
+      "count": 15,
+      "file": "cards/pokemon-ja/Bk.json",
+      "version": "773295d4ec95"
+    },
+    {
+      "code": "Bb",
+      "name": "ポケモンカードゲーム バトルスタートデッキ ブーバーン",
+      "official": 9,
+      "releasedAt": "2009-11-20",
+      "count": 10,
+      "file": "cards/pokemon-ja/Bb.json",
+      "version": "9228175c14be"
+    },
+    {
+      "code": "Bd",
+      "name": "ポケモンカードゲーム バトルスタートデッキ ドダイトス",
+      "official": 10,
+      "releasedAt": "2009-11-20",
+      "count": 11,
+      "file": "cards/pokemon-ja/Bd.json",
+      "version": "24bf99de1be6"
+    },
+    {
+      "code": "Em",
+      "name": "ポケモンカードゲーム エキスパートデッキ リーフィアVSメタグロス ＋Online（メタグロスデッキ）",
+      "official": 14,
+      "releasedAt": "2009-11-20",
+      "count": 15,
+      "file": "cards/pokemon-ja/Em.json",
+      "version": "56f9fb2266d8"
+    },
+    {
+      "code": "El",
+      "name": "ポケモンカードゲーム エキスパートデッキ リーフィアVSメタグロス ＋Online（リーフィアデッキ）",
+      "official": 15,
+      "releasedAt": "2009-11-20",
+      "count": 16,
+      "file": "cards/pokemon-ja/El.json",
+      "version": "0be49374e536"
+    },
+    {
+      "code": "L1-Bss",
+      "name": "ポケモンカードゲームLEGEND 拡張パックソウルシルバーコレクション",
+      "official": 70,
+      "releasedAt": "2009-10-09",
+      "count": 68,
+      "file": "cards/pokemon-ja/L1-Bss.json",
+      "version": "cb3a3460b17a"
+    },
+    {
+      "code": "L1-Bhg",
+      "name": "ポケモンカードゲームLEGEND 拡張パックハートゴールドコレクション",
+      "official": 70,
+      "releasedAt": "2009-10-09",
+      "count": 68,
+      "file": "cards/pokemon-ja/L1-Bhg.json",
+      "version": "089bef614141"
+    },
+    {
+      "code": "DPt-MRP09",
+      "name": "映画公開記念ランダムパック2009",
+      "official": 22,
+      "releasedAt": "2009-07-18",
+      "count": 22,
+      "file": "cards/pokemon-ja/DPt-MRP09.json",
+      "version": "9475e7e799d3"
+    },
+    {
+      "code": "Ran",
+      "name": "乱戦！ポケモンスクランブル×ポケモンカードゲーム",
+      "official": 16,
+      "releasedAt": "2009-07-10",
+      "count": 19,
+      "file": "cards/pokemon-ja/Ran.json",
+      "version": "eaae649a1cfa"
+    },
+    {
+      "code": "DPt4-B",
+      "name": "ポケモンカードゲームDPt 拡張パックアルセウス光臨",
+      "official": 90,
+      "releasedAt": "2009-07-08",
+      "count": 90,
+      "file": "cards/pokemon-ja/DPt4-B.json",
+      "version": "1c4f47902885"
+    },
+    {
+      "code": "DPt4-Slp",
+      "name": "ポケモンカードゲームDPt 構築スタンダードデッキアルセウスLV.X雷＆超",
+      "official": 17,
+      "releasedAt": "2009-07-08",
+      "count": 17,
+      "file": "cards/pokemon-ja/DPt4-Slp.json",
+      "version": "905f09093469"
+    },
+    {
+      "code": "DPt4-Sgf",
+      "name": "ポケモンカードゲームDPt 構築スタンダードデッキアルセウスLV.X草＆炎",
+      "official": 17,
+      "releasedAt": "2009-07-08",
+      "count": 17,
+      "file": "cards/pokemon-ja/DPt4-Sgf.json",
+      "version": "13062655f336"
+    },
+    {
+      "code": "CPm",
+      "name": "ポケモンカードゲーム コレクションパック ミュウツーLV.X",
+      "official": 12,
+      "releasedAt": "2009-04-18",
+      "count": 12,
+      "file": "cards/pokemon-ja/CPm.json",
+      "version": "61542be600af"
+    },
+    {
+      "code": "CPs",
+      "name": "ポケモンカードゲーム コレクションパック シェイミLV.X",
+      "official": 12,
+      "releasedAt": "2009-04-18",
+      "count": 12,
+      "file": "cards/pokemon-ja/CPs.json",
+      "version": "aaebe5f9a01c"
+    },
+    {
+      "code": "CPr",
+      "name": "ポケモンカードゲーム コレクションパック レジギガスLV.X",
+      "official": 12,
+      "releasedAt": "2009-04-18",
+      "count": 12,
+      "file": "cards/pokemon-ja/CPr.json",
+      "version": "c03e355c5578"
+    },
+    {
+      "code": "DPt3-B",
+      "name": "ポケモンカードゲームDPt 拡張パックフロンティアの鼓動",
+      "official": 100,
+      "releasedAt": "2009-03-06",
+      "count": 100,
+      "file": "cards/pokemon-ja/DPt3-B.json",
+      "version": "b90df111b6a6"
+    },
+    {
+      "code": "DPt3-Sl",
+      "name": "ポケモンカードゲームDPt 対戦スターターパックSPガブリアスVSリザードン（リザードンデッキ）",
+      "official": 16,
+      "releasedAt": "2009-03-06",
+      "count": 16,
+      "file": "cards/pokemon-ja/DPt3-Sl.json",
+      "version": "6f700c0e17b0"
+    },
+    {
+      "code": "DPt3-Sg",
+      "name": "ポケモンカードゲームDPt 対戦スターターパックSPガブリアスVSリザードン（ガブリアスデッキ）",
+      "official": 16,
+      "releasedAt": "2009-03-06",
+      "count": 16,
+      "file": "cards/pokemon-ja/DPt3-Sg.json",
+      "version": "739e844f37e0"
+    },
+    {
+      "code": "DPt2-B",
+      "name": "ポケモンカードゲームDPt 拡張パック時の果ての絆",
+      "official": 90,
+      "releasedAt": "2008-12-26",
+      "count": 90,
+      "file": "cards/pokemon-ja/DPt2-B.json",
+      "version": "c7c464f2d41e"
+    },
+    {
+      "code": "DPt2-Se",
+      "name": "ポケモンカードゲームDPt 対戦スターターパックSPゴウカザルVSエルレイド（エルレイドデッキ）",
+      "official": 18,
+      "releasedAt": "2008-12-26",
+      "count": 18,
+      "file": "cards/pokemon-ja/DPt2-Se.json",
+      "version": "a66d1b01b7f6"
+    },
+    {
+      "code": "DPt2-Sg",
+      "name": "ポケモンカードゲームDPt 対戦スターターパックSPゴウカザルVSエルレイド（ゴウカザルデッキ）",
+      "official": 18,
+      "releasedAt": "2008-12-26",
+      "count": 18,
+      "file": "cards/pokemon-ja/DPt2-Sg.json",
+      "version": "aec4be278dda"
+    },
+    {
+      "code": "DPt-GBpi",
+      "name": "ポケモンカードゲームDPtギフトボックス（ピカチュウデッキ）",
+      "official": 15,
+      "releasedAt": "2008-11-20",
+      "count": 16,
+      "file": "cards/pokemon-ja/DPt-GBpi.json",
+      "version": "ea9c9148a36c"
+    },
+    {
+      "code": "DPt-GBpo",
+      "name": "ポケモンカードゲームDPtギフトボックス（ポッチャマデッキ）",
+      "official": 15,
+      "releasedAt": "2008-11-20",
+      "count": 15,
+      "file": "cards/pokemon-ja/DPt-GBpo.json",
+      "version": "3340a7dc5ffd"
+    },
+    {
+      "code": "DPt-GBna",
+      "name": "ポケモンカードゲームDPtギフトボックス（ナエトルデッキ）",
+      "official": 14,
+      "releasedAt": "2008-11-20",
+      "count": 14,
+      "file": "cards/pokemon-ja/DPt-GBna.json",
+      "version": "16bae11421e1"
+    },
+    {
+      "code": "DPt-GBhi",
+      "name": "ポケモンカードゲームDPtギフトボックス（ヒコザルデッキ）",
+      "official": 13,
+      "releasedAt": "2008-11-20",
+      "count": 13,
+      "file": "cards/pokemon-ja/DPt-GBhi.json",
+      "version": "27ccb9a590a5"
+    },
+    {
+      "code": "DPt1-B",
+      "name": "ポケモンカードゲームDPt 拡張パックギンガの覇道",
+      "official": 96,
+      "releasedAt": "2008-10-10",
+      "count": 96,
+      "file": "cards/pokemon-ja/DPt1-B.json",
+      "version": "d077d54464ef"
+    },
+    {
+      "code": "DPt-EPp",
+      "name": "ポケモンカードゲームDPt エントリーパック(パルキアデッキ)",
+      "official": 13,
+      "releasedAt": "2008-10-10",
+      "count": 13,
+      "file": "cards/pokemon-ja/DPt-EPp.json",
+      "version": "158f3c8303be"
+    },
+    {
+      "code": "DPt-EPd",
+      "name": "ポケモンカードゲームDPt エントリーパック(ディアルガデッキ)",
+      "official": 13,
+      "releasedAt": "2008-10-10",
+      "count": 13,
+      "file": "cards/pokemon-ja/DPt-EPd.json",
+      "version": "2563f47383d6"
+    },
+    {
+      "code": "DPt-EPg",
+      "name": "ポケモンカードゲームDPt エントリーパック(ギラティナデッキ)",
+      "official": 13,
+      "releasedAt": "2008-10-10",
+      "count": 13,
+      "file": "cards/pokemon-ja/DPt-EPg.json",
+      "version": "3ec09e9533ec"
+    },
+    {
+      "code": "MPS08",
+      "name": "映画公開記念 プレミアムシート2008",
+      "official": 9,
+      "releasedAt": "2008-07-19",
+      "count": 9,
+      "file": "cards/pokemon-ja/MPS08.json",
+      "version": "88ada0594d4e"
+    },
+    {
+      "code": "DPs-B",
+      "name": "ポケモンカードゲームDP 拡張パック破空の激闘",
+      "official": 92,
+      "releasedAt": "2008-07-10",
+      "count": 92,
+      "file": "cards/pokemon-ja/DPs-B.json",
+      "version": "2d8542327b2d"
+    },
+    {
+      "code": "DPs-S",
+      "name": "ポケモンカードゲームDP 対戦スターターパックギラティナVSディアルガ(ギラティナデッキ)",
+      "official": 14,
+      "releasedAt": "2008-07-10",
+      "count": 28,
+      "file": "cards/pokemon-ja/DPs-S.json",
+      "version": "01f623846b57"
+    },
+    {
+      "code": "WCP",
+      "name": "ポケモンカードゲーム ワールドチャンピオンズパック",
+      "official": 108,
+      "releasedAt": "2007-07-05",
+      "count": 108,
+      "file": "cards/pokemon-ja/WCP.json",
+      "version": "cb96a5d3bf78"
     },
     {
       "code": "XY7",
@@ -270,14 +1611,6 @@
       "version": "49d04db11ff9"
     },
     {
-      "code": "MG",
-      "name": "スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー",
-      "official": 38,
-      "count": 38,
-      "file": "cards/pokemon-ja/MG.json",
-      "version": "8bc4c328ff5d"
-    },
-    {
       "code": "S8a-P",
       "name": "プロモカードパック25th ANNIVERSARY edition",
       "official": 25,
@@ -292,22 +1625,6 @@
       "count": 44,
       "file": "cards/pokemon-ja/MF.json",
       "version": "9a191843b714"
-    },
-    {
-      "code": "MEM",
-      "name": "ex ニャオハ＆マスカーニャex",
-      "official": 17,
-      "count": 18,
-      "file": "cards/pokemon-ja/MEM.json",
-      "version": "acd8cbda86ad"
-    },
-    {
-      "code": "MEZ",
-      "name": "ex ゾロア＆ゾロアークex",
-      "official": 19,
-      "count": 20,
-      "file": "cards/pokemon-ja/MEZ.json",
-      "version": "11f28a62efc5"
     },
     {
       "code": "MEE",
@@ -326,14 +1643,6 @@
       "version": "63854f599558"
     },
     {
-      "code": "MBD",
-      "name": "MEGA メガディアンシーex",
-      "official": 21,
-      "count": 22,
-      "file": "cards/pokemon-ja/MBD.json",
-      "version": "4b389fd3d8c4"
-    },
-    {
       "code": "MBG",
       "name": "MEGA メガゲンガーex",
       "official": 21,
@@ -347,14 +1656,6 @@
       "count": 183,
       "file": "cards/pokemon-ja/M-P.json",
       "version": "d335a667fc7c"
-    },
-    {
-      "code": "MA",
-      "name": "プレミアムトレーナーボックスMEGA",
-      "official": 43,
-      "count": 43,
-      "file": "cards/pokemon-ja/MA.json",
-      "version": "3de208462ac8"
     },
     {
       "code": "M1S",
@@ -389,67 +1690,11 @@
       "version": "d7c740dbce48"
     },
     {
-      "code": "SVOD",
-      "name": "ex ダイゴのダンバル＆メタグロスex",
-      "official": 18,
-      "count": 19,
-      "file": "cards/pokemon-ja/SVOD.json",
-      "version": "eda4a93b8a40"
-    },
-    {
-      "code": "SVOM",
-      "name": "ex マリィのモルペコ＆オーロンゲex",
-      "official": 19,
-      "count": 20,
-      "file": "cards/pokemon-ja/SVOM.json",
-      "version": "6e762348f964"
-    },
-    {
-      "code": "SVN",
-      "name": "デッキビルドBOXバトルパートナーズ",
-      "official": 45,
-      "count": 45,
-      "file": "cards/pokemon-ja/SVN.json",
-      "version": "8f0bf4451db8"
-    },
-    {
-      "code": "SVM",
-      "name": "スタートデッキGenerations ピカチュウex・カビゴンex",
-      "official": 175,
-      "count": 175,
-      "file": "cards/pokemon-ja/SVM.json",
-      "version": "1cbf7179bf9a"
-    },
-    {
-      "code": "SVJP",
-      "name": "バトルマスターデッキパオジアンex",
-      "official": 19,
-      "count": 19,
-      "file": "cards/pokemon-ja/SVJP.json",
-      "version": "8057d45d4c1f"
-    },
-    {
-      "code": "SVJL",
-      "name": "バトルマスターデッキテラスタルリザードンex",
-      "official": 21,
-      "count": 21,
-      "file": "cards/pokemon-ja/SVJL.json",
-      "version": "896f71e99a48"
-    },
-    {
       "code": "XY-P",
       "name": "エネルギーカード付き カードボックス メガミュウツーX・メガミュウツーY",
       "count": 6,
       "file": "cards/pokemon-ja/XY-P.json",
       "version": "19ac703a495f"
-    },
-    {
-      "code": "SVI",
-      "name": "バトルアカデミー",
-      "official": 66,
-      "count": 94,
-      "file": "cards/pokemon-ja/SVI.json",
-      "version": "425e7593d4dc"
     },
     {
       "code": "SVHM",
@@ -474,14 +1719,6 @@
       "count": 100,
       "file": "cards/pokemon-ja/SV5M.json",
       "version": "966d73bb3162"
-    },
-    {
-      "code": "SVG",
-      "name": "スペシャルデッキセットex フシギバナ・リザードン・カメックス",
-      "official": 49,
-      "count": 52,
-      "file": "cards/pokemon-ja/SVG.json",
-      "version": "6f0209c735ea"
     },
     {
       "code": "SVEL",
@@ -577,14 +1814,6 @@
       "count": 272,
       "file": "cards/pokemon-ja/SV-P.json",
       "version": "0f34a4908bc4"
-    },
-    {
-      "code": "SO",
-      "name": "スペシャルデッキセット リザードンVSTAR vs レックウザVMAX",
-      "official": 30,
-      "count": 30,
-      "file": "cards/pokemon-ja/SO.json",
-      "version": "cda653d85a9e"
     },
     {
       "code": "SP6",
@@ -707,38 +1936,6 @@
       "version": "e6937456a98b"
     },
     {
-      "code": "SP4",
-      "name": "VMAXスペシャルセット イーブイヒーローズ",
-      "official": 4,
-      "count": 4,
-      "file": "cards/pokemon-ja/SP4.json",
-      "version": "7a1a96195ddc"
-    },
-    {
-      "code": "SGI",
-      "name": "ハイクラスデッキインテレオンVMAX",
-      "official": 22,
-      "count": 23,
-      "file": "cards/pokemon-ja/SGI.json",
-      "version": "1e8fceb1c683"
-    },
-    {
-      "code": "SGG",
-      "name": "ハイクラスデッキゲンガーVMAX",
-      "official": 19,
-      "count": 20,
-      "file": "cards/pokemon-ja/SGG.json",
-      "version": "22ab677b9243"
-    },
-    {
-      "code": "SP3",
-      "name": "ジャンボパックセット 白銀のランス＆漆黒のガイスト",
-      "official": 6,
-      "count": 6,
-      "file": "cards/pokemon-ja/SP3.json",
-      "version": "84cd4058925f"
-    },
-    {
       "code": "S6K",
       "name": "漆黒のガイスト",
       "official": 70,
@@ -787,62 +1984,6 @@
       "version": "505c1316b030"
     },
     {
-      "code": "SEF",
-      "name": "VMAX フシギバナ",
-      "official": 21,
-      "count": 21,
-      "file": "cards/pokemon-ja/SEF.json",
-      "version": "9aed9994ea65"
-    },
-    {
-      "code": "SEK",
-      "name": "VMAX カメックス",
-      "official": 20,
-      "count": 20,
-      "file": "cards/pokemon-ja/SEK.json",
-      "version": "66c2061e9445"
-    },
-    {
-      "code": "SP2",
-      "name": "VMAXスペシャルセット",
-      "official": 4,
-      "count": 4,
-      "file": "cards/pokemon-ja/SP2.json",
-      "version": "b8c46c675501"
-    },
-    {
-      "code": "SD",
-      "name": "Vスタートデッキ無色 イーブイ",
-      "official": 127,
-      "count": 127,
-      "file": "cards/pokemon-ja/SD.json",
-      "version": "bc78b6a64d1c"
-    },
-    {
-      "code": "SCS",
-      "name": "VMAX リザードン",
-      "official": 21,
-      "count": 41,
-      "file": "cards/pokemon-ja/SCS.json",
-      "version": "46e07c46d89d"
-    },
-    {
-      "code": "SP1",
-      "name": "ザシアン＋ザマゼンタBOX",
-      "official": 7,
-      "count": 7,
-      "file": "cards/pokemon-ja/SP1.json",
-      "version": "b13d36cc3972"
-    },
-    {
-      "code": "SB",
-      "name": "プレミアムトレーナーボックス ソード＆シールド",
-      "official": 24,
-      "count": 24,
-      "file": "cards/pokemon-ja/SB.json",
-      "version": "7a466cfc838b"
-    },
-    {
       "code": "S1H",
       "name": "シールド",
       "official": 60,
@@ -864,22 +2005,6 @@
       "count": 316,
       "file": "cards/pokemon-ja/S-P.json",
       "version": "b799a018b9f4"
-    },
-    {
-      "code": "SA",
-      "name": "V 雷",
-      "official": 23,
-      "count": 117,
-      "file": "cards/pokemon-ja/SA.json",
-      "version": "e1be06e4203b"
-    },
-    {
-      "code": "BW",
-      "name": "エクストラレギュレーションBOX",
-      "official": 48,
-      "count": 51,
-      "file": "cards/pokemon-ja/BW.json",
-      "version": "d480328562c3"
     },
     {
       "code": "SM12",
@@ -904,14 +2029,6 @@
       "count": 80,
       "file": "cards/pokemon-ja/SM11a.json",
       "version": "e723fcd1e039"
-    },
-    {
-      "code": "SMM",
-      "name": "TAG TEAM GX ブラッキー&ダークライGX",
-      "official": 31,
-      "count": 31,
-      "file": "cards/pokemon-ja/SMM.json",
-      "version": "4c908d6896f4"
     },
     {
       "code": "SM11",
@@ -945,30 +2062,6 @@
       "version": "08af5b42b0fe"
     },
     {
-      "code": "SMJ",
-      "name": "プレミアムトレーナーボックス TAG TEAM GX",
-      "official": 35,
-      "count": 35,
-      "file": "cards/pokemon-ja/SMJ.json",
-      "version": "83e5337430ee"
-    },
-    {
-      "code": "SML",
-      "name": "ファミリーポケモンカードゲーム",
-      "official": 51,
-      "count": 63,
-      "file": "cards/pokemon-ja/SML.json",
-      "version": "ac1bb126da85"
-    },
-    {
-      "code": "SMN",
-      "name": "デッキビルドBOXTAG TEAM GX",
-      "official": 29,
-      "count": 29,
-      "file": "cards/pokemon-ja/SMN.json",
-      "version": "35f32a8b35af"
-    },
-    {
       "code": "SM10",
       "name": "ダブルブレイズ",
       "official": 95,
@@ -985,14 +2078,6 @@
       "version": "fbc6ba0fddab"
     },
     {
-      "code": "SMK",
-      "name": "トレーナーバトルデッキ：ニビシティジムのタケシ",
-      "official": 31,
-      "count": 31,
-      "file": "cards/pokemon-ja/SMK.json",
-      "version": "d57c2a145911"
-    },
-    {
       "code": "SM9a",
       "name": "ポケモンカードゲーム サン&ムーン 強化拡張パックナイトユニゾン",
       "official": 55,
@@ -1007,14 +2092,6 @@
       "count": 118,
       "file": "cards/pokemon-ja/SM9.json",
       "version": "43d381a88269"
-    },
-    {
-      "code": "SMI",
-      "name": "炎のブースターGX",
-      "official": 38,
-      "count": 38,
-      "file": "cards/pokemon-ja/SMI.json",
-      "version": "0ff968739653"
     },
     {
       "code": "SM8b",
@@ -1057,14 +2134,6 @@
       "version": "0d0eae8be44d"
     },
     {
-      "code": "SMH",
-      "name": "ポケモンカードゲーム サン&ムーン GXスタートデッキフェアリーゼルネアス",
-      "official": 131,
-      "count": 131,
-      "file": "cards/pokemon-ja/SMH.json",
-      "version": "75090b9c0039"
-    },
-    {
       "code": "SM7",
       "name": "裂空のカリスマ",
       "official": 96,
@@ -1097,28 +2166,12 @@
       "version": "0fb246ad1a93"
     },
     {
-      "code": "SMG",
-      "name": "ポケモンカードゲーム サン&ムーン デッキビルドBOXウルトラムーン",
-      "official": 41,
-      "count": 41,
-      "file": "cards/pokemon-ja/SMG.json",
-      "version": "ed014bca6bf6"
-    },
-    {
       "code": "SM5p",
       "name": "ウルトラフォース",
       "official": 50,
       "count": 56,
       "file": "cards/pokemon-ja/SM5p.json",
       "version": "36a4a286e7a1"
-    },
-    {
-      "code": "SMF",
-      "name": "ポケモンカードゲーム サン&ムーン プレミアムトレーナーボックス ウルトラサン・ウルトラムーン",
-      "official": 20,
-      "count": 20,
-      "file": "cards/pokemon-ja/SMF.json",
-      "version": "c9e2fa3fa08d"
     },
     {
       "code": "SM5M",
@@ -1135,14 +2188,6 @@
       "count": 78,
       "file": "cards/pokemon-ja/SM5S.json",
       "version": "70f92b1c02dd"
-    },
-    {
-      "code": "SME",
-      "name": "ポケモンカードゲーム サン＆ムーン スターターセット伝説ソルガレオGX ルナアーラGX",
-      "official": 21,
-      "count": 21,
-      "file": "cards/pokemon-ja/SME.json",
-      "version": "550d4e1609f0"
     },
     {
       "code": "SM4p",
@@ -1193,22 +2238,6 @@
       "version": "66e27a969c0e"
     },
     {
-      "code": "XY",
-      "name": "THE BEST OF XY",
-      "official": 171,
-      "count": 403,
-      "file": "cards/pokemon-ja/XY.json",
-      "version": "16b9ea024a0b"
-    },
-    {
-      "code": "SMD",
-      "name": "ポケモンカードゲーム サン＆ムーン 30枚デッキ対戦セットサトシVSロケット団",
-      "official": 26,
-      "count": 28,
-      "file": "cards/pokemon-ja/SMD.json",
-      "version": "f4e697a22e0e"
-    },
-    {
       "code": "SM2p",
       "name": "新たなる試練の向こう",
       "official": 49,
@@ -1223,14 +2252,6 @@
       "count": 62,
       "file": "cards/pokemon-ja/SM2L.json",
       "version": "beb62bce7b69"
-    },
-    {
-      "code": "SMC",
-      "name": "ポケモンカードゲーム サン&ムーンスターターセット改造カプ・ブルルGX",
-      "official": 21,
-      "count": 21,
-      "file": "cards/pokemon-ja/SMC.json",
-      "version": "78c015f3b2ba"
     },
     {
       "code": "SM2K",
@@ -1262,22 +2283,6 @@
       "count": 407,
       "file": "cards/pokemon-ja/SMP.json",
       "version": "403832042ef8"
-    },
-    {
-      "code": "SM-XY",
-      "name": "プレミアムトレーナーボックス",
-      "official": 18,
-      "count": 12,
-      "file": "cards/pokemon-ja/SM-XY.json",
-      "version": "34fa255e1f36"
-    },
-    {
-      "code": "SMB",
-      "name": "プレミアムトレーナーボックス",
-      "official": 18,
-      "count": 18,
-      "file": "cards/pokemon-ja/SMB.json",
-      "version": "95b0414967ad"
     },
     {
       "code": "SMA",
@@ -1328,22 +2333,6 @@
       "version": "b0f66ec1c528"
     },
     {
-      "code": "XY11-Br",
-      "name": "ポケモンカードゲームXY BREAK 拡張パック冷酷の反逆者",
-      "official": 54,
-      "count": 59,
-      "file": "cards/pokemon-ja/XY11-Br.json",
-      "version": "c055779b38d8"
-    },
-    {
-      "code": "XY11-Bb",
-      "name": "ポケモンカードゲームXY BREAK 拡張パック爆熱の闘士",
-      "official": 54,
-      "count": 59,
-      "file": "cards/pokemon-ja/XY11-Bb.json",
-      "version": "e2cbc2f0c00f"
-    },
-    {
       "code": "CP4",
       "name": "ポケモンカードゲームXY BREAK プレミアムチャンピオンパックEX×M×BREAK",
       "official": 131,
@@ -1360,108 +2349,12 @@
       "version": "8773b7dc3757"
     },
     {
-      "code": "XYG",
-      "name": "ポケモンカードゲームXY BREAK パーフェクトバトルデッキ60ジガルデEX",
-      "official": 19,
-      "count": 19,
-      "file": "cards/pokemon-ja/XYG.json",
-      "version": "03b34745d817"
-    },
-    {
-      "code": "XY10-B",
-      "name": "ポケモンカードゲームXY BREAK 拡張パックめざめる超王",
-      "official": 78,
-      "count": 83,
-      "file": "cards/pokemon-ja/XY10-B.json",
-      "version": "8fe00c3d6f50"
-    },
-    {
-      "code": "20th",
-      "name": "ポケモンカードゲームXY BREAK ポケットモンスターカードゲーム スターターパック",
-      "official": 72,
-      "count": 77,
-      "file": "cards/pokemon-ja/20th.json",
-      "version": "f62a5c882fe6"
-    },
-    {
       "code": "CP3",
       "name": "ポケモンカードゲームXY BREAK コンセプトパックポケキュンコレクション",
       "official": 32,
       "count": 32,
       "file": "cards/pokemon-ja/CP3.json",
       "version": "c4d79264378e"
-    },
-    {
-      "code": "XY9-B",
-      "name": "ポケモンカードゲームXY BREAK 拡張パック破天の怒り",
-      "official": 80,
-      "count": 85,
-      "file": "cards/pokemon-ja/XY9-B.json",
-      "version": "4f2fa2bd368e"
-    },
-    {
-      "code": "XYF",
-      "name": "ポケモンカードゲームXY BREAK コンボデッキ60ゴルダックBREAK+パルキアEX",
-      "official": 16,
-      "count": 16,
-      "file": "cards/pokemon-ja/XYF.json",
-      "version": "45955eea6aa9"
-    },
-    {
-      "code": "SNPo",
-      "name": "ポケモンカードゲームXY BREAK 進化パックオンバーンBREAK",
-      "official": 10,
-      "count": 9,
-      "file": "cards/pokemon-ja/SNPo.json",
-      "version": "17cb02b55fd4"
-    },
-    {
-      "code": "SNPr",
-      "name": "ポケモンカードゲームXY BREAK 進化パックライチュウBREAK",
-      "official": 10,
-      "count": 9,
-      "file": "cards/pokemon-ja/SNPr.json",
-      "version": "1454db5d99b7"
-    },
-    {
-      "code": "XY8-Br",
-      "name": "ポケモンカードゲームXY BREAK 拡張パック赤い閃光",
-      "official": 59,
-      "count": 65,
-      "file": "cards/pokemon-ja/XY8-Br.json",
-      "version": "aaa6321ad326"
-    },
-    {
-      "code": "XY8-Bb",
-      "name": "ポケモンカードゲームXY BREAK 拡張パック青い衝撃",
-      "official": 59,
-      "count": 65,
-      "file": "cards/pokemon-ja/XY8-Bb.json",
-      "version": "4ec27f21b2ae"
-    },
-    {
-      "code": "MMB-S",
-      "name": "ポケモンカードゲームXY メガマスターデッキビルドBOX スピードスタイル",
-      "official": 49,
-      "count": 49,
-      "file": "cards/pokemon-ja/MMB-S.json",
-      "version": "058b6ab8af5f"
-    },
-    {
-      "code": "MMB-P",
-      "name": "ポケモンカードゲームXY メガマスターデッキビルドBOX パワースタイル",
-      "official": 49,
-      "count": 49,
-      "file": "cards/pokemon-ja/MMB-P.json",
-      "version": "2213a8288302"
-    },
-    {
-      "code": "XYE",
-      "name": "ポケモンカードゲームXY 対戦スタートセット30エンブオーEX VS トゲキッスEX",
-      "official": 22,
-      "count": 28,
-      "file": "cards/pokemon-ja/XYE.json",
-      "version": "e296d89732db"
     },
     {
       "code": "CP2",
@@ -1472,30 +2365,6 @@
       "version": "e66bb6ac303c"
     },
     {
-      "code": "XY7-B",
-      "name": "ポケモンカードゲームXY 拡張パックバンデットリング",
-      "official": 81,
-      "count": 84,
-      "file": "cards/pokemon-ja/XY7-B.json",
-      "version": "9bccb204deb7"
-    },
-    {
-      "code": "XYD",
-      "name": "ポケモンカードゲームXY メガバトルデッキ60 レックウザEX",
-      "official": 18,
-      "count": 18,
-      "file": "cards/pokemon-ja/XYD.json",
-      "version": "4489af481c20"
-    },
-    {
-      "code": "XY6-B",
-      "name": "ポケモンカードゲームXY 拡張パックエメラルドブレイク",
-      "official": 78,
-      "count": 78,
-      "file": "cards/pokemon-ja/XY6-B.json",
-      "version": "db3f7ce77e42"
-    },
-    {
       "code": "CP1",
       "name": "ポケモンカードゲームXY コンセプトパックマグマ団VSアクア団 ダブルクライシス",
       "official": 34,
@@ -1504,44 +2373,12 @@
       "version": "a6040247dfe1"
     },
     {
-      "code": "XY5-Bt",
-      "name": "ポケモンカードゲームXY 拡張パックタイダルストーム",
-      "official": 70,
-      "count": 80,
-      "file": "cards/pokemon-ja/XY5-Bt.json",
-      "version": "97986707a444"
-    },
-    {
-      "code": "XY5-Bg",
-      "name": "ポケモンカードゲームXY 拡張パックガイアボルケーノ",
-      "official": 70,
-      "count": 80,
-      "file": "cards/pokemon-ja/XY5-Bg.json",
-      "version": "47673cff283e"
-    },
-    {
-      "code": "XYC",
-      "name": "ポケモンカードゲームXY スーパーレジェンドセット60ゼルネアスEX・イベルタルEX",
-      "official": 23,
-      "count": 23,
-      "file": "cards/pokemon-ja/XYC.json",
-      "version": "ebf85db58630"
-    },
-    {
       "code": "XY4",
       "name": "ポケモンカードゲームXY 拡張パックファントムゲート",
       "official": 88,
       "count": 97,
       "file": "cards/pokemon-ja/XY4.json",
       "version": "6a3f2e595ee4"
-    },
-    {
-      "code": "XYB",
-      "name": "ポケモンカードゲームXY ハイパーメタルチェーンデッキ60ディアルガEX+ギルガルドEX",
-      "official": 18,
-      "count": 19,
-      "file": "cards/pokemon-ja/XYB.json",
-      "version": "a9bac243abfa"
     },
     {
       "code": "XY3",
@@ -1568,83 +2405,11 @@
       "version": "2a2a90bf7c40"
     },
     {
-      "code": "Y30",
-      "name": "ポケモンカードゲームXY イベルタルデッキ30",
-      "official": 14,
-      "count": 14,
-      "file": "cards/pokemon-ja/Y30.json",
-      "version": "f5a9007380b8"
-    },
-    {
-      "code": "X30",
-      "name": "ポケモンカードゲームXY ゼルネアスデッキ30",
-      "official": 14,
-      "count": 14,
-      "file": "cards/pokemon-ja/X30.json",
-      "version": "0a7a869a5c1b"
-    },
-    {
       "code": "XYP",
       "name": "エネルギーカード付きカードボックス ゼルネアス・イベルタル",
       "count": 300,
       "file": "cards/pokemon-ja/XYP.json",
       "version": "021b20adbcc1"
-    },
-    {
-      "code": "XY1-By",
-      "name": "ポケモンカードゲームXY 拡張パックコレクションY",
-      "official": 60,
-      "count": 63,
-      "file": "cards/pokemon-ja/XY1-By.json",
-      "version": "304a2fd3a9a1"
-    },
-    {
-      "code": "XY1-Bx",
-      "name": "ポケモンカードゲームXY 拡張パックコレクションX",
-      "official": 60,
-      "count": 63,
-      "file": "cards/pokemon-ja/XY1-Bx.json",
-      "version": "eca1ff21a143"
-    },
-    {
-      "code": "HXY",
-      "name": "ポケモンカードゲームXY はじめてセット",
-      "official": 39,
-      "count": 45,
-      "file": "cards/pokemon-ja/HXY.json",
-      "version": "6e9238a9c786"
-    },
-    {
-      "code": "BW10-B",
-      "name": "ポケモンカードゲームBW コンセプトパックEXバトルブースト",
-      "official": 93,
-      "count": 93,
-      "file": "cards/pokemon-ja/BW10-B.json",
-      "version": "0fe739090a2b"
-    },
-    {
-      "code": "MG_pcgbw",
-      "name": "ポケモンカードゲームBW 30枚デッキ対戦setミュウツーVSゲノセクト",
-      "official": 16,
-      "count": 32,
-      "file": "cards/pokemon-ja/MG_pcgbw.json",
-      "version": "5113fa2de41f"
-    },
-    {
-      "code": "BW9-B",
-      "name": "ポケモンカードゲームBW 拡張パックメガロキャノン",
-      "official": 76,
-      "count": 76,
-      "file": "cards/pokemon-ja/BW9-B.json",
-      "version": "7af0a1e3da23"
-    },
-    {
-      "code": "KK",
-      "name": "ポケモンカードゲームBW 最強爆流コンボデッキ60 カメックス＋キュレムEX",
-      "official": 18,
-      "count": 18,
-      "file": "cards/pokemon-ja/KK.json",
-      "version": "79b4fced6bbc"
     },
     {
       "code": "SC",
@@ -1655,172 +2420,12 @@
       "version": "870466608593"
     },
     {
-      "code": "BW8-Brn",
-      "name": "ポケモンカードゲームBW 拡張パックライデンナックル",
-      "official": 51,
-      "count": 51,
-      "file": "cards/pokemon-ja/BW8-Brn.json",
-      "version": "e3b9af83a768"
-    },
-    {
-      "code": "BW8-Brf",
-      "name": "ポケモンカードゲームBW 拡張パックラセンフォース",
-      "official": 51,
-      "count": 51,
-      "file": "cards/pokemon-ja/BW8-Brf.json",
-      "version": "c6bda7556084"
-    },
-    {
-      "code": "WAK",
-      "name": "ポケモンカードゲームBW みんなのWAKUWAKUバトル",
-      "official": 47,
-      "count": 64,
-      "file": "cards/pokemon-ja/WAK.json",
-      "version": "9500626ed8c5"
-    },
-    {
-      "code": "PBG",
-      "name": "ポケモンカードゲームBW プラズマ団バトルギフトセット",
-      "official": 16,
-      "count": 16,
-      "file": "cards/pokemon-ja/PBG.json",
-      "version": "fab609580ff5"
-    },
-    {
-      "code": "BKW",
-      "name": "ポケモンカードゲームBW バトル強化デッキ60ホワイトキュレムEX",
-      "official": 18,
-      "count": 18,
-      "file": "cards/pokemon-ja/BKW.json",
-      "version": "40dbd1e2da57"
-    },
-    {
-      "code": "BKB",
-      "name": "ポケモンカードゲームBW バトル強化デッキ60ブラックキュレムEX",
-      "official": 18,
-      "count": 18,
-      "file": "cards/pokemon-ja/BKB.json",
-      "version": "ffeda786d8d5"
-    },
-    {
-      "code": "MDB",
-      "name": "ポケモンカードゲームBW トッププレイヤーが選ぶ100＋40枚 マスターデッキビルドBOX EX",
-      "official": 46,
-      "count": 46,
-      "file": "cards/pokemon-ja/MDB.json",
-      "version": "682243ef3f62"
-    },
-    {
-      "code": "PPD",
-      "name": "ポケモンカードゲームBW プラズマ団パワードデッキ30",
-      "official": 17,
-      "count": 17,
-      "file": "cards/pokemon-ja/PPD.json",
-      "version": "5f7f49d7057c"
-    },
-    {
-      "code": "BW7-B",
-      "name": "ポケモンカードゲームBW 拡張パックプラズマゲイル",
-      "official": 70,
-      "count": 70,
-      "file": "cards/pokemon-ja/BW7-B.json",
-      "version": "63861c88cc3c"
-    },
-    {
-      "code": "BW6-Bc",
-      "name": "ポケモンカードゲームBW 拡張パックコールドフレア",
-      "official": 59,
-      "count": 59,
-      "file": "cards/pokemon-ja/BW6-Bc.json",
-      "version": "ab405f82c33a"
-    },
-    {
-      "code": "BW6-Bf",
-      "name": "ポケモンカードゲームBW 拡張パックフリーズボルト",
-      "official": 59,
-      "count": 59,
-      "file": "cards/pokemon-ja/BW6-Bf.json",
-      "version": "ca531f82730b"
-    },
-    {
-      "code": "HSZm",
-      "name": "ポケモンカードゲームBW はじめてセット 全国図鑑版 （ミジュマルデッキ）",
-      "official": 34,
-      "count": 14,
-      "file": "cards/pokemon-ja/HSZm.json",
-      "version": "51718c3d6321"
-    },
-    {
-      "code": "HSZp",
-      "name": "ポケモンカードゲームBW はじめてセット 全国図鑑版 （ポカブデッキ）",
-      "official": 34,
-      "count": 14,
-      "file": "cards/pokemon-ja/HSZp.json",
-      "version": "30fb6703219b"
-    },
-    {
-      "code": "HSZt",
-      "name": "ポケモンカードゲームBW はじめてセット 全国図鑑版 （ツタージャデッキ）",
-      "official": 34,
-      "count": 14,
-      "file": "cards/pokemon-ja/HSZt.json",
-      "version": "07e5acbcbea1"
-    },
-    {
-      "code": "KLD",
-      "name": "ポケモンカードゲームBW バトル強化デッキ30ケルディオ",
-      "official": 15,
-      "count": 15,
-      "file": "cards/pokemon-ja/KLD.json",
-      "version": "c8266e222839"
-    },
-    {
-      "code": "GBR",
-      "name": "ポケモンカードゲームBW ガブリアスデッキ30",
-      "official": 15,
-      "count": 15,
-      "file": "cards/pokemon-ja/GBR.json",
-      "version": "e252960419cf"
-    },
-    {
-      "code": "SZD",
-      "name": "ポケモンカードゲームBW サザンドラデッキ30",
-      "official": 15,
-      "count": 15,
-      "file": "cards/pokemon-ja/SZD.json",
-      "version": "70e1491d41ce"
-    },
-    {
-      "code": "BW5-Brn",
-      "name": "ポケモンカードゲームBW 拡張パックリューノブレード",
-      "official": 50,
-      "count": 50,
-      "file": "cards/pokemon-ja/BW5-Brn.json",
-      "version": "3f1ffd390342"
-    },
-    {
-      "code": "BW5-Brz",
-      "name": "ポケモンカードゲームBW 拡張パックリューズブラスト",
-      "official": 50,
-      "count": 50,
-      "file": "cards/pokemon-ja/BW5-Brz.json",
-      "version": "7068e014058f"
-    },
-    {
       "code": "DS",
       "name": "ポケモンカードゲームBW 拡張パックドラゴンセレクション",
       "official": 20,
       "count": 20,
       "file": "cards/pokemon-ja/DS.json",
       "version": "73836c69a687"
-    },
-    {
-      "code": "BW4-B",
-      "name": "ポケモンカードゲームBW 拡張パックダークラッシュ",
-      "official": 69,
-      "count": 69,
-      "file": "cards/pokemon-ja/BW4-B.json",
-      "version": "706b9ad4b3b1"
     },
     {
       "code": "HSPm",
@@ -1847,171 +2452,11 @@
       "version": "5c95129dbd78"
     },
     {
-      "code": "BGSv",
-      "name": "ポケモンカードゲームBW バトルギフトセットボルトロスVSトルネロス （ボルトロスデッキ）",
-      "official": 20,
-      "count": 13,
-      "file": "cards/pokemon-ja/BGSv.json",
-      "version": "5038be920d2a"
-    },
-    {
-      "code": "BGSt",
-      "name": "ポケモンカードゲームBW バトルギフトセットボルトロスVSトルネロス （トルネロスデッキ）",
-      "official": 20,
-      "count": 13,
-      "file": "cards/pokemon-ja/BGSt.json",
-      "version": "e472cbe984b3"
-    },
-    {
-      "code": "BKZ",
-      "name": "ポケモンカードゲームBW バトル強化デッキ60ゼクロムEX",
-      "official": 18,
-      "count": 18,
-      "file": "cards/pokemon-ja/BKZ.json",
-      "version": "858cbbde154c"
-    },
-    {
-      "code": "BKR",
-      "name": "ポケモンカードゲームBW バトル強化デッキ60レシラムEX",
-      "official": 18,
-      "count": 18,
-      "file": "cards/pokemon-ja/BKR.json",
-      "version": "bd1b6b3da316"
-    },
-    {
-      "code": "BW3-Bh",
-      "name": "ポケモンカードゲームBW 拡張パックヘイルブリザード",
-      "official": 52,
-      "count": 52,
-      "file": "cards/pokemon-ja/BW3-Bh.json",
-      "version": "ef23140cd0f1"
-    },
-    {
-      "code": "BW3-Bp",
-      "name": "ポケモンカードゲームBW 拡張パックサイコドライブ",
-      "official": 52,
-      "count": 52,
-      "file": "cards/pokemon-ja/BW3-Bp.json",
-      "version": "a62ec02b2f3b"
-    },
-    {
-      "code": "BW2-B",
-      "name": "ポケモンカードゲームBW 拡張パックレッドコレクション",
-      "official": 66,
-      "count": 66,
-      "file": "cards/pokemon-ja/BW2-B.json",
-      "version": "5f31099ab19c"
-    },
-    {
-      "code": "BTV",
-      "name": "ポケモンカードゲームBW バトルテーマデッキビクティニ",
-      "official": 21,
-      "count": 23,
-      "file": "cards/pokemon-ja/BTV.json",
-      "version": "8377ad684060"
-    },
-    {
-      "code": "BKc",
-      "name": "ポケモンカードゲームBW バトル強化デッキ コバルオン",
-      "official": 14,
-      "count": 14,
-      "file": "cards/pokemon-ja/BKc.json",
-      "version": "6b0de669bb54"
-    },
-    {
-      "code": "BKt",
-      "name": "ポケモンカードゲームBW バトル強化デッキ テラキオン",
-      "official": 14,
-      "count": 14,
-      "file": "cards/pokemon-ja/BKt.json",
-      "version": "6b361b4f009a"
-    },
-    {
-      "code": "BKv",
-      "name": "ポケモンカードゲームBW バトル強化デッキ ビリジオン",
-      "official": 14,
-      "count": 14,
-      "file": "cards/pokemon-ja/BKv.json",
-      "version": "bcb4a65d8180"
-    },
-    {
       "code": "BWP",
       "name": "ポケモンカードゲーム プロモーションカードパック(2011/9)",
       "count": 229,
       "file": "cards/pokemon-ja/BWP.json",
       "version": "9bea2ca4b771"
-    },
-    {
-      "code": "BW1-Bw",
-      "name": "ポケモンカードゲームBW 拡張パックホワイトコレクション",
-      "official": 53,
-      "count": 53,
-      "file": "cards/pokemon-ja/BW1-Bw.json",
-      "version": "44ca3ea564cb"
-    },
-    {
-      "code": "BW1-Bb",
-      "name": "ポケモンカードゲームBW 拡張パックブラックコレクション",
-      "official": 53,
-      "count": 53,
-      "file": "cards/pokemon-ja/BW1-Bb.json",
-      "version": "18b65adfa8d4"
-    },
-    {
-      "code": "HSm",
-      "name": "ポケモンカードゲームBW はじめてセット （ミジュマルデッキ）",
-      "official": 37,
-      "count": 17,
-      "file": "cards/pokemon-ja/HSm.json",
-      "version": "e54d33413c3d"
-    },
-    {
-      "code": "HSp",
-      "name": "ポケモンカードゲームBW はじめてセット （ポカブデッキ）",
-      "official": 37,
-      "count": 17,
-      "file": "cards/pokemon-ja/HSp.json",
-      "version": "e65259aee691"
-    },
-    {
-      "code": "HSt",
-      "name": "ポケモンカードゲームBW はじめてセット （ツタージャデッキ）",
-      "official": 37,
-      "count": 17,
-      "file": "cards/pokemon-ja/HSt.json",
-      "version": "abd7e2cd1ff3"
-    },
-    {
-      "code": "CS1m",
-      "name": "ポケモンカードゲームBW コレクションシート 旅立ちの仲間 ミジュマル",
-      "official": 9,
-      "count": 3,
-      "file": "cards/pokemon-ja/CS1m.json",
-      "version": "7b65c5f97078"
-    },
-    {
-      "code": "CS1p",
-      "name": "ポケモンカードゲームBW コレクションシート 旅立ちの仲間 ポカブ",
-      "official": 9,
-      "count": 3,
-      "file": "cards/pokemon-ja/CS1p.json",
-      "version": "8187c905ff95"
-    },
-    {
-      "code": "CS1t",
-      "name": "ポケモンカードゲームBW コレクションシート 旅立ちの仲間 ツタージャ",
-      "official": 9,
-      "count": 3,
-      "file": "cards/pokemon-ja/CS1t.json",
-      "version": "34d7b20c3e92"
-    },
-    {
-      "code": "L3-B",
-      "name": "ポケモンカードゲームLEGEND 拡張パック頂上大激突",
-      "official": 80,
-      "count": 74,
-      "file": "cards/pokemon-ja/L3-B.json",
-      "version": "d9a73ed50f3c"
     },
     {
       "code": "LL",
@@ -2022,78 +2467,6 @@
       "version": "60dfdfccd687"
     },
     {
-      "code": "L2-B",
-      "name": "ポケモンカードゲームLEGEND 拡張パックよみがえる伝説",
-      "official": 80,
-      "count": 74,
-      "file": "cards/pokemon-ja/L2-B.json",
-      "version": "14ab16b9f1dc"
-    },
-    {
-      "code": "L2-Sh",
-      "name": "ポケモンカードゲームLEGEND 構築スタンダードデッキハガネール鋼",
-      "official": 19,
-      "count": 20,
-      "file": "cards/pokemon-ja/L2-Sh.json",
-      "version": "86ba28a55c02"
-    },
-    {
-      "code": "L2-Sb",
-      "name": "ポケモンカードゲームLEGEND 構築スタンダードデッキバンギラス悪",
-      "official": 19,
-      "count": 20,
-      "file": "cards/pokemon-ja/L2-Sb.json",
-      "version": "5cbbf1a98fc4"
-    },
-    {
-      "code": "Br",
-      "name": "ポケモンカードゲーム バトルスタートデッキ ライチュウ",
-      "official": 11,
-      "count": 12,
-      "file": "cards/pokemon-ja/Br.json",
-      "version": "8b7a8adac1d5"
-    },
-    {
-      "code": "Bk",
-      "name": "ポケモンカードゲーム バトルスタートデッキ カメックス",
-      "official": 10,
-      "count": 15,
-      "file": "cards/pokemon-ja/Bk.json",
-      "version": "773295d4ec95"
-    },
-    {
-      "code": "Bb",
-      "name": "ポケモンカードゲーム バトルスタートデッキ ブーバーン",
-      "official": 9,
-      "count": 10,
-      "file": "cards/pokemon-ja/Bb.json",
-      "version": "9228175c14be"
-    },
-    {
-      "code": "Bd",
-      "name": "ポケモンカードゲーム バトルスタートデッキ ドダイトス",
-      "official": 10,
-      "count": 11,
-      "file": "cards/pokemon-ja/Bd.json",
-      "version": "24bf99de1be6"
-    },
-    {
-      "code": "Em",
-      "name": "ポケモンカードゲーム エキスパートデッキ リーフィアVSメタグロス ＋Online（メタグロスデッキ）",
-      "official": 14,
-      "count": 15,
-      "file": "cards/pokemon-ja/Em.json",
-      "version": "56f9fb2266d8"
-    },
-    {
-      "code": "El",
-      "name": "ポケモンカードゲーム エキスパートデッキ リーフィアVSメタグロス ＋Online（リーフィアデッキ）",
-      "official": 15,
-      "count": 16,
-      "file": "cards/pokemon-ja/El.json",
-      "version": "0be49374e536"
-    },
-    {
       "code": "LP",
       "name": "ジム☆チャレンジ2009",
       "count": 79,
@@ -2101,227 +2474,11 @@
       "version": "9bd2b1e305e4"
     },
     {
-      "code": "L1-Bss",
-      "name": "ポケモンカードゲームLEGEND 拡張パックソウルシルバーコレクション",
-      "official": 70,
-      "count": 68,
-      "file": "cards/pokemon-ja/L1-Bss.json",
-      "version": "cb3a3460b17a"
-    },
-    {
-      "code": "L1-Bhg",
-      "name": "ポケモンカードゲームLEGEND 拡張パックハートゴールドコレクション",
-      "official": 70,
-      "count": 68,
-      "file": "cards/pokemon-ja/L1-Bhg.json",
-      "version": "089bef614141"
-    },
-    {
-      "code": "DPt-MRP09",
-      "name": "映画公開記念ランダムパック2009",
-      "official": 22,
-      "count": 22,
-      "file": "cards/pokemon-ja/DPt-MRP09.json",
-      "version": "9475e7e799d3"
-    },
-    {
-      "code": "Ran",
-      "name": "乱戦！ポケモンスクランブル×ポケモンカードゲーム",
-      "official": 16,
-      "count": 19,
-      "file": "cards/pokemon-ja/Ran.json",
-      "version": "eaae649a1cfa"
-    },
-    {
-      "code": "DPt4-B",
-      "name": "ポケモンカードゲームDPt 拡張パックアルセウス光臨",
-      "official": 90,
-      "count": 90,
-      "file": "cards/pokemon-ja/DPt4-B.json",
-      "version": "1c4f47902885"
-    },
-    {
-      "code": "DPt4-Slp",
-      "name": "ポケモンカードゲームDPt 構築スタンダードデッキアルセウスLV.X雷＆超",
-      "official": 17,
-      "count": 17,
-      "file": "cards/pokemon-ja/DPt4-Slp.json",
-      "version": "905f09093469"
-    },
-    {
-      "code": "DPt4-Sgf",
-      "name": "ポケモンカードゲームDPt 構築スタンダードデッキアルセウスLV.X草＆炎",
-      "official": 17,
-      "count": 17,
-      "file": "cards/pokemon-ja/DPt4-Sgf.json",
-      "version": "13062655f336"
-    },
-    {
-      "code": "CPm",
-      "name": "ポケモンカードゲーム コレクションパック ミュウツーLV.X",
-      "official": 12,
-      "count": 12,
-      "file": "cards/pokemon-ja/CPm.json",
-      "version": "61542be600af"
-    },
-    {
-      "code": "CPs",
-      "name": "ポケモンカードゲーム コレクションパック シェイミLV.X",
-      "official": 12,
-      "count": 12,
-      "file": "cards/pokemon-ja/CPs.json",
-      "version": "aaebe5f9a01c"
-    },
-    {
-      "code": "CPr",
-      "name": "ポケモンカードゲーム コレクションパック レジギガスLV.X",
-      "official": 12,
-      "count": 12,
-      "file": "cards/pokemon-ja/CPr.json",
-      "version": "c03e355c5578"
-    },
-    {
-      "code": "DPt3-B",
-      "name": "ポケモンカードゲームDPt 拡張パックフロンティアの鼓動",
-      "official": 100,
-      "count": 100,
-      "file": "cards/pokemon-ja/DPt3-B.json",
-      "version": "b90df111b6a6"
-    },
-    {
-      "code": "DPt3-Sl",
-      "name": "ポケモンカードゲームDPt 対戦スターターパックSPガブリアスVSリザードン（リザードンデッキ）",
-      "official": 16,
-      "count": 16,
-      "file": "cards/pokemon-ja/DPt3-Sl.json",
-      "version": "6f700c0e17b0"
-    },
-    {
-      "code": "DPt3-Sg",
-      "name": "ポケモンカードゲームDPt 対戦スターターパックSPガブリアスVSリザードン（ガブリアスデッキ）",
-      "official": 16,
-      "count": 16,
-      "file": "cards/pokemon-ja/DPt3-Sg.json",
-      "version": "739e844f37e0"
-    },
-    {
-      "code": "DPt2-B",
-      "name": "ポケモンカードゲームDPt 拡張パック時の果ての絆",
-      "official": 90,
-      "count": 90,
-      "file": "cards/pokemon-ja/DPt2-B.json",
-      "version": "c7c464f2d41e"
-    },
-    {
-      "code": "DPt2-Se",
-      "name": "ポケモンカードゲームDPt 対戦スターターパックSPゴウカザルVSエルレイド（エルレイドデッキ）",
-      "official": 18,
-      "count": 18,
-      "file": "cards/pokemon-ja/DPt2-Se.json",
-      "version": "a66d1b01b7f6"
-    },
-    {
-      "code": "DPt2-Sg",
-      "name": "ポケモンカードゲームDPt 対戦スターターパックSPゴウカザルVSエルレイド（ゴウカザルデッキ）",
-      "official": 18,
-      "count": 18,
-      "file": "cards/pokemon-ja/DPt2-Sg.json",
-      "version": "aec4be278dda"
-    },
-    {
-      "code": "DPt-GBpi",
-      "name": "ポケモンカードゲームDPtギフトボックス（ピカチュウデッキ）",
-      "official": 15,
-      "count": 16,
-      "file": "cards/pokemon-ja/DPt-GBpi.json",
-      "version": "ea9c9148a36c"
-    },
-    {
-      "code": "DPt-GBpo",
-      "name": "ポケモンカードゲームDPtギフトボックス（ポッチャマデッキ）",
-      "official": 15,
-      "count": 15,
-      "file": "cards/pokemon-ja/DPt-GBpo.json",
-      "version": "3340a7dc5ffd"
-    },
-    {
-      "code": "DPt-GBna",
-      "name": "ポケモンカードゲームDPtギフトボックス（ナエトルデッキ）",
-      "official": 14,
-      "count": 14,
-      "file": "cards/pokemon-ja/DPt-GBna.json",
-      "version": "16bae11421e1"
-    },
-    {
-      "code": "DPt-GBhi",
-      "name": "ポケモンカードゲームDPtギフトボックス（ヒコザルデッキ）",
-      "official": 13,
-      "count": 13,
-      "file": "cards/pokemon-ja/DPt-GBhi.json",
-      "version": "27ccb9a590a5"
-    },
-    {
       "code": "DPtP",
       "name": "ジム☆チャレンジ2009",
       "count": 51,
       "file": "cards/pokemon-ja/DPtP.json",
       "version": "5baa8e0dbf86"
-    },
-    {
-      "code": "DPt1-B",
-      "name": "ポケモンカードゲームDPt 拡張パックギンガの覇道",
-      "official": 96,
-      "count": 96,
-      "file": "cards/pokemon-ja/DPt1-B.json",
-      "version": "d077d54464ef"
-    },
-    {
-      "code": "DPt-EPp",
-      "name": "ポケモンカードゲームDPt エントリーパック(パルキアデッキ)",
-      "official": 13,
-      "count": 13,
-      "file": "cards/pokemon-ja/DPt-EPp.json",
-      "version": "158f3c8303be"
-    },
-    {
-      "code": "DPt-EPd",
-      "name": "ポケモンカードゲームDPt エントリーパック(ディアルガデッキ)",
-      "official": 13,
-      "count": 13,
-      "file": "cards/pokemon-ja/DPt-EPd.json",
-      "version": "2563f47383d6"
-    },
-    {
-      "code": "DPt-EPg",
-      "name": "ポケモンカードゲームDPt エントリーパック(ギラティナデッキ)",
-      "official": 13,
-      "count": 13,
-      "file": "cards/pokemon-ja/DPt-EPg.json",
-      "version": "3ec09e9533ec"
-    },
-    {
-      "code": "MPS08",
-      "name": "映画公開記念 プレミアムシート2008",
-      "official": 9,
-      "count": 9,
-      "file": "cards/pokemon-ja/MPS08.json",
-      "version": "88ada0594d4e"
-    },
-    {
-      "code": "DPs-B",
-      "name": "ポケモンカードゲームDP 拡張パック破空の激闘",
-      "official": 92,
-      "count": 92,
-      "file": "cards/pokemon-ja/DPs-B.json",
-      "version": "2d8542327b2d"
-    },
-    {
-      "code": "DPs-S",
-      "name": "ポケモンカードゲームDP 対戦スターターパックギラティナVSディアルガ(ギラティナデッキ)",
-      "official": 14,
-      "count": 28,
-      "file": "cards/pokemon-ja/DPs-S.json",
-      "version": "01f623846b57"
     },
     {
       "code": "PPP",
@@ -2336,14 +2493,6 @@
       "count": 127,
       "file": "cards/pokemon-ja/DPP.json",
       "version": "a4e4710dbda9"
-    },
-    {
-      "code": "WCP",
-      "name": "ポケモンカードゲーム ワールドチャンピオンズパック",
-      "official": 108,
-      "count": 108,
-      "file": "cards/pokemon-ja/WCP.json",
-      "version": "cb96a5d3bf78"
     }
   ]
 }

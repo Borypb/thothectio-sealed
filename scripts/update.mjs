@@ -15,6 +15,7 @@ import { onePiecePrices } from "./onepiece-prices.mjs";
 import { pokemonNames } from "./pokemon-names.mjs";
 import { curatedCards } from "./curated-cards.mjs";
 import { versions } from "./versions.mjs";
+import { barcodes } from "./barcodes.mjs";
 
 // cartes ajoutées à la main (curated/cards.json) : en premier, une erreur de saisie n'empêche pas le reste
 try {
@@ -36,6 +37,12 @@ for (const [game, sources] of Object.entries(SOURCES)) {
   for (const lang of Object.keys(TEMPLATES)) await localize(game, lang);
 }
 await build();
+// codes-barres des produits publiés (scan des codes-barres dans l'app)
+try {
+  await barcodes();
+} catch (e) {
+  console.warn("Index des codes-barres impossible :", e.message);
+}
 // cotes du jour (fichier séparé : le catalogue ne change pas de version chaque jour)
 await prices("pokemon", "pkm");
 // taux de change BCE (secours de l'app pour convertir les prix)

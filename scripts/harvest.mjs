@@ -1,7 +1,7 @@
 // Script 1 — récolte des produits scellés depuis TCGCSV (catalogue TCGplayer).
 // Incrémental : un groupe (extension) n'est retéléchargé que si son `modifiedOn` a changé.
 // Sortie : raw/<licence>-<langue>.json
-import { classify, getJson, norm, readJson, writeJson } from "./lib.mjs";
+import { RAW_FORMAT, classify, getJson, norm, productBarcodes, readJson, writeJson } from "./lib.mjs";
 
 const TCGCSV = "https://tcgcsv.com/tcgplayer";
 const TCGDEX = "https://api.tcgdex.net/v2";
@@ -76,11 +76,13 @@ async function resolveCategory(src) {
 
 export async function harvest(game, src) {
   const out = `raw/${game}-${src.lang}.json`;
-  const previous = await readJson(out, { groups: {} });
+  const stored = await readJson(out, { groups: {} });
+  // récolte d'un format plus ancien (sans codes-barres) : entièrement relue
+  const previous = stored.format === RAW_FORMAT ? stored : { groups: {} };
   const categoryId = await resolveCategory(src);
   const sets = await tcgdexSets(src.tcgdexLang);
   const groups = (await getJson(`${TCGCSV}/${categoryId}/groups`)).results ?? [];
-  const result = { game, lang: src.lang, categoryId, harvestedAt: new Date().toISOString(), groups: {} };
+  const result = { game, lang: src.lang, format: RAW_FORMAT, categoryId, harvestedAt: new Date().toISOString(), groups: {} };
   let fetched = 0;
 
   for (const g of groups) {
@@ -97,14 +99,16 @@ export async function harvest(game, src) {
       abbreviation: g.abbreviation || undefined,
       modifiedOn: g.modifiedOn,
       publishedOn: realDate(g.publishedOn),
-      setCode,
+      // TCGdex injoignable : extension de la récolte précédente (même d'un format plus ancien)
+      setCode: setCode ?? stored.groups?.[g.groupId]?.setCode,
       products: products.filter(isSealed).map((p) => ({
         tcgplayerId: p.productId,
         name: p.name,
         kind: classify(p.name),
         releasedOn: realDate(p.presaleInfo?.releasedOn) ?? realDate(g.publishedOn),
         image: p.imageUrl,
-        url: p.url
+        url: p.url,
+        upc: productBarcodes(p)
       }))
     };
   }

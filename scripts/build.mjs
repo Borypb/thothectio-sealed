@@ -34,6 +34,7 @@ function fromRaw(raw, prefix) {
         releasedAt: p.releasedOn,
         contents: qty && setId ? [{ type: "booster", setId, qty }] : undefined,
         image: p.image,
+        barcodes: p.upc,
         source: { tcgplayer: p.tcgplayerId }
       });
     }

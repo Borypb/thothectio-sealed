@@ -12,7 +12,8 @@ pokemon-fr.json        # fichiers lus par l'app (générés, ne pas modifier à 
 pokemon-en.json
 pokemon-ja.json
 curated/               # catalogue vérifié à la main : prioritaire sur tout le reste
-                       #   (cards.json : cartes ajoutées à la main, voir plus bas)
+                       #   (cards.json : cartes ajoutées à la main, voir plus bas ;
+                       #    barcodes.json : codes-barres ajoutés à la main)
 cards/curated.json     # ces cartes au format de l'app (généré)
 raw/                   # récolte brute (script 1)
 generated/             # produits déduits dans d'autres langues (script 2)
@@ -74,6 +75,22 @@ Une GitHub Action (`.github/workflows/update.yml`) tourne chaque nuit, et à la 
 8. **Cotes One Piece** (`onepiece-prices.mjs`) : prix TCGplayer (via TCGCSV) de la version normale (`std`), parallèle
    (`p1`) et manga (`p2`) de chaque code dans son extension d'origine, quand elles sont sans ambiguïté.
    Sortie : `cards/onepiece-tcgplayer.json` (`{ updatedAt, cards: { "OP01-120|p1": [{ sub, usd, low, mid }] } }`).
+
+9. **Codes-barres** (`barcodes.mjs`, après l'assemblage, et à la fin de `sealed-licences.mjs`) : index des codes UPC / EAN
+   imprimés sur les boîtes, pour le scan des codes-barres de l'app. Sources : le champ « UPC » du catalogue TCGplayer
+   (gardé par la récolte dans `raw/`, champ `upc`, puis publié dans le champ `barcodes` des produits), les codes ajoutés
+   à la main dans `curated/<licence>-<langue>.json` (champ `barcodes` d'un produit) et `curated/barcodes.json`.
+   Codes ramenés à une seule forme (UPC-A → EAN-13 avec un 0 devant), clé de contrôle vérifiée : un code faux est écarté.
+   Un même code peut désigner plusieurs produits (Pokémon réutilise souvent un code pour une vague entière : pokébox de
+   Pokémon différents, ETB à deux visuels…) : l'app propose alors de choisir. Les cartons de distribution (`case`), que
+   TCGplayer marque souvent du code de la boîte, ne sont pas publiés. Sortie : `barcodes.json`
+   (`{ version, updatedAt, count, codes: { "0196214112551": [{ "id": "pkm-en-tcp606881", "game": "pokemon", "lang": "en" }] } }`),
+   entrée `barcodes` dans `index.json` ; la version ne change que si les codes changent.
+
+   Ajouter un code à la main (produit français, japonais… que TCGplayer ne connaît pas) : dans `curated/barcodes.json`,
+   `{ "codes": { "<code lu sous les barres>": "<id du produit>" } }` (ou une liste d'identifiants). Le robot signale un
+   code faux ou un produit inconnu dans le résumé de l'Action. Dans l'app, un code inconnu peut aussi être relié à un
+   produit sur l'appareil seulement (rien n'est envoyé).
 
 Les catalogues TCGplayer de `cards/<licence>/` gardent aussi, pour chaque finition, le prix bas (`low`) et le prix
 médian des annonces (`mid`) en plus du prix du marché (`usd`), pour la fenêtre « Détail des prix » de l'app.
@@ -307,6 +324,7 @@ Les versions sont gérées par `build.mjs` : pour corriger un produit, modifie `
 | `image` | non | chemin dans ce dépôt ou URL |
 | `msrp` | non | prix public conseillé |
 | `aliases` | non | mots-clés pour la recherche |
+| `barcodes` | non | codes-barres imprimés sur la boîte (EAN-13, ou UPC-A à 12 chiffres ; voir « Codes-barres ») |
 
 ## Couverture
 

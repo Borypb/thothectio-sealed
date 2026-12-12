@@ -4,7 +4,8 @@
 // Chaque produit est rattaché à l'extension de l'app (mêmes identifiants que dans Licences) quand c'est possible.
 // Incrémental : un groupe n'est relu que si son `modifiedOn` a changé ; les cotes TCGplayer, chaque jour.
 // Sorties : raw/<licence>-en.json, <licence>-en.json, prices-<licence>.json, entrées dans index.json
-import { getJson, norm, readJson, writeJson } from "./lib.mjs";
+import { RAW_FORMAT, getJson, norm, productBarcodes, readJson, writeJson } from "./lib.mjs";
+import { barcodes } from "./barcodes.mjs";
 
 const TCGCSV = "https://tcgcsv.com/tcgplayer";
 
@@ -114,10 +115,12 @@ async function harvestLicence(game, cfg, cats) {
     return null;
   }
   const out = `raw/${game}-en.json`;
-  const previous = await readJson(out, { groups: {} });
+  const stored = await readJson(out, { groups: {} });
+  // récolte d'un format plus ancien (sans codes-barres) : entièrement relue
+  const previous = stored.format === RAW_FORMAT ? stored : { groups: {} };
   const sets = await appSets(cfg.link);
   const groups = (await getJson(`${TCGCSV}/${categoryId}/groups`)).results ?? [];
-  const result = { game, lang: "en", categoryId, harvestedAt: new Date().toISOString(), groups: {} };
+  const result = { game, lang: "en", format: RAW_FORMAT, categoryId, harvestedAt: new Date().toISOString(), groups: {} };
   let fetched = 0;
   for (const g of groups) {
     const cached = previous.groups?.[g.groupId];
@@ -131,7 +134,9 @@ async function harvestLicence(game, cfg, cats) {
       products = (await getJson(`${TCGCSV}/${categoryId}/${g.groupId}/products`, { delay: 120 })).results ?? [];
     } catch (e) {
       console.warn(`${game} : groupe ${g.groupId} illisible`, e.message);
-      if (cached) result.groups[g.groupId] = cached;
+      // récolte précédente gardée (même d'un format plus ancien, sans codes-barres)
+      const kept = cached ?? stored.groups?.[g.groupId];
+      if (kept) result.groups[g.groupId] = kept;
       continue;
     }
     fetched++;
@@ -140,14 +145,16 @@ async function harvestLicence(game, cfg, cats) {
       abbreviation: g.abbreviation || undefined,
       modifiedOn: g.modifiedOn,
       publishedOn: realDate(g.publishedOn),
-      setId,
+      // source des extensions injoignable : rattachement de la récolte précédente (même d'un format plus ancien)
+      setId: setId ?? stored.groups?.[g.groupId]?.setId,
       products: products.filter(isSealed).map((p) => ({
         tcgplayerId: p.productId,
         name: p.name,
         kind: classifyTcg(p.name),
         releasedOn: realDate(p.presaleInfo?.releasedOn) ?? realDate(g.publishedOn),
         image: p.imageUrl,
-        url: p.url
+        url: p.url,
+        upc: productBarcodes(p)
       }))
     };
   }
@@ -212,6 +219,7 @@ export async function sealedLicences(only) {
           setIds: g.setId ? [g.setId] : undefined,
           releasedAt: p.releasedOn,
           image: p.image,
+          barcodes: p.upc,
           source: { tcgplayer: p.tcgplayerId }
         });
       }
@@ -246,6 +254,12 @@ export async function sealedLicences(only) {
     index.updatedAt = today;
     await writeJson("index.json", index);
     console.log(`index.json : v${index.version}`);
+  }
+  // codes-barres des produits publiés (relit index.json et les fichiers qu'on vient d'écrire)
+  try {
+    await barcodes();
+  } catch (e) {
+    console.warn("Index des codes-barres impossible :", e.message);
   }
 }
 

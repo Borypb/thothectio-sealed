@@ -99,6 +99,35 @@ export function classify(name) {
   return "other";
 }
 
+/** format de raw/ : 2 = codes-barres gardés (une récolte d'un format plus ancien est entièrement relue) */
+export const RAW_FORMAT = 2;
+
+/**
+ * Code-barres d'un produit sous sa forme de référence, ou null s'il est faux (clé de contrôle) :
+ * UPC-A (12 chiffres) → EAN-13 avec un 0 devant ; GTIN-14 commençant par 0 → EAN-13 ; EAN-8 gardé tel quel.
+ * L'app ramène les codes lus à la même forme (src/catalog/barcodes.ts), UPC-E compris.
+ */
+export function gtin(value) {
+  let c = String(value ?? "").replace(/\D/g, "");
+  if (c.length === 12) c = `0${c}`;
+  if (c.length === 14 && c.startsWith("0")) c = c.slice(1);
+  if (![8, 13, 14].includes(c.length)) return null;
+  const digits = [...c].map(Number);
+  const check = digits.pop();
+  // poids 3 et 1 en partant de la droite (sans la clé)
+  const sum = digits.reverse().reduce((s, d, i) => s + d * (i % 2 === 0 ? 3 : 1), 0);
+  if ((10 - (sum % 10)) % 10 !== check) return null;
+  // codes de remplissage (« 000000000000 ») : pas de vrai produit
+  return /^0+$/.test(c.slice(0, -1)) ? null : c;
+}
+
+/** codes-barres d'un produit TCGCSV (champ « UPC » des données complémentaires ; parfois plusieurs codes) */
+export function productBarcodes(p) {
+  const values = (p.extendedData ?? []).filter((e) => /^(upc|ean|gtin|barcode)$/i.test(e.name)).map((e) => String(e.value ?? ""));
+  const codes = values.flatMap((v) => v.split(/[^\d]+/)).map(gtin).filter(Boolean);
+  return codes.length ? [...new Set(codes)] : undefined;
+}
+
 /** produits réservés aux enseignes américaines : pas d'équivalent européen probable */
 export const US_ONLY =
   /\b(target|walmart|costco|sam'?s club|best buy|gamestop|meijer|kmart|toys ?r ?us|dollar general|staples|bj'?s|pokemon center|pokémon center|exclusive|checklane|\d-tab|mcdonald'?s|trick or trade|general mills)\b/i;

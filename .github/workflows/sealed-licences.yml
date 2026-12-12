@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/sealed-licences.mjs", ".github/workflows/sealed-licences.yml"]
+    paths: ["scripts/sealed-licences.mjs", "scripts/barcodes.mjs", ".github/workflows/sealed-licences.yml"]
 
 permissions:
   contents: write
@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "catalogue-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A raw index.json ./*-en.json ./prices-*.json
+          git add -A raw index.json barcodes.json ./*-en.json ./prices-*.json
           if git diff --cached --quiet; then
             echo "Rien de nouveau."
           else

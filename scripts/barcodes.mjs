@@ -1,6 +1,7 @@
 // Script 7 — index des codes-barres (UPC / EAN) des produits scellés, pour le scan des codes-barres de l'app.
 // Sources : champ `barcodes` des fichiers publiés (codes UPC du catalogue TCGplayer, gardés par harvest.mjs et
-// sealed-licences.mjs ; codes ajoutés à la main dans curated/<licence>-<langue>.json) et curated/barcodes.json.
+// sealed-licences.mjs ; codes ajoutés à la main dans curated/<licence>-<langue>.json), codes JAN des coffrets japonais
+// (generated/barcodes-ja.json, barcodes-ja.mjs, Yahoo! Shopping) et curated/barcodes.json.
 // Un même code peut désigner plusieurs produits : Pokémon réutilise souvent un code pour toute une vague
 // (pokébox de Pokémon différents, ETB à deux visuels…) ; l'app propose alors de choisir.
 // Sortie : barcodes.json ({ version, updatedAt, count, codes: { <code>: [{ id, game, lang }] } }), entrée dans index.json.
@@ -33,6 +34,14 @@ export async function barcodes() {
         }
       }
     }
+  }
+
+  // codes JAN des coffrets japonais trouvés dans Yahoo! Shopping (barcodes-ja.mjs, mensuel)
+  const ja = (await readJson("generated/barcodes-ja.json", { products: {} })).products ?? {};
+  for (const [id, x] of Object.entries(ja)) {
+    const code = gtin(x.code);
+    const p = known.get(id);
+    if (code && p) add(code, p);
   }
 
   // ajouts à la main : { "codes": { "<code>": "<id du produit>" | ["<id>", …] } }

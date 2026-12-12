@@ -89,10 +89,19 @@ Une GitHub Action (`.github/workflows/update.yml`) tourne chaque nuit, et à la 
    robots qui publient le fichier (`update.yml`, `sealed-licences.yml`) le refont sur l'état fusionné juste avant de
    publier, si bien qu'il réunit toujours les codes de toutes les licences.
 
+   Coffrets japonais : TCGplayer n'en a aucun code. `barcodes-ja.mjs` (Action « Codes JAN des coffrets japonais »,
+   le 5 de chaque mois et à la demande) cherche chaque coffret au nom japonais dans le catalogue de Yahoo! Shopping
+   (API de recherche de produits v3, clé « Client ID » gratuite de l'auteur dans le secret `YAHOO_APPID` ; sans
+   elle, l'étape ne fait rien). Un code n'est gardé que s'il est sûr : code JAN de The Pokémon Company (préfixe
+   4521329), nom propre du produit dans l'offre, même genre de produit (display « BOX » ou booster seul), donné par au
+   moins deux boutiques et sans autre code à égalité. Sortie `generated/barcodes-ja.json` ; un produit trouvé n'est
+   plus cherché. Données : « Web Services by Yahoo! JAPAN ».
+
    Ajouter un code à la main (produit français, japonais… que TCGplayer ne connaît pas) : dans `curated/barcodes.json`,
    `{ "codes": { "<code lu sous les barres>": "<id du produit>" } }` (ou une liste d'identifiants). Le robot signale un
    code faux ou un produit inconnu dans le résumé de l'Action. Dans l'app, un code inconnu peut aussi être relié à un
-   produit sur l'appareil seulement (rien n'est envoyé).
+   produit sur l'appareil seulement (rien n'est envoyé) ; le bouton « Exporter mes codes reliés » du scanner en fait un
+   fichier au format de `curated/barcodes.json` (avec les noms des produits, pour vérifier), que l'auteur colle ici.
 
 Les catalogues TCGplayer de `cards/<licence>/` gardent aussi, pour chaque finition, le prix bas (`low`) et le prix
 médian des annonces (`mid`) en plus du prix du marché (`usd`), pour la fenêtre « Détail des prix » de l'app.

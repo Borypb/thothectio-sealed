@@ -1,0 +1,55 @@
+name: Codes JAN des coffrets japonais (Yahoo! Shopping)
+
+# Codes-barres (JAN) des coffrets Pokémon japonais, cherchés par leur nom dans le catalogue de Yahoo! Shopping
+# (scripts/barcodes-ja.mjs ; clé « Client ID » de l'auteur dans le secret YAHOO_APPID, sans elle rien n'est fait).
+# Une demande par seconde, une fois par mois : un produit trouvé n'est plus cherché, les autres le sont au passage
+# suivant. L'index des codes (barcodes.json) est refait sur l'état fusionné juste avant de publier.
+on:
+  schedule:
+    # le 5 de chaque mois
+    - cron: "40 1 5 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalogue
+  cancel-in-progress: false
+
+jobs:
+  jan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: node scripts/barcodes-ja.mjs
+        env:
+          YAHOO_APPID: ${{ secrets.YAHOO_APPID }}
+      - name: Publier si quelque chose a changé
+        run: |
+          git config user.name "catalogue-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add generated/barcodes-ja.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+            exit 0
+          fi
+          git commit -m "Codes JAN des coffrets japonais : mise à jour $(date -u +%F)"
+          for essai in 1 2 3; do
+            git fetch --depth=50 origin main
+            if git rebase -X theirs origin/main; then
+              node scripts/barcodes.mjs
+              git add barcodes.json index.json
+              git diff --cached --quiet || git commit --amend --no-edit
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          exit 1

@@ -96,6 +96,47 @@ const numKey = (n) => {
 
 const norm = (s) => String(s ?? "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "");
 
+/** num\u00e9ro comparable : \u00ab TG06 \u00bb = \u00ab TG6 \u00bb, \u00ab 050A \u00bb = \u00ab 50a \u00bb, \u00ab %3F \u00bb = \u00ab ? \u00bb */
+const sameKey = (k) => {
+  let s = String(k ?? "");
+  try {
+    s = decodeURIComponent(s);
+  } catch {
+    /* gard\u00e9 tel quel */
+  }
+  return s.toUpperCase().replace(/(^|\D)0+(?=\d)/g, "$1");
+};
+
+/**
+ * Produits donn\u00e9s par TCGdex qui portent un autre num\u00e9ro chez TCGplayer : TCGdex reprend parfois le produit de la
+ * carte de m\u00eame nom de l'extension principale (Galerie de Dresseurs de Stars \u00c9tincelantes : TG06, TG07, TG08, TG16,
+ * TG17, TG24, TG26 \u2192 cartes 062, 067, 071, 068, 069, 129, 141 ; Collection Radiante de Tr\u00e9sors L\u00e9gendaires). L'app
+ * montrait alors l'image de l'autre carte. Remplac\u00e9 par le produit de m\u00eame num\u00e9ro du groupe de l'extension, sinon
+ * retir\u00e9 (pas d'image vaut mieux qu'une image fausse). Seulement quand on est s\u00fbr : le produit est d\u00e9j\u00e0 celui d'une
+ * autre carte de ce num\u00e9ro, ou le groupe de l'extension a un produit au bon num\u00e9ro.
+ */
+function checkTcgdexProducts(images, productNumber, groupPids) {
+  const usedBy = new Map();
+  for (const [id, cards] of Object.entries(images)) for (const [k, pid] of Object.entries(cards)) usedBy.set(pid, [...(usedBy.get(pid) ?? []), { id, k }]);
+  const fixes = [];
+  for (const [id, cards] of Object.entries(images)) {
+    for (const [k, pid] of Object.entries(cards)) {
+      const real = productNumber.get(pid);
+      if (real == null || sameKey(real) === sameKey(k)) continue;
+      const own = groupPids[id]?.[k];
+      const otherCard = (usedBy.get(pid) ?? []).some((u) => (u.id !== id || u.k !== k) && sameKey(u.k) === sameKey(real));
+      if (own && own !== pid) {
+        cards[k] = own;
+        fixes.push(`${id} ${k} : ${pid} (n\u00b0 ${real}) \u2192 ${own}`);
+      } else if (otherCard) {
+        delete cards[k];
+        fixes.push(`${id} ${k} : ${pid} (n\u00b0 ${real}) retir\u00e9`);
+      }
+    }
+  }
+  console.log(`versions Pok\u00e9mon : ${fixes.length} produits TCGplayer de TCGdex corrig\u00e9s${fixes.length ? ` (${fixes.slice(0, 30).join(" ; ")}${fixes.length > 30 ? " ; \u2026" : ""})` : ""}`);
+}
+
 export async function pokemonVariants() {
   const sets = tcgdexSets();
   // extensions sans groupe renseigné (les plus récentes) : groupe TCGplayer du même nom anglais (« ME: 30th Celebration »)
@@ -135,6 +176,10 @@ export async function pokemonVariants() {
     }
   }
   let done = 0;
+  /** numéro imprimé de chaque produit TCGplayer des groupes lus (contrôle des produits donnés par TCGdex) */
+  const productNumber = new Map();
+  /** produit TCGplayer de même numéro dans le groupe de l'extension : { <id TCGdex>: { <numéro>: <produit> } } */
+  const groupPids = {};
   for (const [group, ids] of byGroup) {
     try {
       const products = (await getJson(`${TCGCSV}/3/${group}/products`, { delay: 120 })).results ?? [];
@@ -147,6 +192,7 @@ export async function pokemonVariants() {
         const n = field(p, "Number");
         if (!n) continue;
         const k = numKey(n);
+        productNumber.set(p.productId, k);
         const set = new Set([...(cards[k] ?? ""), ...codes(p, subs.get(p.productId) ?? [])]);
         cards[k] = [...set].join("");
         if (!pids[k] || (ODD.test(pids[k].name) && !ODD.test(p.name))) pids[k] = { id: p.productId, name: p.name ?? "" };
@@ -155,6 +201,7 @@ export async function pokemonVariants() {
         out[id] = cards;
         for (const [k, p] of Object.entries(pids)) {
           if (!names.has(p.id)) names.set(p.id, p.name);
+          (groupPids[id] ??= {})[k] = p.id;
           if (!images[id]?.[k]) (images[id] ??= {})[k] = p.id;
         }
       }
@@ -163,6 +210,7 @@ export async function pokemonVariants() {
     }
     if (++done % 50 === 0) console.log(`versions Pokémon : ${done}/${byGroup.size} groupes`);
   }
+  checkTcgdexProducts(images, productNumber, groupPids);
   await dropWaitingImages(images, names, groups, byGroup);
   const { league, leagueAlt } = await leagueCards(sets, cardsOf);
   const jumbo = await jumboCards(sets, cardsOf);

@@ -1,8 +1,9 @@
 {
   "game": "wow",
   "lang": "en",
+  "format": 2,
   "categoryId": 13,
-  "harvestedAt": "2026-12-11T21:03:12.388Z",
+  "harvestedAt": "2026-12-12T11:24:06.635Z",
   "groups": {
     "1057": {
       "name": "2001 Fall Class Decks",
@@ -14,7 +15,10 @@
           "name": "Display Box",
           "kind": "case",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55936_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55936/wow-2001-fall-class-decks-display-box"
+          "url": "https://www.tcgplayer.com/product/55936/wow-2001-fall-class-decks-display-box",
+          "upc": [
+            "0815442012241"
+          ]
         }
       ]
     },
@@ -28,7 +32,10 @@
           "name": "Starter Deck Box",
           "kind": "collection",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55944_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55944/wow-2010-class-decks-starter-deck-box"
+          "url": "https://www.tcgplayer.com/product/55944/wow-2010-class-decks-starter-deck-box",
+          "upc": [
+            "0815442010100"
+          ]
         }
       ]
     },
@@ -42,7 +49,10 @@
           "name": "Display Box",
           "kind": "case",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55934_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55934/wow-2011-class-decks-display-box"
+          "url": "https://www.tcgplayer.com/product/55934/wow-2011-class-decks-display-box",
+          "upc": [
+            "0815442011381"
+          ]
         }
       ]
     },
@@ -56,7 +66,10 @@
           "name": "Display Box",
           "kind": "case",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55935_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55935/wow-2011-dungeon-decks-display-box"
+          "url": "https://www.tcgplayer.com/product/55935/wow-2011-dungeon-decks-display-box",
+          "upc": [
+            "0815442011961"
+          ]
         }
       ]
     },
@@ -70,7 +83,10 @@
           "name": "Display Box",
           "kind": "case",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55937_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55937/wow-2011-treasure-pack-display-box"
+          "url": "https://www.tcgplayer.com/product/55937/wow-2011-treasure-pack-display-box",
+          "upc": [
+            "0815442011992"
+          ]
         }
       ]
     },
@@ -84,7 +100,10 @@
           "name": "Booster Box",
           "kind": "booster_box",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55938_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55938/wow-archives-booster-box"
+          "url": "https://www.tcgplayer.com/product/55938/wow-archives-booster-box",
+          "upc": [
+            "0815442010209"
+          ]
         },
         {
           "tcgplayerId": 455777,
@@ -123,7 +142,10 @@
           "kind": "deck",
           "releasedOn": "2011-03-01",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55940_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55940/wow-assault-on-icecrown-citadel-raid-deck"
+          "url": "https://www.tcgplayer.com/product/55940/wow-assault-on-icecrown-citadel-raid-deck",
+          "upc": [
+            "0815442010735"
+          ]
         },
         {
           "tcgplayerId": 55941,
@@ -131,7 +153,10 @@
           "kind": "booster",
           "releasedOn": "2011-03-01",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55941_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55941/wow-assault-on-icecrown-citadel-treasure-pack-box"
+          "url": "https://www.tcgplayer.com/product/55941/wow-assault-on-icecrown-citadel-treasure-pack-box",
+          "upc": [
+            "0815442010766"
+          ]
         }
       ]
     },
@@ -171,7 +196,10 @@
           "kind": "booster_box",
           "releasedOn": "2009-03-24",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/29290_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/29290/wow-blood-of-gladiators-booster-box"
+          "url": "https://www.tcgplayer.com/product/29290/wow-blood-of-gladiators-booster-box",
+          "upc": [
+            "8717646112616"
+          ]
         },
         {
           "tcgplayerId": 29291,
@@ -269,7 +297,10 @@
           "name": "Starter Deck Box",
           "kind": "collection",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55949_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55949/wow-death-knight-starter-deck-box"
+          "url": "https://www.tcgplayer.com/product/55949/wow-death-knight-starter-deck-box",
+          "upc": [
+            "8717646113262"
+          ]
         }
       ]
     },
@@ -299,7 +330,10 @@
           "kind": "booster_box",
           "releasedOn": "2008-10-28",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/27382_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/27382/wow-drums-of-war-booster-box"
+          "url": "https://www.tcgplayer.com/product/27382/wow-drums-of-war-booster-box",
+          "upc": [
+            "8717646112616"
+          ]
         },
         {
           "tcgplayerId": 27389,
@@ -451,7 +485,10 @@
           "kind": "booster_box",
           "releasedOn": "2010-09-14",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55955_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55955/wow-icecrown-booster-box"
+          "url": "https://www.tcgplayer.com/product/55955/wow-icecrown-booster-box",
+          "upc": [
+            "0815442010261"
+          ]
         },
         {
           "tcgplayerId": 55956,
@@ -459,7 +496,10 @@
           "kind": "collection",
           "releasedOn": "2010-09-14",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55956_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55956/wow-icecrown-epic-collection-set"
+          "url": "https://www.tcgplayer.com/product/55956/wow-icecrown-epic-collection-set",
+          "upc": [
+            "0815442010476"
+          ]
         }
       ]
     },
@@ -671,7 +711,10 @@
           "kind": "booster_box",
           "releasedOn": "2008-04-01",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/27386_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/27386/wow-servants-of-the-betrayer-booster-box"
+          "url": "https://www.tcgplayer.com/product/27386/wow-servants-of-the-betrayer-booster-box",
+          "upc": [
+            "8717646109913"
+          ]
         },
         {
           "tcgplayerId": 27393,
@@ -782,7 +825,10 @@
           "kind": "booster_box",
           "releasedOn": "2011-07-26",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55969_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55969/wow-twilight-of-the-dragons-booster-box"
+          "url": "https://www.tcgplayer.com/product/55969/wow-twilight-of-the-dragons-booster-box",
+          "upc": [
+            "0815442011145"
+          ]
         },
         {
           "tcgplayerId": 55970,
@@ -790,7 +836,10 @@
           "kind": "collection",
           "releasedOn": "2011-07-26",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55970_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55970/wow-twilight-of-the-dragons-epic-collection-set"
+          "url": "https://www.tcgplayer.com/product/55970/wow-twilight-of-the-dragons-epic-collection-set",
+          "upc": [
+            "0815442011732"
+          ]
         }
       ]
     },
@@ -812,7 +861,10 @@
           "kind": "booster_box",
           "releasedOn": "2011-04-26",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55971_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55971/wow-war-of-the-elements-booster-box"
+          "url": "https://www.tcgplayer.com/product/55971/wow-war-of-the-elements-booster-box",
+          "upc": [
+            "0815442010834"
+          ]
         },
         {
           "tcgplayerId": 55972,
@@ -820,7 +872,10 @@
           "kind": "collection",
           "releasedOn": "2011-04-26",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55972_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55972/wow-war-of-the-elements-epic-collection-set"
+          "url": "https://www.tcgplayer.com/product/55972/wow-war-of-the-elements-epic-collection-set",
+          "upc": [
+            "0815442010964"
+          ]
         }
       ]
     },
@@ -836,7 +891,10 @@
           "kind": "booster_box",
           "releasedOn": "2010-12-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55973_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55973/wow-worldbreaker-booster-box"
+          "url": "https://www.tcgplayer.com/product/55973/wow-worldbreaker-booster-box",
+          "upc": [
+            "0815442010537"
+          ]
         },
         {
           "tcgplayerId": 55974,
@@ -844,7 +902,10 @@
           "kind": "collection",
           "releasedOn": "2010-12-13",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55974_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55974/wow-worldbreaker-epic-collection-set"
+          "url": "https://www.tcgplayer.com/product/55974/wow-worldbreaker-epic-collection-set",
+          "upc": [
+            "0815442010803"
+          ]
         }
       ]
     },
@@ -866,7 +927,10 @@
           "kind": "booster_box",
           "releasedOn": "2010-05-23",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/55975_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/55975/wow-wrathgate-booster-box"
+          "url": "https://www.tcgplayer.com/product/55975/wow-wrathgate-booster-box",
+          "upc": [
+            "0815442010018"
+          ]
         }
       ]
     },

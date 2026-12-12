@@ -1,8 +1,9 @@
 {
   "game": "dragonball",
   "lang": "en",
+  "format": 2,
   "categoryId": 80,
-  "harvestedAt": "2026-12-11T21:03:00.831Z",
+  "harvestedAt": "2026-12-12T11:23:39.424Z",
   "groups": {
     "23401": {
       "name": "Awakened Pulse",
@@ -296,14 +297,6 @@
           "releasedOn": "2024-02-14",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/712767_200w.jpg",
           "url": "https://www.tcgplayer.com/product/712767/dragon-ball-super-fusion-world-fusion-world-promotion-cards-and-packs-premium-card-collection-03"
-        },
-        {
-          "tcgplayerId": 733614,
-          "name": "Gogeta - FB06-097",
-          "kind": "other",
-          "releasedOn": "2024-02-14",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/733614_200w.jpg",
-          "url": "https://www.tcgplayer.com/product/733614/dragon-ball-super-fusion-world-fusion-world-promotion-cards-and-packs-gogeta-fb06-097"
         }
       ]
     },

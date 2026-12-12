@@ -249,6 +249,87 @@ async function tcgdexCovered() {
   return covered;
 }
 
+/** identifiants des extensions TCGdex dans toutes les langues de l'app ; null si une liste manque */
+async function tcgdexIds() {
+  const ids = new Set();
+  for (const lang of ["ja", "en", "fr", "de", "es", "it", "pt", "nl", "pl", "ru", "ko", "zh-tw", "zh-cn", "th", "id"]) {
+    try {
+      for (const s of await get(`${TCGDEX.replace(/\/ja$/, "")}/${lang}/sets`)) ids.add(String(s.id).toLowerCase());
+    } catch {
+      return null;
+    }
+  }
+  return ids;
+}
+
+/** titre de produit comparable : sans « ポケモンカードゲーム(XY BREAK…) », crochets, espaces ni ponctuation */
+const titleKey = (t) =>
+  String(t ?? "")
+    .normalize("NFKC")
+    .replace(/ポケモンカードゲーム(?:XY BREAK|XY|BW\/XY|BW|DPt|DP|LEGEND|サン&ムーン|ソード&シールド|スカーレット&バイオレット|MEGA)?/g, "")
+    .replace(/[「」『』\s・&()[\]【】:!?～〜\-_.,、。+]/g, "")
+    .toLowerCase();
+
+const years = (d) => {
+  const [y, m = 1, day = 1] = d.slice(0, 10).split("-").map(Number);
+  return y + (m - 1) / 12 + (day - 1) / 365;
+};
+
+/**
+ * Date des extensions qu'aucun booster ne date (decks, coffrets, éditions BW / XY / DP…), d'après le nom du produit
+ * dans la liste officielle (tous types) : titre identique, sinon le titre le plus précis contenu dans le nom (ou qui
+ * le contient). Un titre générique (« はじめてセット », « ギフトボックス ») a plusieurs dates : on garde celle qui tombe
+ * entre les extensions datées voisines (identifiants officiels croissants avec la sortie) ; aucune ne tombe → pas de
+ * date. Seulement pour les extensions absentes de TCGdex (sinon l'app prendrait cette date pour l'extension TCGdex).
+ */
+export function datesFromNames(sets, products, tcgIds) {
+  if (!tcgIds) return 0;
+  const titles = products.filter((p) => p.title && p.releasedAt).map((p) => ({ key: titleKey(p.title), date: p.releasedAt }));
+  const candidates = (name) => {
+    const n = titleKey(name);
+    if (n.length < 2) return { dates: [], exact: false };
+    const uniq = (list) => [...new Set(list.map((t) => t.date))].sort();
+    const exact = titles.filter((t) => t.key === n);
+    if (exact.length) return { dates: uniq(exact), exact: true };
+    const sub = titles.filter((t) => t.key.length >= 4 && (n.includes(t.key) || t.key.includes(n)));
+    const len = Math.max(0, ...sub.map((t) => t.key.length));
+    return { dates: uniq(sub.filter((t) => t.key.length === len)), exact: false };
+  };
+  const info = sets.map((s) => ({ s, ...candidates(s.name) }));
+  // repères : extensions datées par leur booster ou par un titre identique à une seule date, puis la plus longue suite
+  // dont les dates croissent avec les identifiants (écarte les rééditions mises en ligne plus tard)
+  const raw = info
+    .filter((x) => x.s.releasedAt || (x.exact && x.dates.length === 1))
+    .map((x) => ({ id: x.s.firstId, date: x.s.releasedAt ?? x.dates[0] }))
+    .sort((a, b) => a.id - b.id);
+  const len = raw.map(() => 1);
+  const prev = raw.map(() => -1);
+  for (let i = 0; i < raw.length; i++)
+    for (let j = 0; j < i; j++) if (raw[j].date <= raw[i].date && len[j] + 1 > len[i]) (len[i] = len[j] + 1), (prev[i] = j);
+  const anchors = [];
+  for (let i = len.indexOf(Math.max(0, ...len)); i >= 0; i = prev[i]) anchors.unshift(raw[i]);
+  let n = 0;
+  for (const { s, dates, exact } of info) {
+    if (s.releasedAt || !dates.length || tcgIds.has(s.code.toLowerCase())) continue;
+    let date;
+    if (exact && dates.length === 1) date = dates[0];
+    else {
+      const k = anchors.findIndex((a) => a.id > s.firstId);
+      const lo = (k < 0 ? anchors.at(-1) : anchors[k - 1])?.date;
+      const hi = k < 0 ? undefined : anchors[k]?.date;
+      if (!lo && !hi) continue;
+      const from = lo ? years(lo) - 0.5 : -Infinity;
+      const to = hi ? years(hi) + 0.5 : Infinity;
+      const mid = ((lo ? years(lo) : years(hi)) + (hi ? years(hi) : years(lo))) / 2;
+      date = dates
+        .filter((d) => years(d) >= from && years(d) <= to)
+        .sort((a, b) => Math.abs(years(a) - mid) - Math.abs(years(b) - mid))[0];
+    }
+    if (date) (s.releasedAt = date), n++;
+  }
+  return n;
+}
+
 /** noms et dates officiels des produits (harvest-jp.mjs) : code d'extension → « 30th CELEBRATION », date */
 async function productInfo() {
   const raw = await readJson("raw/pokemon-ja-official.json", { products: [] });
@@ -327,6 +408,9 @@ export async function jpCards() {
     await writeJson(file, { code, name, official, cards: rows });
     sets.push({ code, name, official: official ? Number(official) || undefined : undefined, releasedAt: meta?.releasedAt, count: rows.length, file, version: hash(rows), firstId: rows[0].id });
   }
+  const official = await readJson("raw/pokemon-ja-official.json", { products: [] });
+  const named = datesFromNames(sets, official.products ?? [], await tcgdexIds());
+  console.log(`pokemon-ja : ${named} extensions datées d'après le nom de leur produit`);
   // mesures des cartes en plusieurs parties
   await writeJson(CACHE, cache);
   // les plus récentes d'abord (identifiants officiels croissants avec la sortie)

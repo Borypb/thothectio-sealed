@@ -9,7 +9,10 @@
 //    à part (fichier cards/wow/wcx-<code>.json), sans cote TCGplayer.
 // Identifiants numériques stables (l'app les attend) : extension 90 000 000 + empreinte du code, carte
 // 9 000 000 000 + empreinte de « code/numéro » — hors de la plage des identifiants TCGplayer.
-// Dates : mois de sortie d'après warcraft.wiki.gg (extensions de base, decks de raid et de donjon) ; inconnues sinon.
+// Dates : d'après warcraft.wiki.gg (extensions de base, decks de raid et de donjon, decks préconstruits, éditions
+// spéciales), les annonces de Cryptozoic (decks de classe 2010 et automne 2011), les revendeurs (decks de classe 2013) et la
+// sortie des éditions collector du jeu (promos) ; au jour, au mois ou à l'année selon la source ; inconnues sinon (badges,
+// artisanat, promos de fêtes). Une extension TCGplayer sans date prend celle de l'édition du site qui lui correspond.
 // Français : chaque carte d'une édition traduite (wowtcgfr.com, même numérotation) reçoit `tr.fr` { name, type, image } ;
 // l'extension, `languages: ["en", "fr"]` et son nom français (`names.fr`).
 import { createHash } from "node:crypto";
@@ -57,14 +60,57 @@ const RELEASED = {
   "black-temple": "2008-09",
   magtheridon: "2008-01",
   "molten-core": "2007-05",
-  onyxia: "2006-11"
+  onyxia: "2006-11",
+  // decks préconstruits
+  class: "2010-07-23",
+  ...Object.fromEntries(
+    ["alliance-priest", "alliance-paladin", "alliance-mage", "alliance-hunter", "alliance-druid"]
+      .concat(["horde-rogue", "horde-dk", "horde-warrior", "horde-warlock", "horde-shaman"])
+      .map((k) => [k, "2011-06-07"])
+  ),
+  ...Object.fromEntries(
+    ["alliance-dk", "alliance-rogue", "alliance-shaman", "alliance-warlock", "alliance-warrior", "class-promo"]
+      .concat(["horde-druid", "horde-hunter", "horde-mage", "horde-paladin", "horde-priest"])
+      .map((k) => [k, "2011-12-06"])
+  ),
+  ...Object.fromEntries(
+    ["alliance-hunter", "alliance-priest", "alliance-rogue", "alliance-shaman", "alliance-warlock"]
+      .concat(["horde-dk", "horde-druid", "horde-mage", "horde-paladin", "horde-warrior"])
+      .map((k) => [`${k}-7`, "2013-03"])
+  ),
+  ...Object.fromEntries(["sylvanas", "elderlimb", "hogger", "jaina", "murkdeep", "champ-promo"].map((k) => [k, "2012-03-28"])),
+  knight: "2009-06",
+  // éditions spéciales
+  "darkmoon-faire": "2008-09",
+  "winter-veil": "2007-11",
+  "winter-veil-2012": "2012",
+  arena: "2009-05-19",
+  "grand-melee": "2009-05-19",
+  // promos
+  "bc-promo": "2007-01-16",
+  "wotlk-promo": "2008-11-13",
+  "cat-promo": "2010-12-07",
+  "blizzcon-2007": "2007-08",
+  "blizzcon-2011": "2011-10",
+  "blizzard-2009": "2009",
+  "blizzard-2010": "2010",
+  biker: "2011"
 };
 
+/** extensions TCGplayer qu'aucune édition du site ne recouvre assez (trop peu de cartes) : date par groupe */
+const GROUP_RELEASED = {
+  1068: "cat-promo", // CAT Promos
+  1096: "bc-promo", // TBC Promo
+  1106: "wotlk-promo" // Wrath of the Lich King Promo
+};
+
+/** date de sortie d'une édition : jour (« 2012-03-28 »), mois (« 2013-07-01 ») ou année seule (« 2011 ») */
 function releasedAt(code) {
   const key = Object.keys(RELEASED)
     .filter((k) => code === k || code.startsWith(`${k}-`))
     .sort((a, b) => b.length - a.length)[0];
-  return key ? `${RELEASED[key]}-01` : undefined;
+  const d = key && RELEASED[key];
+  return d ? (d.length === 7 ? `${d}-01` : d) : undefined;
 }
 
 /** nom comparable : minuscules, sans accents ni ponctuation */
@@ -136,6 +182,7 @@ export async function loadWow() {
    * dans l'index (langues, nom français)
    */
   function enrich(groupId, data) {
+    const named = GROUP_RELEASED[groupId] ? { releasedAt: releasedAt(GROUP_RELEASED[groupId]) } : undefined;
     const names = new Set(data.cards.map((c) => fold(c.name)));
     const scored = editions
       .map((e) => {
@@ -145,7 +192,7 @@ export async function loadWow() {
       })
       .filter((x) => x.ov >= 3 && (x.ofEdition >= 0.6 || x.ofGroup >= 0.5))
       .sort((a, b) => b.ov - a.ov);
-    if (!scored.length) return undefined;
+    if (!scored.length) return named;
     // extension TCGplayer entièrement comprise dans une seule édition (« The Black Temple » : 23 des 70 cartes du deck
     // de raid) : c'est cette édition, incomplète chez TCGplayer
     const best = scored[0];
@@ -181,7 +228,12 @@ export async function loadWow() {
         added++;
       }
     }
-    return extraFields(data.cards, scored.find((x) => fr.names.has(x.e.code) && (x.ofEdition >= 0.6 || (subset && x === best)))?.e.code);
+    // date de l'édition correspondante, pour une extension que TCGplayer ne date pas (cards.mjs ne la prend qu'alors)
+    // (la meilleure seulement : un groupe qui mêle plusieurs éditions, comme les cartes d'artisanat, n'a pas de date)
+    const dated = best.ofEdition >= 0.6 || best.ofGroup >= 0.5 ? best : undefined;
+    const fields = extraFields(data.cards, scored.find((x) => fr.names.has(x.e.code) && (x.ofEdition >= 0.6 || (subset && x === best)))?.e.code);
+    const date = named?.releasedAt ?? (dated ? releasedAt(dated.e.code) : undefined);
+    return date ? { ...fields, releasedAt: date } : fields;
   }
 
   /** langues de l'extension et nom français, d'après les traductions de ses cartes */

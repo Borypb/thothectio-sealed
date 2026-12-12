@@ -188,7 +188,8 @@ export async function cards() {
       }
       if (!data.cards.length) continue;
       await holdWaitingImages(game, g, data);
-      const extra = wow?.enrich(g.groupId, data);
+      // World of Warcraft : langues, nom français, et date de l'édition du site quand TCGplayer n'en donne pas
+      const { releasedAt: editionDate, ...extra } = wow?.enrich(g.groupId, data) ?? {};
       // cotes du jour : une ligne par finition (Normal, Foil…). usd : prix du marché (ventes), sinon milieu, sinon bas ;
       // low / mid : annonce la moins chère et prix médian des annonces en cours (détail des prix dans l'app).
       // Pas de prix « haut » : c'est l'annonce la plus chère, pas une vente.
@@ -212,7 +213,7 @@ export async function cards() {
         groupId: g.groupId,
         name: g.name,
         code: g.abbreviation || undefined,
-        releasedAt: realDate(g.publishedOn),
+        releasedAt: realDate(g.publishedOn) ?? editionDate,
         modifiedOn: g.modifiedOn,
         count: data.cards.length,
         file,

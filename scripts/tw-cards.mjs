@@ -88,6 +88,8 @@ async function candidates() {
   const codes = new Set();
   const ja = await readJson("cards/pokemon-ja/index.json", { sets: [] });
   for (const s of ja.sets ?? []) if (!s.releasedAt || s.releasedAt >= SINCE) codes.add(s.code);
+  // extensions déjà trouvées : gardées même si leur date japonaise est désormais connue (et antérieure à SINCE)
+  for (const s of (await readJson(`${DIR}/index.json`, { sets: [] })).sets ?? []) codes.add(s.code);
   try {
     const html = await page(`${SITE}/tw/card-search/`);
     for (const m of html.matchAll(/expansionCodes=([A-Za-z0-9.\-]+)/g)) codes.add(m[1]);
